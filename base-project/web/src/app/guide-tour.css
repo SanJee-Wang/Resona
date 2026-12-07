@@ -1,0 +1,22 @@
+/* 新手引导的聚光框与卡片。 */
+
+@layer app {
+  /* 遮罩与边框共用目标坐标；卡片按实际尺寸限制在窗口内。 */
+  .guide-tour { position: fixed; inset: 0; z-index: 900; }
+  .guide-overlay { position: fixed; inset: 0; width: 100%; height: 100%; fill: var(--color-overlay); pointer-events: none; }
+  .guide-spotlight { position: fixed; border-radius: var(--radius-container); outline: calc(var(--border-width) * 2) solid var(--color-accent); pointer-events: none; }
+  .guide-spotlight-none { visibility: hidden; }
+  .guide-card { position: fixed; width: calc(var(--spacing-4) * 20); max-width: calc(100vw - var(--spacing-4) * 2); max-height: calc(100vh - var(--spacing-4) * 2); padding: var(--spacing-5); border-radius: var(--radius-container);
+    background: var(--color-background-surface); color: var(--color-text-primary); box-shadow: var(--shadow-high);
+    animation: guide-in var(--duration-medium) var(--ease-standard) both; }
+  .guide-card-center { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+  .guide-card > * { flex-shrink: 0; }
+  .guide-card h2 { margin: 0; font-size: var(--font-size-lg); font-weight: var(--font-weight-medium); }
+  .guide-card p { min-height: 0; flex-shrink: 1; overflow-y: auto; margin: 0; color: var(--color-text-secondary); font-size: var(--font-size-base); line-height: 1.6; }
+  .guide-count { color: var(--color-text-secondary); font-size: var(--font-size-sm); font-variant-numeric: tabular-nums; }
+  .guide-actions { margin-top: var(--spacing-1); }
+  @media (prefers-reduced-motion: reduce) {
+    .guide-card { animation: none; }
+  }
+  @keyframes guide-in { from { opacity: 0; } to { opacity: 1; } }
+}

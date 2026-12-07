@@ -1,0 +1,22 @@
+@layer reset, astryx-base, astryx-theme, app;
+/* 样式按功能拆在各自目录，这里只决定加载顺序：先全局，再外壳与各功能，质感层最后。 */
+@import './base.css';
+@import './shell.css';
+@import './intro.css';
+@import './guide-tour.css';
+@import './hotkeys.css';
+@import '../features/create/create.css';
+@import '../features/media/media.css';
+@import '../features/library/library.css';
+@import '../features/music/music.css';
+@import '../features/score/score.css';
+@import '../features/assistant/assistant.css';
+@import '../features/settings/settings.css';
+@import '../features/transcribe/transcribe.css';
+@import '../features/update/update.css';
+@import './motion.css';
+@import './polish.css';
+
+/* 自定义属性注册必须写在 @layer 之外才会生效；滚动渐隐要靠它做长度插值。 */
+@property --app-fade-top { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --app-fade-bottom { syntax: "<length>"; inherits: false; initial-value: 0px; }

@@ -1,0 +1,6347 @@
+{
+  "@yovoice.settings.proxy": {
+    "defaultMessage": "네트워크 프록시"
+  },
+  "@yovoice.settings.proxyEnabled": {
+    "defaultMessage": "프록시 사용"
+  },
+  "@yovoice.settings.proxyAddress": {
+    "defaultMessage": "프록시 주소"
+  },
+  "@yovoice.error.proxyURL": {
+    "defaultMessage": "경로나 인증 정보 없이 유효한 포트가 포함된 HTTP, HTTPS 또는 SOCKS5 프록시 URL을 입력하세요."
+  },
+  "@yovoice.action.cancel": {
+    "defaultMessage": "취소"
+  },
+  "@yovoice.action.close": {
+    "defaultMessage": "닫기"
+  },
+  "@yovoice.action.closeNotice": {
+    "defaultMessage": "닫기"
+  },
+  "@yovoice.action.delete": {
+    "defaultMessage": "삭제"
+  },
+  "@yovoice.action.pause": {
+    "defaultMessage": "일시 정지"
+  },
+  "@yovoice.action.reset": {
+    "defaultMessage": "재설정"
+  },
+  "@yovoice.action.save": {
+    "defaultMessage": "저장"
+  },
+  "@yovoice.activity.cancelled": {
+    "defaultMessage": "취소되었습니다. 다시 시작할 수 있습니다."
+  },
+  "@yovoice.activity.completed": {
+    "defaultMessage": "완료됨"
+  },
+  "@yovoice.activity.download": {
+    "defaultMessage": "{name} 다운로드"
+  },
+  "@yovoice.activity.downloading": {
+    "defaultMessage": "{name} 다운로드 중"
+  },
+  "@yovoice.activity.engineStart": {
+    "defaultMessage": "audio.cpp 시작 중"
+  },
+  "@yovoice.activity.failed": {
+    "defaultMessage": "작업이 완료되지 않았습니다"
+  },
+  "@yovoice.activity.generate": {
+    "defaultMessage": "생성 준비 중"
+  },
+  "@yovoice.activity.interrupted": {
+    "defaultMessage": "이전 작업이 중단되었습니다. 다시 시작할 수 있습니다."
+  },
+  "@yovoice.activity.paused": {
+    "defaultMessage": "일시 정지됨"
+  },
+  "@yovoice.activity.runtimeDownload": {
+    "defaultMessage": "추론 런타임 다운로드 중"
+  },
+  "@yovoice.activity.runtimeExtract": {
+    "defaultMessage": "런타임 압축 해제 중"
+  },
+  "@yovoice.activity.savingAudio": {
+    "defaultMessage": "오디오 저장 중"
+  },
+  "@yovoice.activity.synthesizing": {
+    "defaultMessage": "모델 로드 또는 음성 합성 중"
+  },
+  "@yovoice.activity.verifying": {
+    "defaultMessage": "모델 확인 중"
+  },
+  "@yovoice.app.audition": {
+    "defaultMessage": "{name} 미리 듣기"
+  },
+  "@yovoice.app.browserPreview": {
+    "defaultMessage": "데스크톱 UI 미리 보기"
+  },
+  "@yovoice.app.charCount": {
+    "defaultMessage": "{count}자"
+  },
+  "@yovoice.app.collapseSidebar": {
+    "defaultMessage": "사이드바 접기"
+  },
+  "@yovoice.app.deleteProjectBody": {
+    "defaultMessage": "“{title}”을(를) 삭제할까요?"
+  },
+  "@yovoice.app.deleteProjectConfirm": {
+    "defaultMessage": "프로젝트 삭제"
+  },
+  "@yovoice.app.deleteProjectTitle": {
+    "defaultMessage": "프로젝트를 삭제할까요?"
+  },
+  "@yovoice.app.expandSidebar": {
+    "defaultMessage": "사이드바 펼치기"
+  },
+  "@yovoice.app.historyVersion": {
+    "defaultMessage": "버전 {n}"
+  },
+  "@yovoice.app.loading": {
+    "defaultMessage": "작업 공간을 여는 중…"
+  },
+  "@yovoice.app.loadingSettings": {
+    "defaultMessage": "설정을 불러오는 중…"
+  },
+  "@yovoice.app.loadingVoicePicker": {
+    "defaultMessage": "음성 선택기를 불러오는 중…"
+  },
+  "@yovoice.app.pronunciationApply": {
+    "defaultMessage": "발음 적용"
+  },
+  "@yovoice.app.pronunciationBody": {
+    "defaultMessage": "“{word}”의 읽는 방법을 설정합니다."
+  },
+  "@yovoice.app.pronunciationLabel": {
+    "defaultMessage": "병음"
+  },
+  "@yovoice.app.pronunciationLabel25": {
+    "defaultMessage": "병음 / 영어 음소 / 일본어 가나"
+  },
+  "@yovoice.app.pronunciationPlaceholder": {
+    "defaultMessage": "예: HANG2"
+  },
+  "@yovoice.app.pronunciationTitle": {
+    "defaultMessage": "발음 조정"
+  },
+  "@yovoice.app.reuseSettings": {
+    "defaultMessage": "이 버전으로 새 프로젝트"
+  },
+  "@yovoice.app.saved": {
+    "defaultMessage": "저장됨"
+  },
+  "@yovoice.app.saving": {
+    "defaultMessage": "저장 중…"
+  },
+  "@yovoice.app.scriptLabel": {
+    "defaultMessage": "대본"
+  },
+  "@yovoice.app.scriptPlaceholder": {
+    "defaultMessage": "첫 문장부터 시작해 보세요…"
+  },
+  "@yovoice.app.subtitleOutput": {
+    "defaultMessage": "생성된 오디오"
+  },
+  "@yovoice.app.subtitleReference": {
+    "defaultMessage": "참조 오디오"
+  },
+  "@yovoice.app.titleLabel": {
+    "defaultMessage": "프로젝트 제목"
+  },
+  "@yovoice.app.voiceSettings": {
+    "defaultMessage": "음성 설정"
+  },
+  "@yovoice.create.addEmotionReference": {
+    "defaultMessage": "연기 참조 추가"
+  },
+  "@yovoice.create.addReference": {
+    "defaultMessage": "참조 오디오 추가"
+  },
+  "@yovoice.create.advanced": {
+    "defaultMessage": "고급 설정"
+  },
+  "@yovoice.create.blendVoices": {
+    "defaultMessage": "음색 혼합"
+  },
+  "@yovoice.create.cancelGenerate": {
+    "defaultMessage": "생성 취소"
+  },
+  "@yovoice.create.collapseEmotions": {
+    "defaultMessage": "감정 접기"
+  },
+  "@yovoice.create.doSample": {
+    "defaultMessage": "무작위 샘플링"
+  },
+  "@yovoice.create.elapsed": {
+    "defaultMessage": "경과 시간"
+  },
+  "@yovoice.create.emotionDescription": {
+    "defaultMessage": "감정 설명"
+  },
+  "@yovoice.create.emotionPlaceholder": {
+    "defaultMessage": "원하는 감정을 설명하세요…"
+  },
+  "@yovoice.create.emotionPresets": {
+    "defaultMessage": "감정 프리셋"
+  },
+  "@yovoice.create.emotionStrength": {
+    "defaultMessage": "감정 강도"
+  },
+  "@yovoice.create.expression": {
+    "defaultMessage": "표현"
+  },
+  "@yovoice.create.generate": {
+    "defaultMessage": "음성 생성"
+  },
+  "@yovoice.create.inferEmotion": {
+    "defaultMessage": "대본에서 감정 파악"
+  },
+  "@yovoice.create.intervalSilence": {
+    "defaultMessage": "구간 사이 쉼 (ms)"
+  },
+  "@yovoice.create.language": {
+    "defaultMessage": "언어"
+  },
+  "@yovoice.create.lengthPenalty": {
+    "defaultMessage": "길이 페널티"
+  },
+  "@yovoice.create.manageModels": {
+    "defaultMessage": "모델 관리…"
+  },
+  "@yovoice.create.maxTokens": {
+    "defaultMessage": "최대 생성 길이"
+  },
+  "@yovoice.create.referencePerformance": {
+    "defaultMessage": "참조 연기"
+  },
+  "@yovoice.create.mode.reference": {
+    "defaultMessage": "모방"
+  },
+  "@yovoice.create.mode.speaker": {
+    "defaultMessage": "자동"
+  },
+  "@yovoice.create.mode.text": {
+    "defaultMessage": "텍스트"
+  },
+  "@yovoice.create.mode.vector": {
+    "defaultMessage": "감정"
+  },
+  "@yovoice.create.model": {
+    "defaultMessage": "모델"
+  },
+  "@yovoice.create.modelInstalled": {
+    "defaultMessage": "설치됨"
+  },
+  "@yovoice.create.moreEmotionPresets": {
+    "defaultMessage": "감정 프리셋 더 보기"
+  },
+  "@yovoice.create.moreEmotions": {
+    "defaultMessage": "감정 더 보기"
+  },
+  "@yovoice.create.numBeams": {
+    "defaultMessage": "빔 서치 수"
+  },
+  "@yovoice.create.previewVoice": {
+    "defaultMessage": "현재 음성 미리 듣기"
+  },
+  "@yovoice.create.randomEmotion": {
+    "defaultMessage": "무작위 감정"
+  },
+  "@yovoice.create.referenceVoice": {
+    "defaultMessage": "참조 음성"
+  },
+  "@yovoice.create.repetitionPenalty": {
+    "defaultMessage": "반복 페널티"
+  },
+  "@yovoice.create.secondVoice": {
+    "defaultMessage": "두 번째 음색"
+  },
+  "@yovoice.create.secondVoiceWeight": {
+    "defaultMessage": "두 번째 음색 비율"
+  },
+  "@yovoice.create.seed": {
+    "defaultMessage": "랜덤 시드"
+  },
+  "@yovoice.create.seedAuto": {
+    "defaultMessage": "자동"
+  },
+  "@yovoice.create.speed": {
+    "defaultMessage": "말하기 속도"
+  },
+  "@yovoice.create.temperature": {
+    "defaultMessage": "온도"
+  },
+  "@yovoice.create.tuneEmotions": {
+    "defaultMessage": "감정 세부 조정"
+  },
+  "@yovoice.create.voiceSettings": {
+    "defaultMessage": "음성 설정"
+  },
+  "@yovoice.draft.copySuffix": {
+    "defaultMessage": " · 사본"
+  },
+  "@yovoice.emotion.afraid": {
+    "defaultMessage": "두려움"
+  },
+  "@yovoice.emotion.angry": {
+    "defaultMessage": "분노"
+  },
+  "@yovoice.emotion.calm": {
+    "defaultMessage": "차분함"
+  },
+  "@yovoice.emotion.disgusted": {
+    "defaultMessage": "혐오"
+  },
+  "@yovoice.emotion.happy": {
+    "defaultMessage": "기쁨"
+  },
+  "@yovoice.emotion.melancholy": {
+    "defaultMessage": "우울"
+  },
+  "@yovoice.emotion.preset.afraid": {
+    "defaultMessage": "두려움"
+  },
+  "@yovoice.emotion.preset.afraid.desc": {
+    "defaultMessage": "위험한 상황에서 두려움을 강조"
+  },
+  "@yovoice.emotion.preset.angry": {
+    "defaultMessage": "분노"
+  },
+  "@yovoice.emotion.preset.angry.desc": {
+    "defaultMessage": "갈등 대사에서 분노를 강조"
+  },
+  "@yovoice.emotion.preset.calm": {
+    "defaultMessage": "차분함"
+  },
+  "@yovoice.emotion.preset.calm.desc": {
+    "defaultMessage": "설명과 보이스오버용 안정된 내레이션"
+  },
+  "@yovoice.emotion.preset.cheerful": {
+    "defaultMessage": "명랑함"
+  },
+  "@yovoice.emotion.preset.cheerful.desc": {
+    "defaultMessage": "인사와 공유에 어울리는 경쾌한 톤"
+  },
+  "@yovoice.emotion.preset.delight": {
+    "defaultMessage": "환희"
+  },
+  "@yovoice.emotion.preset.delight.desc": {
+    "defaultMessage": "기쁨에 놀람을 더해 좋은 소식에 적합"
+  },
+  "@yovoice.emotion.preset.disgusted": {
+    "defaultMessage": "혐오"
+  },
+  "@yovoice.emotion.preset.disgusted.desc": {
+    "defaultMessage": "거부감과 혐오를 강조"
+  },
+  "@yovoice.emotion.preset.gentle": {
+    "defaultMessage": "다정함"
+  },
+  "@yovoice.emotion.preset.gentle.desc": {
+    "defaultMessage": "차분함에 따뜻함을 더해 배려하는 대사에 적합"
+  },
+  "@yovoice.emotion.preset.melancholy": {
+    "defaultMessage": "우울"
+  },
+  "@yovoice.emotion.preset.melancholy.desc": {
+    "defaultMessage": "실망이나 독백에서 가라앉은 기분을 강조"
+  },
+  "@yovoice.emotion.preset.sad": {
+    "defaultMessage": "슬픔"
+  },
+  "@yovoice.emotion.preset.sad.desc": {
+    "defaultMessage": "상실과 이별에서 슬픔을 강조"
+  },
+  "@yovoice.emotion.preset.surprised": {
+    "defaultMessage": "놀람"
+  },
+  "@yovoice.emotion.preset.surprised.desc": {
+    "defaultMessage": "질문과 발견에서 놀람을 강조"
+  },
+  "@yovoice.emotion.preset.tense": {
+    "defaultMessage": "긴장"
+  },
+  "@yovoice.emotion.preset.tense.desc": {
+    "defaultMessage": "두려움에 놀람을 더해 서스펜스 대사에 적합"
+  },
+  "@yovoice.emotion.preset.wistful": {
+    "defaultMessage": "아련함"
+  },
+  "@yovoice.emotion.preset.wistful.desc": {
+    "defaultMessage": "슬픔에 우울을 더해 추억과 작별에 적합"
+  },
+  "@yovoice.emotion.sad": {
+    "defaultMessage": "슬픔"
+  },
+  "@yovoice.emotion.surprised": {
+    "defaultMessage": "놀람"
+  },
+  "@yovoice.error.audioBlobMissing": {
+    "defaultMessage": "오디오 파일이 없습니다. 다시 가져오세요."
+  },
+  "@yovoice.error.audioConverterMissing": {
+    "defaultMessage": "설치 패키지에 오디오 변환기가 없습니다. 전체 yovoice 패키지를 다시 설치하세요."
+  },
+  "@yovoice.error.audioDecode": {
+    "defaultMessage": "오디오를 디코딩할 수 없습니다. 파일이 손상되었거나 암호화되었거나 트랙이 없는지 확인하세요."
+  },
+  "@yovoice.error.audioEncode": {
+    "defaultMessage": "내보낼 오디오를 인코딩하지 못했습니다. WAV 등 다른 형식으로 다시 시도하세요."
+  },
+  "@yovoice.error.audioDuration": {
+    "defaultMessage": "1초~10분 길이의 오디오를 선택하세요. 60초가 넘는 녹음은 가장 깨끗한 부분을 자동으로 잘라 사용합니다."
+  },
+  "@yovoice.error.audioFormat": {
+    "defaultMessage": "유효한 모노 또는 스테레오 PCM / Float WAV 파일을 선택하세요."
+  },
+  "@yovoice.error.audioIDInvalid": {
+    "defaultMessage": "잘못된 오디오 ID입니다."
+  },
+  "@yovoice.error.audioKindInvalid": {
+    "defaultMessage": "잘못된 오디오 종류입니다."
+  },
+  "@yovoice.error.audioMissing": {
+    "defaultMessage": "오디오를 찾을 수 없습니다."
+  },
+  "@yovoice.error.audioPathInvalid": {
+    "defaultMessage": "잘못된 오디오 경로입니다."
+  },
+  "@yovoice.error.audioPathSymlink": {
+    "defaultMessage": "오디오 경로는 심볼릭 링크일 수 없습니다."
+  },
+  "@yovoice.error.audioPlayClick": {
+    "defaultMessage": "재생을 클릭해 미리 듣기를 시작하세요."
+  },
+  "@yovoice.error.audioPlayFailed": {
+    "defaultMessage": "오디오를 재생할 수 없습니다. 파일을 확인하세요."
+  },
+  "@yovoice.error.audioReadFailed": {
+    "defaultMessage": "오디오를 읽을 수 없습니다."
+  },
+  "@yovoice.error.audioTooLarge": {
+    "defaultMessage": "참조 오디오는 20MB보다 작아야 합니다."
+  },
+  "@yovoice.error.backendUnsupported": {
+    "defaultMessage": "지원하지 않는 연산 장치 또는 플랫폼입니다."
+  },
+  "@yovoice.error.browserDecode": {
+    "defaultMessage": "이 오디오를 디코딩할 수 없습니다. 암호화되지 않고 손상되지 않은 AAC, M4A, MP3 또는 WAV 파일을 선택하세요."
+  },
+  "@yovoice.error.busy": {
+    "defaultMessage": "현재 작업이 끝날 때까지 기다리거나 먼저 취소하세요."
+  },
+  "@yovoice.error.cpuBundleInvalid": {
+    "defaultMessage": "번들 런타임이 유효한 파일이 아닙니다."
+  },
+  "@yovoice.error.cropRangeInvalid": {
+    "defaultMessage": "자르기 종료 시간은 시작 시간보다 커야 합니다."
+  },
+  "@yovoice.error.downloadChecksum": {
+    "defaultMessage": "체크섬 확인에 실패했습니다. 다운로드 소스를 바꿔 다시 시도하세요."
+  },
+  "@yovoice.error.downloadHTTP": {
+    "defaultMessage": "다운로드 실패 (HTTP {status}). 네트워크를 확인하거나 소스를 바꾸세요."
+  },
+  "@yovoice.error.downloadIncomplete": {
+    "defaultMessage": "다운로드가 완료되지 않았습니다. 이어서 받을 수 있습니다."
+  },
+  "@yovoice.error.downloadOversized": {
+    "defaultMessage": "다운로드한 파일이 명시된 크기를 초과합니다."
+  },
+  "@yovoice.error.downloadRange": {
+    "defaultMessage": "다운로드 소스가 잘못된 이어받기 범위를 반환했습니다."
+  },
+  "@yovoice.error.downloadSize": {
+    "defaultMessage": "다운로드 소스의 파일 크기가 일치하지 않습니다."
+  },
+  "@yovoice.error.downloadSource": {
+    "defaultMessage": "유효한 다운로드 소스를 선택하세요."
+  },
+  "@yovoice.error.downloadStale": {
+    "defaultMessage": "이어받기 데이터가 오래되었습니다. 다운로드를 다시 시도하세요."
+  },
+  "@yovoice.error.draftIDInvalid": {
+    "defaultMessage": "잘못된 초안 ID입니다."
+  },
+  "@yovoice.error.draftLimits": {
+    "defaultMessage": "초안 내용이 제한을 초과합니다."
+  },
+  "@yovoice.error.emotionInvalid": {
+    "defaultMessage": "잘못된 감정 매개변수입니다."
+  },
+  "@yovoice.error.emotionStrength": {
+    "defaultMessage": "감정 강도는 0에서 1 사이여야 합니다."
+  },
+  "@yovoice.error.emotionTextRequired": {
+    "defaultMessage": "감정 설명을 입력하거나 대본에서 감정 파악을 선택하세요."
+  },
+  "@yovoice.error.emotionVoiceRequired": {
+    "defaultMessage": "감정 참조 오디오를 추가하세요."
+  },
+  "@yovoice.error.engineNoAudio": {
+    "defaultMessage": "엔진이 오디오를 반환하지 않았습니다."
+  },
+  "@yovoice.error.engineCrashed": {
+    "defaultMessage": "생성 중 추론 엔진이 예기치 않게 종료되었습니다. 다시 시도할 수 있으며, 계속 발생하면 메모리나 GPU를 사용하는 앱을 닫거나 더 작은 모델로 바꾸세요. ({detail})"
+  },
+  "@yovoice.error.engineStartFailed": {
+    "defaultMessage": "엔진을 시작하지 못했습니다. 런타임을 확인하거나 연산 장치를 바꾸세요."
+  },
+  "@yovoice.error.engineStartTimeout": {
+    "defaultMessage": "엔진 시작 시간이 초과되었습니다. 자세한 내용은 로그를 확인하세요."
+  },
+  "@yovoice.error.generateFailed": {
+    "defaultMessage": "생성에 실패했습니다. 모델, VRAM, 참조 오디오를 확인하세요. 로그는 설정에서 열 수 있습니다."
+  },
+  "@yovoice.error.jobConflict": {
+    "defaultMessage": "요청 ID가 다른 매개변수로 이미 사용되었거나 서비스가 사용 중입니다."
+  },
+  "@yovoice.error.jobMissing": {
+    "defaultMessage": "작업이 존재하지 않거나 만료되었습니다."
+  },
+  "@yovoice.error.languageUnsupported": {
+    "defaultMessage": "이 모델은 해당 언어를 지원하지 않습니다."
+  },
+  "@yovoice.error.legacyRestore": {
+    "defaultMessage": "이전 데이터를 읽을 수 없습니다."
+  },
+  "@yovoice.error.licenseReadFailed": {
+    "defaultMessage": "라이선스를 읽을 수 없습니다."
+  },
+  "@yovoice.error.macAppleSilicon": {
+    "defaultMessage": "Apple Silicon(arm64) Mac만 지원합니다."
+  },
+  "@yovoice.error.macBackend": {
+    "defaultMessage": "macOS에서는 CPU 또는 Metal을 지원합니다."
+  },
+  "@yovoice.error.methodUnsupported": {
+    "defaultMessage": "지원하지 않는 작업입니다."
+  },
+  "@yovoice.error.micDeniedBrowser": {
+    "defaultMessage": "마이크 접근이 거부되었습니다. 사이트 권한과 시스템 설정에서 마이크를 허용한 후 다시 시도하세요."
+  },
+  "@yovoice.error.micDeniedMac": {
+    "defaultMessage": "마이크 접근이 거부되었습니다. yovoice를 종료한 후 다시 여세요. 그래도 안 되면 시스템 설정 → 개인정보 보호 및 보안 → 마이크에서 yovoice를 허용하세요."
+  },
+  "@yovoice.error.micFailed": {
+    "defaultMessage": "녹음할 수 없습니다: {detail}"
+  },
+  "@yovoice.error.micNotFound": {
+    "defaultMessage": "마이크를 찾을 수 없습니다. 입력 장치를 연결한 후 다시 시도하세요."
+  },
+  "@yovoice.error.modeInvalid": {
+    "defaultMessage": "잘못된 표현 모드입니다."
+  },
+  "@yovoice.error.modelDirAbsolute": {
+    "defaultMessage": "모델 디렉터리는 절대 경로여야 합니다."
+  },
+  "@yovoice.error.modelDirSpace": {
+    "defaultMessage": "모델 디렉터리의 디스크 공간이 부족합니다."
+  },
+  "@yovoice.error.modelForgetBlocked": {
+    "defaultMessage": "아직 이 모델을 제거할 수 없습니다. 관련 작업을 먼저 완료하세요."
+  },
+  "@yovoice.error.modelMoved": {
+    "defaultMessage": "모델 파일이 이동되었습니다. 다시 가져오세요."
+  },
+  "@yovoice.error.modelRequired": {
+    "defaultMessage": "먼저 설정에서 모델을 다운로드하거나 가져오세요."
+  },
+  "@yovoice.error.modelUnsupported": {
+    "defaultMessage": "지원하지 않는 모델입니다."
+  },
+  "@yovoice.error.nameLength": {
+    "defaultMessage": "이름은 1~120자여야 합니다."
+  },
+  "@yovoice.error.paramsOutOfRange": {
+    "defaultMessage": "생성 매개변수가 범위를 벗어났습니다."
+  },
+  "@yovoice.error.platformArch": {
+    "defaultMessage": "지원하지 않는 플랫폼 아키텍처입니다."
+  },
+  "@yovoice.error.previewDesktopOnly": {
+    "defaultMessage": "이 기능은 데스크톱 앱에서 사용하세요. 브라우저에서는 UI 미리 보기, 대본 편집, 참조 오디오 듣기만 가능합니다."
+  },
+  "@yovoice.error.recordTooShort": {
+    "defaultMessage": "최소 1초 이상 녹음하세요."
+  },
+  "@yovoice.error.requestInvalid": {
+    "defaultMessage": "잘못된 요청 매개변수입니다."
+  },
+  "@yovoice.error.runtimeArchiveLink": {
+    "defaultMessage": "런타임에 지원하지 않는 링크나 특수 파일이 포함되어 있습니다."
+  },
+  "@yovoice.error.runtimeArchivePath": {
+    "defaultMessage": "압축 파일에 잘못된 경로가 포함되어 있습니다."
+  },
+  "@yovoice.error.runtimeArchiveSize": {
+    "defaultMessage": "런타임 압축 해제 크기가 비정상입니다."
+  },
+  "@yovoice.error.runtimeMissing": {
+    "defaultMessage": "먼저 설정에서 추론 엔진을 설치하세요."
+  },
+  "@yovoice.error.runtimeRequired": {
+    "defaultMessage": "먼저 선택한 장치용 추론 런타임을 설치하거나 업데이트하세요."
+  },
+  "@yovoice.error.runtimeUnique": {
+    "defaultMessage": "런타임 압축 파일에 추론 서버가 정확히 하나 포함되어 있지 않습니다."
+  },
+  "@yovoice.error.stateCorrupt": {
+    "defaultMessage": "로컬 기록을 읽을 수 없습니다."
+  },
+  "@yovoice.error.stateSaveFailed": {
+    "defaultMessage": "상태를 저장하지 못했습니다."
+  },
+  "@yovoice.error.textRequired": {
+    "defaultMessage": "대본을 1~12000자로 입력하세요."
+  },
+  "@yovoice.error.titleLength": {
+    "defaultMessage": "제목은 1~120자여야 합니다."
+  },
+  "@yovoice.error.trimTooShort": {
+    "defaultMessage": "자른 후 최소 1초 이상 남겨야 합니다."
+  },
+  "@yovoice.error.unknown": {
+    "defaultMessage": "문제가 발생했습니다. 다시 시도하세요."
+  },
+  "@yovoice.error.voiceBusyDelete": {
+    "defaultMessage": "음성을 삭제하려면 생성이 끝날 때까지 기다리세요."
+  },
+  "@yovoice.error.voiceRequired": {
+    "defaultMessage": "먼저 음성 참조 오디오를 추가하세요."
+  },
+  "@yovoice.error.voxModeInvalid": {
+    "defaultMessage": "잘못된 VoxCPM2 생성 모드입니다."
+  },
+  "@yovoice.error.voxParams": {
+    "defaultMessage": "VoxCPM2 매개변수가 범위를 벗어났습니다."
+  },
+  "@yovoice.error.voxReferenceRequired": {
+    "defaultMessage": "정밀 클론에는 참조 오디오의 대본이 필요합니다."
+  },
+  "@yovoice.error.voxTextLimits": {
+    "defaultMessage": "음성 설명 또는 참조 대본이 제한을 초과합니다."
+  },
+  "@yovoice.language.ar": {
+    "defaultMessage": "아랍어"
+  },
+  "@yovoice.language.en": {
+    "defaultMessage": "영어"
+  },
+  "@yovoice.language.es": {
+    "defaultMessage": "스페인어"
+  },
+  "@yovoice.language.ja": {
+    "defaultMessage": "일본어"
+  },
+  "@yovoice.language.zh": {
+    "defaultMessage": "중국어"
+  },
+  "@yovoice.library.addFirstVoice": {
+    "defaultMessage": "참조 오디오 추가"
+  },
+  "@yovoice.library.addVoice": {
+    "defaultMessage": "참조 오디오 추가"
+  },
+  "@yovoice.library.emptyHistoryTitle": {
+    "defaultMessage": "아직 버전이 없습니다"
+  },
+  "@yovoice.library.emptyVoicesTitle": {
+    "defaultMessage": "아직 참조 오디오가 없습니다"
+  },
+  "@yovoice.library.voicesTitle": {
+    "defaultMessage": "사운드 라이브러리"
+  },
+  "@yovoice.media.delete": {
+    "defaultMessage": "{noun} {name} 삭제"
+  },
+  "@yovoice.media.deleteBody": {
+    "defaultMessage": "“{name}”과(와) 해당 오디오 파일이 영구적으로 삭제됩니다."
+  },
+  "@yovoice.media.deleteConfirm": {
+    "defaultMessage": "{noun} 삭제"
+  },
+  "@yovoice.media.deleteHistoryExtra": {
+    "defaultMessage": "대본과 참조 음성은 유지됩니다."
+  },
+  "@yovoice.media.deleteTitle": {
+    "defaultMessage": "이 {noun}을(를) 삭제할까요?"
+  },
+  "@yovoice.media.deleteVoiceExtra": {
+    "defaultMessage": "이 음성을 사용하는 프로젝트는 다시 선택해야 합니다. 생성된 오디오는 유지됩니다."
+  },
+  "@yovoice.media.name": {
+    "defaultMessage": "이름"
+  },
+  "@yovoice.media.nounHistory": {
+    "defaultMessage": "오디오"
+  },
+  "@yovoice.media.nounVoice": {
+    "defaultMessage": "음성"
+  },
+  "@yovoice.media.rename": {
+    "defaultMessage": "{noun} {name} 이름 변경"
+  },
+  "@yovoice.media.renameTitle": {
+    "defaultMessage": "{noun} 이름 변경"
+  },
+  "@yovoice.media.reveal": {
+    "defaultMessage": "{name} 위치 표시"
+  },
+  "@yovoice.media.saveName": {
+    "defaultMessage": "이름 저장"
+  },
+  "@yovoice.nav.deleteProject": {
+    "defaultMessage": "프로젝트 삭제: {title}"
+  },
+  "@yovoice.nav.main": {
+    "defaultMessage": "주 탐색"
+  },
+  "@yovoice.nav.recent": {
+    "defaultMessage": "최근 항목"
+  },
+  "@yovoice.nav.resize": {
+    "defaultMessage": "사이드바 크기 조정"
+  },
+  "@yovoice.nav.settings": {
+    "defaultMessage": "설정"
+  },
+  "@yovoice.player.audition": {
+    "defaultMessage": "{name} 미리 듣기"
+  },
+  "@yovoice.player.mute": {
+    "defaultMessage": "음소거"
+  },
+  "@yovoice.player.stop": {
+    "defaultMessage": "정지"
+  },
+  "@yovoice.player.pause": {
+    "defaultMessage": "일시 정지"
+  },
+  "@yovoice.player.play": {
+    "defaultMessage": "재생"
+  },
+  "@yovoice.player.previousVersion": {
+    "defaultMessage": "이전 버전"
+  },
+  "@yovoice.player.nextVersion": {
+    "defaultMessage": "다음 버전"
+  },
+  "@yovoice.player.progress": {
+    "defaultMessage": "재생 진행률"
+  },
+  "@yovoice.player.progressValue": {
+    "defaultMessage": "{current} / {total}"
+  },
+  "@yovoice.player.reveal": {
+    "defaultMessage": "위치 열기"
+  },
+  "@yovoice.player.unavailable": {
+    "defaultMessage": "오디오 파일이 없거나 읽을 수 없습니다"
+  },
+  "@yovoice.player.unmute": {
+    "defaultMessage": "음소거 해제"
+  },
+  "@yovoice.player.volume": {
+    "defaultMessage": "볼륨"
+  },
+  "@yovoice.player.zoomFit": {
+    "defaultMessage": "전체 트랙 맞추기"
+  },
+  "@yovoice.player.zoomGroup": {
+    "defaultMessage": "트랙 확대/축소"
+  },
+  "@yovoice.player.zoomIn": {
+    "defaultMessage": "트랙 확대"
+  },
+  "@yovoice.player.zoomOut": {
+    "defaultMessage": "트랙 축소"
+  },
+  "@yovoice.selection.adjustPronunciation": {
+    "defaultMessage": "발음 조정"
+  },
+  "@yovoice.selection.aria": {
+    "defaultMessage": "선택한 텍스트 작업"
+  },
+  "@yovoice.settings.backend.vulkan": {
+    "defaultMessage": "Vulkan GPU · 실험적"
+  },
+  "@yovoice.settings.changeLocation": {
+    "defaultMessage": "위치 변경"
+  },
+  "@yovoice.settings.closeLicense": {
+    "defaultMessage": "라이선스 닫기"
+  },
+  "@yovoice.settings.computeDevice": {
+    "defaultMessage": "연산 장치"
+  },
+  "@yovoice.settings.defaultDirectory": {
+    "defaultMessage": "앱 데이터 디렉터리 / models"
+  },
+  "@yovoice.settings.diagnostics": {
+    "defaultMessage": "진단"
+  },
+  "@yovoice.settings.download.failed": {
+    "defaultMessage": "다운로드 미완료"
+  },
+  "@yovoice.settings.download.paused": {
+    "defaultMessage": "일시 정지됨"
+  },
+  "@yovoice.settings.download.queued": {
+    "defaultMessage": "대기 중"
+  },
+  "@yovoice.settings.download.running": {
+    "defaultMessage": "다운로드 중"
+  },
+  "@yovoice.settings.download.verifying": {
+    "defaultMessage": "확인 중"
+  },
+  "@yovoice.settings.downloadModel": {
+    "defaultMessage": "모델 다운로드"
+  },
+  "@yovoice.settings.downloadProgress": {
+    "defaultMessage": "{name} {precision} 다운로드 진행률"
+  },
+  "@yovoice.settings.downloadSource": {
+    "defaultMessage": "다운로드 소스"
+  },
+  "@yovoice.settings.inUse": {
+    "defaultMessage": "사용 중"
+  },
+  "@yovoice.settings.installRuntime": {
+    "defaultMessage": "런타임 설치"
+  },
+  "@yovoice.settings.licenseBlurb": {
+    "defaultMessage": "OmniVoice: 비상업적 용도로만 사용 가능"
+  },
+  "@yovoice.settings.licenseButton": {
+    "defaultMessage": "IndexTTS 라이선스"
+  },
+  "@yovoice.settings.licenseTitle": {
+    "defaultMessage": "모델 라이선스"
+  },
+  "@yovoice.settings.modelDesc.25": {
+    "defaultMessage": "중국어, 영어, 일본어, 스페인어, 아랍어"
+  },
+  "@yovoice.settings.modelDesc.basic": {
+    "defaultMessage": "중국어, 영어"
+  },
+  "@yovoice.settings.modelDesc.vox": {
+    "defaultMessage": "30개 언어 · 48 kHz · 음성 디자인 및 클론"
+  },
+  "@yovoice.settings.modelDirectory": {
+    "defaultMessage": "모델 저장 위치"
+  },
+  "@yovoice.settings.openFolder": {
+    "defaultMessage": "폴더 열기"
+  },
+  "@yovoice.settings.openLogs": {
+    "defaultMessage": "로그 폴더 열기"
+  },
+  "@yovoice.settings.reinstallRuntime": {
+    "defaultMessage": "재설치"
+  },
+  "@yovoice.settings.updateRuntime": {
+    "defaultMessage": "{version}(으)로 업그레이드"
+  },
+  "@yovoice.settings.removeBlocked": {
+    "defaultMessage": "이 모델을 제거하기 전에 관련 작업을 완료하세요."
+  },
+  "@yovoice.settings.performanceFirst": {
+    "defaultMessage": "성능 우선"
+  },
+  "@yovoice.settings.performanceFirstHint": {
+    "defaultMessage": "생성 속도가 빨라지지만 VRAM 사용량이 늘어납니다"
+  },
+  "@yovoice.settings.removeModel": {
+    "defaultMessage": "모델 제거"
+  },
+  "@yovoice.settings.removeTooltip": {
+    "defaultMessage": "모델 등록을 해제하고 로컬 파일은 유지합니다"
+  },
+  "@yovoice.settings.removeManagedTooltip": {
+    "defaultMessage": "모델을 제거하고 다운로드한 파일을 삭제해 디스크 공간을 확보합니다"
+  },
+  "@yovoice.settings.resumeDownload": {
+    "defaultMessage": "다운로드 재개"
+  },
+  "@yovoice.settings.runtime": {
+    "defaultMessage": "추론 런타임"
+  },
+  "@yovoice.settings.runtimeMissing": {
+    "defaultMessage": "준비 안 됨 · 선택한 장치용 런타임을 설치하세요"
+  },
+  "@yovoice.settings.runtimeOutdated": {
+    "defaultMessage": "업데이트 필요 · 이 버전에는 audio.cpp {version} 이상이 필요합니다"
+  },
+  "@yovoice.settings.runtimeReady": {
+    "defaultMessage": "설치됨 · 생성 준비 완료"
+  },
+  "@yovoice.settings.runtimeUpgradable": {
+    "defaultMessage": "준비됨 · audio.cpp {version}(으)로 업그레이드 가능"
+  },
+  "@yovoice.settings.source.huggingface": {
+    "defaultMessage": "Hugging Face"
+  },
+  "@yovoice.settings.source.mirror": {
+    "defaultMessage": "HF Mirror · 타사"
+  },
+  "@yovoice.settings.source.modelscope": {
+    "defaultMessage": "ModelScope"
+  },
+  "@yovoice.settings.tabEngine": {
+    "defaultMessage": "추론 엔진"
+  },
+  "@yovoice.settings.tabGeneral": {
+    "defaultMessage": "일반"
+  },
+  "@yovoice.settings.tabModels": {
+    "defaultMessage": "음성 모델"
+  },
+  "@yovoice.settings.tabModelLibrary": {
+    "defaultMessage": "모델"
+  },
+  "@yovoice.settings.tabAsrModels": {
+    "defaultMessage": "음성 인식 모델"
+  },
+  "@yovoice.settings.title": {
+    "defaultMessage": "설정"
+  },
+  "@yovoice.settings.uiLocale": {
+    "defaultMessage": "인터페이스 언어"
+  },
+  "@yovoice.settings.verified": {
+    "defaultMessage": "확인됨"
+  },
+  "@yovoice.voice.addTitle": {
+    "defaultMessage": "참조 오디오 추가"
+  },
+  "@yovoice.voice.audition": {
+    "defaultMessage": "{name} 미리 듣기"
+  },
+  "@yovoice.voice.closeAdd": {
+    "defaultMessage": "음성 추가 닫기"
+  },
+  "@yovoice.voice.closePick": {
+    "defaultMessage": "음성 선택기 닫기"
+  },
+  "@yovoice.voice.crop": {
+    "defaultMessage": "자르기"
+  },
+  "@yovoice.voice.cropRange": {
+    "defaultMessage": "유지할 범위"
+  },
+  "@yovoice.voice.cropTitle": {
+    "defaultMessage": "자르기 · {name}"
+  },
+  "@yovoice.voice.croppedSuffix": {
+    "defaultMessage": " · 자름"
+  },
+  "@yovoice.voice.defaultName": {
+    "defaultMessage": "내 음성"
+  },
+  "@yovoice.voice.import": {
+    "defaultMessage": "참조 오디오 가져오기"
+  },
+  "@yovoice.voice.pickTitle": {
+    "defaultMessage": "참조 오디오 선택"
+  },
+  "@yovoice.voice.record": {
+    "defaultMessage": "음성 녹음"
+  },
+  "@yovoice.voice.recordName": {
+    "defaultMessage": "녹음 이름"
+  },
+  "@yovoice.voice.saveCrop": {
+    "defaultMessage": "새 음성으로 저장"
+  },
+  "@yovoice.voice.startRecord": {
+    "defaultMessage": "녹음 시작"
+  },
+  "@yovoice.vox.clone": {
+    "defaultMessage": "음성 클론"
+  },
+  "@yovoice.vox.continuation": {
+    "defaultMessage": "정밀 클론"
+  },
+  "@yovoice.vox.design": {
+    "defaultMessage": "음성 디자인"
+  },
+  "@yovoice.vox.generationMode": {
+    "defaultMessage": "생성 모드"
+  },
+  "@yovoice.vox.guidanceScale": {
+    "defaultMessage": "가이던스 강도"
+  },
+  "@yovoice.vox.inferenceSteps": {
+    "defaultMessage": "추론 단계"
+  },
+  "@yovoice.vox.referenceText": {
+    "defaultMessage": "참조 오디오 대본"
+  },
+  "@yovoice.vox.referenceTextPlaceholder": {
+    "defaultMessage": "참조 오디오에서 말하는 내용"
+  },
+  "@yovoice.vox.styleGuidance": {
+    "defaultMessage": "스타일 지시 (선택 사항)"
+  },
+  "@yovoice.vox.stylePlaceholder": {
+    "defaultMessage": "예: 즐겁게, 가벼운 속도로."
+  },
+  "@yovoice.vox.voiceDescription": {
+    "defaultMessage": "음성 설명"
+  },
+  "@yovoice.vox.voiceDescriptionPlaceholder": {
+    "defaultMessage": "예: 부드러운 여성 목소리, 여유로운 속도. 비워 두면 자연스럽게 읽습니다"
+  },
+  "@yovoice.breeze.voiceDescriptionPlaceholder": {
+    "defaultMessage": "예: 따뜻한 여성 목소리, 안정된 속도, 또렷한 발음. 비워 두면 자연스럽게 읽습니다"
+  },
+  "@yovoice.breeze.instructionHelp": {
+    "defaultMessage": "텍스트와 같은 언어로 속도, 감정, 어조를 설명하세요. 영어 텍스트에는 (laugh) 또는 (sigh)를, 중국어 텍스트에는 [笑] 또는 [叹气]를 넣을 수 있습니다."
+  },
+  "@yovoice.breeze.referenceTextHelp": {
+    "defaultMessage": "반복되는 부분까지 포함해 참조 오디오에서 말하는 내용을 정확히 입력하세요. 배경 소음이 없는 깨끗한 음성 5~15초를 사용하세요."
+  },
+  "@yovoice.reference.transcript": {
+    "defaultMessage": "참조 대본 (선택 사항)"
+  },
+  "@yovoice.reference.transcriptHelp": {
+    "defaultMessage": "정확한 대본은 클론 품질을 높여 줍니다. 비워 두면 음색만 사용합니다."
+  },
+  "@yovoice.settings.modelDesc.omni": {
+    "defaultMessage": "다국어 · 음성 디자인 및 클론"
+  },
+  "@yovoice.settings.modelDesc.breeze": {
+    "defaultMessage": "중국어, 영어 · 음성 디자인 및 클론 · GPU 권장. 모델 라이선스상 연구 및 비상업적 용도로만 사용할 수 있습니다."
+  },
+  "@yovoice.settings.modelDesc.ming": {
+    "defaultMessage": "7개 언어 · 음성 디자인 및 복제 · 44.1 kHz"
+  },
+  "@yovoice.options.trim_silence": {
+    "defaultMessage": "무음 제거"
+  },
+  "@yovoice.settings.modelDesc.qwen": {
+    "defaultMessage": "10개 언어 · 참조 음성 클론"
+  },
+  "@yovoice.options.text_chunk_size": {
+    "defaultMessage": "텍스트 분할 크기 (0은 모델 기본값)"
+  },
+  "@yovoice.options.text_chunk_mode": {
+    "defaultMessage": "텍스트 분할 방식"
+  },
+  "@yovoice.options.max_tokens": {
+    "defaultMessage": "최대 생성 토큰 수"
+  },
+  "@yovoice.options.voxcpm2.chunk_strategy": {
+    "defaultMessage": "장문 처리 방식"
+  },
+  "@yovoice.options.num_inference_steps": {
+    "defaultMessage": "추론 단계"
+  },
+  "@yovoice.options.guidance_scale": {
+    "defaultMessage": "가이던스 스케일"
+  },
+  "@yovoice.options.audio_chunk_duration": {
+    "defaultMessage": "자동 분할 길이 (초)"
+  },
+  "@yovoice.options.audio_chunk_threshold": {
+    "defaultMessage": "자동 분할 임계값 (초)"
+  },
+  "@yovoice.options.do_sample": {
+    "defaultMessage": "샘플링"
+  },
+  "@yovoice.options.temperature": {
+    "defaultMessage": "온도"
+  },
+  "@yovoice.options.top_k": {
+    "defaultMessage": "Top K"
+  },
+  "@yovoice.options.top_p": {
+    "defaultMessage": "Top P"
+  },
+  "@yovoice.options.depth_temperature": {
+    "defaultMessage": "깊이 디코더 온도"
+  },
+  "@yovoice.options.repetition_penalty": {
+    "defaultMessage": "반복 페널티"
+  },
+  "@yovoice.options.subtalker_do_sample": {
+    "defaultMessage": "Subtalker 샘플링"
+  },
+  "@yovoice.options.subtalker_temperature": {
+    "defaultMessage": "Subtalker 온도"
+  },
+  "@yovoice.options.subtalker_top_k": {
+    "defaultMessage": "Subtalker Top K"
+  },
+  "@yovoice.options.subtalker_top_p": {
+    "defaultMessage": "Subtalker Top P"
+  },
+  "@yovoice.reference.auto": {
+    "defaultMessage": "자동"
+  },
+  "@yovoice.reference.speaker": {
+    "defaultMessage": "기본 제공 음성"
+  },
+  "@yovoice.reference.voiceDesignHelp": {
+    "defaultMessage": "음색, 감정, 말하는 스타일을 설명하세요."
+  },
+  "@yovoice.reference.omniLanguage": {
+    "defaultMessage": "언어 힌트 (비워 두면 자동)"
+  },
+  "@yovoice.reference.gender": {
+    "defaultMessage": "성별"
+  },
+  "@yovoice.reference.age": {
+    "defaultMessage": "나이"
+  },
+  "@yovoice.reference.pitch": {
+    "defaultMessage": "음높이"
+  },
+  "@yovoice.reference.delivery": {
+    "defaultMessage": "발성"
+  },
+  "@yovoice.reference.accent": {
+    "defaultMessage": "억양"
+  },
+  "@yovoice.reference.dialect": {
+    "defaultMessage": "방언"
+  },
+  "@yovoice.reference.tags": {
+    "defaultMessage": "비언어적 소리"
+  },
+  "@yovoice.reference.male": {
+    "defaultMessage": "남성"
+  },
+  "@yovoice.reference.female": {
+    "defaultMessage": "여성"
+  },
+  "@yovoice.reference.child": {
+    "defaultMessage": "어린이"
+  },
+  "@yovoice.reference.teenager": {
+    "defaultMessage": "청소년"
+  },
+  "@yovoice.reference.young adult": {
+    "defaultMessage": "청년"
+  },
+  "@yovoice.reference.middle-aged": {
+    "defaultMessage": "중년"
+  },
+  "@yovoice.reference.elderly": {
+    "defaultMessage": "노년"
+  },
+  "@yovoice.reference.very low pitch": {
+    "defaultMessage": "매우 낮은 음높이"
+  },
+  "@yovoice.reference.low pitch": {
+    "defaultMessage": "낮은 음높이"
+  },
+  "@yovoice.reference.moderate pitch": {
+    "defaultMessage": "보통 음높이"
+  },
+  "@yovoice.reference.high pitch": {
+    "defaultMessage": "높은 음높이"
+  },
+  "@yovoice.reference.very high pitch": {
+    "defaultMessage": "매우 높은 음높이"
+  },
+  "@yovoice.reference.whisper": {
+    "defaultMessage": "속삭임"
+  },
+  "@yovoice.reference.american accent": {
+    "defaultMessage": "미국 억양"
+  },
+  "@yovoice.reference.british accent": {
+    "defaultMessage": "영국 억양"
+  },
+  "@yovoice.reference.australian accent": {
+    "defaultMessage": "호주 억양"
+  },
+  "@yovoice.reference.chinese accent": {
+    "defaultMessage": "중국 억양"
+  },
+  "@yovoice.reference.canadian accent": {
+    "defaultMessage": "캐나다 억양"
+  },
+  "@yovoice.reference.indian accent": {
+    "defaultMessage": "인도 억양"
+  },
+  "@yovoice.reference.korean accent": {
+    "defaultMessage": "한국 억양"
+  },
+  "@yovoice.reference.portuguese accent": {
+    "defaultMessage": "포르투갈 억양"
+  },
+  "@yovoice.reference.russian accent": {
+    "defaultMessage": "러시아 억양"
+  },
+  "@yovoice.reference.japanese accent": {
+    "defaultMessage": "일본 억양"
+  },
+  "@yovoice.reference.河南话": {
+    "defaultMessage": "河南话"
+  },
+  "@yovoice.reference.陕西话": {
+    "defaultMessage": "陕西话"
+  },
+  "@yovoice.reference.四川话": {
+    "defaultMessage": "四川话"
+  },
+  "@yovoice.reference.贵州话": {
+    "defaultMessage": "贵州话"
+  },
+  "@yovoice.reference.云南话": {
+    "defaultMessage": "云南话"
+  },
+  "@yovoice.reference.桂林话": {
+    "defaultMessage": "桂林话"
+  },
+  "@yovoice.reference.济南话": {
+    "defaultMessage": "济南话"
+  },
+  "@yovoice.reference.石家庄话": {
+    "defaultMessage": "石家庄话"
+  },
+  "@yovoice.reference.甘肃话": {
+    "defaultMessage": "甘肃话"
+  },
+  "@yovoice.reference.宁夏话": {
+    "defaultMessage": "宁夏话"
+  },
+  "@yovoice.reference.青岛话": {
+    "defaultMessage": "青岛话"
+  },
+  "@yovoice.reference.东北话": {
+    "defaultMessage": "东北话"
+  },
+  "@yovoice.language.ko": {
+    "defaultMessage": "한국어"
+  },
+  "@yovoice.language.de": {
+    "defaultMessage": "독일어"
+  },
+  "@yovoice.language.fr": {
+    "defaultMessage": "프랑스어"
+  },
+  "@yovoice.language.ru": {
+    "defaultMessage": "러시아어"
+  },
+  "@yovoice.language.pt": {
+    "defaultMessage": "포르투갈어"
+  },
+  "@yovoice.language.it": {
+    "defaultMessage": "이탈리아어"
+  },
+  "@yovoice.options.value.default": {
+    "defaultMessage": "문장 단위"
+  },
+  "@yovoice.options.value.tag_aware": {
+    "defaultMessage": "태그 유지"
+  },
+  "@yovoice.options.value.japanese": {
+    "defaultMessage": "일본어"
+  },
+  "@yovoice.options.value.endline": {
+    "defaultMessage": "줄 단위"
+  },
+  "@yovoice.options.value.continuation": {
+    "defaultMessage": "이어서 생성"
+  },
+  "@yovoice.options.value.stateless": {
+    "defaultMessage": "독립 생성"
+  },
+  "@yovoice.settings.modelDesc.qwen.base": {
+    "defaultMessage": "참조 음성 클론 · 대본 선택 사항"
+  },
+  "@yovoice.settings.modelDesc.qwen.customvoice": {
+    "defaultMessage": "기본 제공 음성 9개 · 스타일 지시"
+  },
+  "@yovoice.settings.modelDesc.qwen.voicedesign": {
+    "defaultMessage": "텍스트 설명으로 음성 디자인"
+  },
+  "@yovoice.error.voiceDescriptionRequired": {
+    "defaultMessage": "음성 설명을 입력하세요."
+  },
+  "@yovoice.error.omniAttributes": {
+    "defaultMessage": "OmniVoice에는 지원되는 음성 속성이 필요하며, 범주마다 값은 하나만 지정할 수 있습니다."
+  },
+  "@yovoice.error.speakerInvalid": {
+    "defaultMessage": "지원되는 기본 제공 음성을 선택하세요."
+  },
+  "@yovoice.reference.speaker.Vivian": {
+    "defaultMessage": "밝은 젊은 여성 · 중국어"
+  },
+  "@yovoice.reference.speaker.Serena": {
+    "defaultMessage": "부드러운 젊은 여성 · 중국어"
+  },
+  "@yovoice.reference.speaker.Uncle_Fu": {
+    "defaultMessage": "중후한 성인 남성 · 중국어"
+  },
+  "@yovoice.reference.speaker.Dylan": {
+    "defaultMessage": "자연스러운 젊은 남성 · 베이징 방언"
+  },
+  "@yovoice.reference.speaker.Eric": {
+    "defaultMessage": "약간 허스키한 남성 · 쓰촨 방언"
+  },
+  "@yovoice.reference.speaker.Ryan": {
+    "defaultMessage": "역동적인 남성 · 영어"
+  },
+  "@yovoice.reference.speaker.Aiden": {
+    "defaultMessage": "또렷한 남성 · 미국 영어"
+  },
+  "@yovoice.reference.speaker.Ono_Anna": {
+    "defaultMessage": "경쾌한 여성 · 일본어"
+  },
+  "@yovoice.reference.speaker.Sohee": {
+    "defaultMessage": "따뜻한 여성 · 한국어"
+  },
+  "@yovoice.options.duration": {
+    "defaultMessage": "목표 길이 (초, 0은 자동)"
+  },
+  "@yovoice.options.denoise": {
+    "defaultMessage": "참조 노이즈 제거"
+  },
+  "@yovoice.options.preprocess_prompt": {
+    "defaultMessage": "프롬프트 전처리"
+  },
+  "@yovoice.options.postprocess_output": {
+    "defaultMessage": "출력 후처리"
+  },
+  "@yovoice.options.t_shift": {
+    "defaultMessage": "확산 시간 이동"
+  },
+  "@yovoice.options.layer_penalty_factor": {
+    "defaultMessage": "레이어 페널티 계수"
+  },
+  "@yovoice.options.position_temperature": {
+    "defaultMessage": "위치 온도"
+  },
+  "@yovoice.options.class_temperature": {
+    "defaultMessage": "클래스 온도"
+  },
+  "@yovoice.options.min_tokens": {
+    "defaultMessage": "최소 생성 토큰 수"
+  },
+  "@yovoice.options.retry_badcase": {
+    "defaultMessage": "비정상 생성 재시도"
+  },
+  "@yovoice.options.retry_badcase_max_times": {
+    "defaultMessage": "최대 재시도 횟수"
+  },
+  "@yovoice.options.retry_badcase_ratio_threshold": {
+    "defaultMessage": "비정상 길이 비율 임계값"
+  },
+  "@yovoice.error.omniReferenceRequired": {
+    "defaultMessage": "OmniVoice 클론에는 참조 대본이 필요합니다."
+  },
+  "@yovoice.error.referenceTextRequired": {
+    "defaultMessage": "{model} 클론에는 전체 참조 대본이 필요합니다."
+  },
+  "@yovoice.settings.modelDesc.kokoro": {
+    "defaultMessage": "프리셋 음성 · 다국어"
+  },
+  "@yovoice.language.en-us": {
+    "defaultMessage": "영어 (미국)"
+  },
+  "@yovoice.language.en-gb": {
+    "defaultMessage": "영어 (영국)"
+  },
+  "@yovoice.language.fr-fr": {
+    "defaultMessage": "프랑스어"
+  },
+  "@yovoice.language.pt-br": {
+    "defaultMessage": "포르투갈어 (브라질)"
+  },
+  "@yovoice.language.hi": {
+    "defaultMessage": "힌디어"
+  },
+  "@yovoice.nav.characters": {
+    "defaultMessage": "사운드 라이브러리"
+  },
+  "@yovoice.character.create": {
+    "defaultMessage": "캐릭터 만들기"
+  },
+  "@yovoice.character.saveAs": {
+    "defaultMessage": "캐릭터로 저장"
+  },
+  "@yovoice.character.choose": {
+    "defaultMessage": "캐릭터 선택"
+  },
+  "@yovoice.character.edit": {
+    "defaultMessage": "캐릭터 편집"
+  },
+  "@yovoice.character.name": {
+    "defaultMessage": "캐릭터 이름"
+  },
+  "@yovoice.character.demo": {
+    "defaultMessage": "미리 듣기 대본"
+  },
+  "@yovoice.character.example": {
+    "defaultMessage": "안녕하세요, 만나서 반가워요. 우리 이야기를 더 많은 사람에게 들려줘요."
+  },
+  "@yovoice.character.copy": {
+    "defaultMessage": "다른 캐릭터로 저장"
+  },
+  "@yovoice.character.apply": {
+    "defaultMessage": "캐릭터 사용"
+  },
+  "@yovoice.character.preview": {
+    "defaultMessage": "데모 생성"
+  },
+  "@yovoice.character.regenerate": {
+    "defaultMessage": "데모 다시 생성"
+  },
+  "@yovoice.character.ready": {
+    "defaultMessage": "데모 준비됨"
+  },
+  "@yovoice.character.stale": {
+    "defaultMessage": "데모가 최신 상태가 아님"
+  },
+  "@yovoice.character.emptyPreview": {
+    "defaultMessage": "아직 데모가 없습니다"
+  },
+  "@yovoice.character.empty": {
+    "defaultMessage": "아직 캐릭터가 없습니다"
+  },
+  "@yovoice.character.delete": {
+    "defaultMessage": "캐릭터 삭제"
+  },
+  "@yovoice.character.deleteConfirm": {
+    "defaultMessage": "라이브러리에서 이 캐릭터를 삭제합니다. 기존 프로젝트에 저장된 설정은 유지됩니다."
+  },
+  "@yovoice.character.missingVoice": {
+    "defaultMessage": "참조 음성이 없습니다. 다른 음성을 선택하세요."
+  },
+  "@yovoice.character.close": {
+    "defaultMessage": "뒤로"
+  },
+  "@yovoice.character.listen": {
+    "defaultMessage": "데모 재생"
+  },
+  "@yovoice.voice.save": {
+    "defaultMessage": "참조 오디오로 저장"
+  },
+  "@yovoice.voice.edit": {
+    "defaultMessage": "음성 정보 편집"
+  },
+  "@yovoice.voice.name": {
+    "defaultMessage": "음성 이름"
+  },
+  "@yovoice.voice.transcript": {
+    "defaultMessage": "참조 대본"
+  },
+  "@yovoice.recognize.action": {
+    "defaultMessage": "텍스트 인식"
+  },
+  "@yovoice.recognize.working": {
+    "defaultMessage": "인식 중…"
+  },
+  "@yovoice.recognize.hint": {
+    "defaultMessage": "음성 인식 모델로 음성 샘플을 텍스트로 변환해 채웁니다. 참조 텍스트가 없는 샘플에는 결과도 저장됩니다"
+  },
+  "@yovoice.recognize.needVoice": {
+    "defaultMessage": "먼저 참조 음성을 선택하세요"
+  },
+  "@yovoice.voice.sourceGeneration": {
+    "defaultMessage": "생성된 오디오"
+  },
+  "@yovoice.voice.sourceImport": {
+    "defaultMessage": "가져옴 / 녹음함"
+  },
+  "@yovoice.voice.saved": {
+    "defaultMessage": "음성 저장"
+  },
+  "@yovoice.error.voiceInUse": {
+    "defaultMessage": "이 음성은 캐릭터에서 사용 중입니다. 먼저 해당 참조를 교체하거나 제거하세요."
+  },
+  "@yovoice.error.characterInvalid": {
+    "defaultMessage": "캐릭터 또는 음성 정보가 잘못되었습니다. 이름, 대본 길이, 기록을 확인하세요."
+  },
+  "@yovoice.character.clearReferences": {
+    "defaultMessage": "음성 참조 제거"
+  },
+  "@yovoice.character.search": {
+    "defaultMessage": "캐릭터 검색"
+  },
+  "@yovoice.character.noResults": {
+    "defaultMessage": "일치하는 캐릭터가 없습니다. 다른 검색어를 입력해 보세요."
+  },
+  "@yovoice.character.nameLimit": {
+    "defaultMessage": "캐릭터 이름은 120자 이하여야 합니다."
+  },
+  "@yovoice.library.nameRequired": {
+    "defaultMessage": "저장하려면 이름을 입력하세요."
+  },
+  "@yovoice.library.textLimit": {
+    "defaultMessage": "대본은 2000자 이하여야 합니다."
+  },
+  "@yovoice.voice.nameLimit": {
+    "defaultMessage": "음성 이름은 100자 이하여야 합니다."
+  },
+  "@yovoice.voice.durationLimit": {
+    "defaultMessage": "이 오디오는 1~60초여야 합니다. 다른 기록 클립을 선택하세요."
+  },
+  "@yovoice.library.searchVoices": {
+    "defaultMessage": "참조 오디오 검색"
+  },
+  "@yovoice.library.searchHistory": {
+    "defaultMessage": "버전 검색"
+  },
+  "@yovoice.library.noSearchResults": {
+    "defaultMessage": "일치하는 결과가 없습니다"
+  },
+  "@yovoice.library.showEarlier": {
+    "defaultMessage": "이전 {n}개 더 보기"
+  },
+  "@yovoice.settings.modelDesc.kokoroOfficial": {
+    "defaultMessage": "8개 언어 · 음성 49개 · 일본어 미지원"
+  },
+  "@yovoice.subtitle.import": {
+    "defaultMessage": "자막 가져오기"
+  },
+  "@yovoice.subtitle.file": {
+    "defaultMessage": "자막 파일"
+  },
+  "@yovoice.subtitle.invalid": {
+    "defaultMessage": "잘못된 자막입니다. 최대 2MB, 큐 2000개, 화자 100명, 12000자 이내의 SRT, VTT 또는 ASS/SSA 파일을 사용하세요. 타임스탬프와 화자 지정을 확인하세요."
+  },
+  "@yovoice.subtitle.encoding": {
+    "defaultMessage": "자막을 디코딩할 수 없습니다. UTF-8 또는 BOM이 있는 UTF-16으로 저장하세요."
+  },
+  "@yovoice.subtitle.speaker": {
+    "defaultMessage": "화자 {n}"
+  },
+  "@yovoice.subtitle.currentSettings": {
+    "defaultMessage": "기본 음성"
+  },
+  "@yovoice.subtitle.savedCharacter": {
+    "defaultMessage": "저장된 캐릭터 설정"
+  },
+  "@yovoice.subtitle.addSpeaker": {
+    "defaultMessage": "화자 추가"
+  },
+  "@yovoice.subtitle.lineSpeaker": {
+    "defaultMessage": "큐 {n} 화자"
+  },
+  "@yovoice.subtitle.lineText": {
+    "defaultMessage": "큐 {n} 텍스트"
+  },
+  "@yovoice.subtitle.previous": {
+    "defaultMessage": "이전"
+  },
+  "@yovoice.subtitle.next": {
+    "defaultMessage": "다음"
+  },
+  "@yovoice.subtitle.progress": {
+    "defaultMessage": "자막 생성 중 {n} / {total}"
+  },
+  "@yovoice.subtitle.addCue": {
+    "defaultMessage": "줄 추가"
+  },
+  "@yovoice.subtitle.customSettings": {
+    "defaultMessage": "사용자 지정 음성"
+  },
+  "@yovoice.subtitle.settings": {
+    "defaultMessage": "화자 설정"
+  },
+  "@yovoice.subtitle.cues": {
+    "defaultMessage": "자막 · 큐 {count}개"
+  },
+  "@yovoice.subtitle.showTimes": {
+    "defaultMessage": "타이밍 표시"
+  },
+  "@yovoice.subtitle.hideTimes": {
+    "defaultMessage": "타이밍 숨기기"
+  },
+  "@yovoice.timeline.invalid": {
+    "defaultMessage": "잘못된 타임라인입니다. 클립 범위를 확인하세요. 최대 트랙 32개, 클립 2000개, 24시간까지 지원합니다."
+  },
+  "@yovoice.timeline.inUse": {
+    "defaultMessage": "이 오디오는 프로젝트 타임라인에서 사용 중입니다. 먼저 해당 클립을 제거하세요."
+  },
+  "@yovoice.timeline.track": {
+    "defaultMessage": "트랙 {n}"
+  },
+  "@yovoice.timeline.add": {
+    "defaultMessage": "트랙 추가"
+  },
+  "@yovoice.timeline.resize": {
+    "defaultMessage": "타임라인 크기 조정"
+  },
+  "@yovoice.timeline.split": {
+    "defaultMessage": "클립 분할"
+  },
+  "@yovoice.timeline.removeClip": {
+    "defaultMessage": "클립 삭제"
+  },
+  "@yovoice.timeline.tracks": {
+    "defaultMessage": "트랙"
+  },
+  "@yovoice.timeline.mute": {
+    "defaultMessage": "{name} 음소거"
+  },
+  "@yovoice.timeline.unmute": {
+    "defaultMessage": "{name} 음소거 해제"
+  },
+  "@yovoice.timeline.removeTrack": {
+    "defaultMessage": "{name} 삭제 (빈 트랙만)"
+  },
+  "@yovoice.timeline.missing": {
+    "defaultMessage": "오디오 없음"
+  },
+  "@yovoice.timeline.importTo": {
+    "defaultMessage": "{name}에 오디오 추가"
+  },
+  "@yovoice.timeline.fromHistory": {
+    "defaultMessage": "버전에서 추가"
+  },
+  "@yovoice.timeline.fromYovoice": {
+    "defaultMessage": "yovoice에서 추가"
+  },
+  "@yovoice.timeline.addGeneration": {
+    "defaultMessage": "추가"
+  },
+  "@yovoice.nav.library": {
+    "defaultMessage": "사운드 라이브러리"
+  },
+  "@yovoice.project.new": {
+    "defaultMessage": "새 프로젝트"
+  },
+  "@yovoice.project.text": {
+    "defaultMessage": "음성 생성"
+  },
+  "@yovoice.project.story": {
+    "defaultMessage": "스토리 내레이션"
+  },
+  "@yovoice.project.search": {
+    "defaultMessage": "프로젝트 검색"
+  },
+  "@yovoice.project.empty": {
+    "defaultMessage": "아직 프로젝트가 없습니다"
+  },
+  "@yovoice.project.rename": {
+    "defaultMessage": "프로젝트 이름 변경"
+  },
+  "@yovoice.library.voicesTab": {
+    "defaultMessage": "캐릭터"
+  },
+  "@yovoice.library.referencesTab": {
+    "defaultMessage": "참조 오디오"
+  },
+  "@yovoice.library.target": {
+    "defaultMessage": "대상 선택"
+  },
+  "@yovoice.library.targetProject": {
+    "defaultMessage": "대상 프로젝트"
+  },
+  "@yovoice.library.targetSpeaker": {
+    "defaultMessage": "대상 캐릭터"
+  },
+  "@yovoice.library.narrator": {
+    "defaultMessage": "내레이터"
+  },
+  "@yovoice.library.newText": {
+    "defaultMessage": "새 텍스트 내레이션"
+  },
+  "@yovoice.library.apply": {
+    "defaultMessage": "캐릭터 적용"
+  },
+  "@yovoice.library.newVoice": {
+    "defaultMessage": "제목 없는 캐릭터"
+  },
+  "@yovoice.library.save": {
+    "defaultMessage": "캐릭터 저장"
+  },
+  "@yovoice.library.saveApply": {
+    "defaultMessage": "저장 후 적용"
+  },
+  "@yovoice.library.unsaved": {
+    "defaultMessage": "캐릭터 변경 사항을 저장할까요?"
+  },
+  "@yovoice.library.discard": {
+    "defaultMessage": "변경 사항 취소"
+  },
+  "@yovoice.library.continue": {
+    "defaultMessage": "계속 편집"
+  },
+  "@yovoice.app.saveFailed": {
+    "defaultMessage": "저장 실패. 다시 시도"
+  },
+  "@yovoice.subtitle.roleName": {
+    "defaultMessage": "캐릭터 이름"
+  },
+  "@yovoice.error.voiceReferenced": {
+    "defaultMessage": "참조 오디오를 “{names}”에서 사용 중입니다. 먼저 해당 참조를 교체하거나 제거하세요."
+  },
+  "@yovoice.voice.confirmSelection": {
+    "defaultMessage": "선택한 참조 사용"
+  },
+  "@yovoice.voice.rerecord": {
+    "defaultMessage": "다시 녹음"
+  },
+  "@yovoice.voice.stopRecord": {
+    "defaultMessage": "녹음 중지"
+  },
+  "@yovoice.voice.saveRecording": {
+    "defaultMessage": "녹음 저장"
+  },
+  "@yovoice.voice.recordPreview": {
+    "defaultMessage": "녹음 미리 듣기"
+  },
+  "@yovoice.voice.unsaved": {
+    "defaultMessage": "참조 오디오 변경 사항을 저장할까요?"
+  },
+  "@yovoice.timeline.undo": {
+    "defaultMessage": "실행 취소"
+  },
+  "@yovoice.timeline.redo": {
+    "defaultMessage": "다시 실행"
+  },
+  "@yovoice.timeline.trimStart": {
+    "defaultMessage": "시작점 (초)"
+  },
+  "@yovoice.timeline.trimEnd": {
+    "defaultMessage": "끝점 (초)"
+  },
+  "@yovoice.timeline.regenerate": {
+    "defaultMessage": "클립 다시 생성"
+  },
+  "@yovoice.timeline.export": {
+    "defaultMessage": "타임라인 내보내기"
+  },
+  "@yovoice.timeline.exportConfirm": {
+    "defaultMessage": "WAV 내보내기"
+  },
+  "@yovoice.timeline.exportName": {
+    "defaultMessage": "파일 이름"
+  },
+  "@yovoice.timeline.emptyExport": {
+    "defaultMessage": "내보낼 오디오가 없습니다. 클립을 추가하거나 트랙 음소거를 해제하세요."
+  },
+  "@yovoice.timeline.exportLimit": {
+    "defaultMessage": "최대 1시간 길이의 타임라인만 내보낼 수 있습니다. 타임라인을 줄인 후 계속하세요."
+  },
+  "@yovoice.timeline.audio": {
+    "defaultMessage": "오디오"
+  },
+  "@yovoice.timeline.upload": {
+    "defaultMessage": "오디오 업로드"
+  },
+  "@yovoice.timeline.searchHistory": {
+    "defaultMessage": "생성된 오디오 검색"
+  },
+  "@yovoice.timeline.noHistory": {
+    "defaultMessage": "일치하는 생성 오디오가 없습니다"
+  },
+  "@yovoice.timeline.importDuration": {
+    "defaultMessage": "오디오 길이는 0.01초에서 1시간 사이여야 합니다."
+  },
+  "@yovoice.character.new": {
+    "defaultMessage": "새 캐릭터"
+  },
+  "@yovoice.history.audioActions": {
+    "defaultMessage": "오디오 작업"
+  },
+  "@yovoice.history.versions": {
+    "defaultMessage": "버전 기록"
+  },
+  "@yovoice.history.backProject": {
+    "defaultMessage": "뒤로"
+  },
+  "@yovoice.project.more": {
+    "defaultMessage": "추가 작업"
+  },
+  "@yovoice.project.created": {
+    "defaultMessage": "{date} 생성"
+  },
+  "@yovoice.project.new.story": {
+    "defaultMessage": "새 스토리"
+  },
+  "@yovoice.project.new.text": {
+    "defaultMessage": "새 음성"
+  },
+  "@yovoice.project.renameShort": {
+    "defaultMessage": "이름 변경"
+  },
+  "@yovoice.project.copyShort": {
+    "defaultMessage": "복제"
+  },
+  "@yovoice.timeline.copy": {
+    "defaultMessage": "클립 복사"
+  },
+  "@yovoice.timeline.paste": {
+    "defaultMessage": "클립 붙여넣기"
+  },
+  "@yovoice.timeline.duplicate": {
+    "defaultMessage": "복제"
+  },
+  "@yovoice.timeline.rippleDelete": {
+    "defaultMessage": "삭제 후 간격 메우기"
+  },
+  "@yovoice.timeline.audition": {
+    "defaultMessage": "선택 영역 재생"
+  },
+  "@yovoice.timeline.contextPlay": {
+    "defaultMessage": "앞뒤 포함 재생"
+  },
+  "@yovoice.timeline.fitSelection": {
+    "defaultMessage": "선택 영역에 맞추기"
+  },
+  "@yovoice.timeline.balance": {
+    "defaultMessage": "역할별 음량 균형 맞추기"
+  },
+  "@yovoice.timeline.snap": {
+    "defaultMessage": "스냅"
+  },
+  "@yovoice.timeline.more": {
+    "defaultMessage": "편집 메뉴"
+  },
+  "@yovoice.timeline.clipping": {
+    "defaultMessage": "피크가 0 dBFS를 초과합니다. 피크 보호를 켜거나 원래 레벨로 다시 내보내세요."
+  },
+  "@yovoice.timeline.exportScope": {
+    "defaultMessage": "내보내기 범위"
+  },
+  "@yovoice.timeline.all": {
+    "defaultMessage": "모든 트랙"
+  },
+  "@yovoice.timeline.range": {
+    "defaultMessage": "선택한 범위"
+  },
+  "@yovoice.timeline.preventClipping": {
+    "defaultMessage": "클리핑 방지"
+  },
+  "@yovoice.timeline.exportBalance": {
+    "defaultMessage": "역할별 음량 맞추기"
+  },
+  "@yovoice.timeline.exportBalanceHint": {
+    "defaultMessage": "역할마다 비슷한 음량으로 맞춥니다. 내보낸 파일만 바뀌고 타임라인은 그대로입니다."
+  },
+  "@yovoice.timeline.peak": {
+    "defaultMessage": "피크"
+  },
+  "@yovoice.timeline.exportType": {
+    "defaultMessage": "형식"
+  },
+  "@yovoice.timeline.formatWav": {
+    "defaultMessage": "WAV 오디오"
+  },
+  "@yovoice.timeline.formatSrt": {
+    "defaultMessage": "SRT 자막"
+  },
+  "@yovoice.timeline.formatVtt": {
+    "defaultMessage": "WebVTT 자막"
+  },
+  "@yovoice.export.format": {
+    "defaultMessage": "형식"
+  },
+  "@yovoice.export.formatFlac": {
+    "defaultMessage": "FLAC 무손실"
+  },
+  "@yovoice.export.formatM4a": {
+    "defaultMessage": "M4A(AAC)"
+  },
+  "@yovoice.export.formatFlacHint": {
+    "defaultMessage": "무손실이며 WAV의 약 절반 크기로, 대부분의 플레이어에서 재생됩니다."
+  },
+  "@yovoice.export.formatM4aHint": {
+    "defaultMessage": "휴대폰, 메신저, 동영상 플랫폼용 작은 파일(AAC 256 kbps)."
+  },
+  "@yovoice.export.tags": {
+    "defaultMessage": "제목, 가사, 커버를 파일에 기록"
+  },
+  "@yovoice.timeline.exportCaptions": {
+    "defaultMessage": "자막 내보내기"
+  },
+  "@yovoice.timeline.captionSpeaker": {
+    "defaultMessage": "화자 이름 포함"
+  },
+  "@yovoice.timeline.captionHint": {
+    "defaultMessage": "더빙 클립마다 자막 하나, 시간은 타임라인의 실제 위치를 따릅니다."
+  },
+  "@yovoice.timeline.noCaptions": {
+    "defaultMessage": "내보내기 범위에 대사가 있는 더빙 클립이 없습니다."
+  },
+  "@yovoice.timeline.volume": {
+    "defaultMessage": "볼륨"
+  },
+  "@yovoice.timeline.duck": {
+    "defaultMessage": "대사 중 음량 낮추기"
+  },
+  "@yovoice.timeline.trackName": {
+    "defaultMessage": "트랙 이름"
+  },
+  "@yovoice.timeline.solo": {
+    "defaultMessage": "솔로"
+  },
+  "@yovoice.timeline.lock": {
+    "defaultMessage": "트랙 잠금"
+  },
+  "@yovoice.timeline.unlock": {
+    "defaultMessage": "트랙 잠금 해제"
+  },
+  "@yovoice.timeline.trackSettings": {
+    "defaultMessage": "{name} 설정"
+  },
+  "@yovoice.timeline.gap": {
+    "defaultMessage": "쉼"
+  },
+  "@yovoice.timeline.missingCue": {
+    "defaultMessage": "생성 안 됨"
+  },
+  "@yovoice.timeline.staleCue": {
+    "defaultMessage": "업데이트 필요"
+  },
+  "@yovoice.timeline.failedCue": {
+    "defaultMessage": "생성 실패"
+  },
+  "@yovoice.timeline.package": {
+    "defaultMessage": "프로젝트 내보내기"
+  },
+  "@yovoice.timeline.importProject": {
+    "defaultMessage": "프로젝트 가져오기"
+  },
+  "@yovoice.timeline.packageInvalid": {
+    "defaultMessage": "프로젝트 파일이 잘못되었거나 미디어가 불완전합니다."
+  },
+  "@yovoice.timeline.packageLimit": {
+    "defaultMessage": "프로젝트가 500MB를 초과합니다. 챕터별로 나누어 백업하세요."
+  },
+  "@yovoice.performance.label": {
+    "defaultMessage": "연기"
+  },
+  "@yovoice.performance.default": {
+    "defaultMessage": "기본"
+  },
+  "@yovoice.performance.add": {
+    "defaultMessage": "연기 추가"
+  },
+  "@yovoice.performance.numbered": {
+    "defaultMessage": "연기 {n}"
+  },
+  "@yovoice.performance.name": {
+    "defaultMessage": "연기 이름"
+  },
+  "@yovoice.performance.delete": {
+    "defaultMessage": "연기 삭제"
+  },
+  "@yovoice.performance.invalid": {
+    "defaultMessage": "연기 이름은 1~120자이며 서로 달라야 합니다"
+  },
+  "@yovoice.performance.more": {
+    "defaultMessage": "연기 작업"
+  },
+  "@yovoice.performance.rename": {
+    "defaultMessage": "연기 이름 변경"
+  },
+  "@yovoice.error.musicStyle": {
+    "defaultMessage": "스타일을 1~{max}자로 설명하세요."
+  },
+  "@yovoice.error.musicLyrics": {
+    "defaultMessage": "가사는 최대 4000자까지 입력할 수 있습니다."
+  },
+  "@yovoice.error.musicParams": {
+    "defaultMessage": "음악 설정이 이 모델의 범위를 벗어났습니다. 길이, 템포 또는 재생성 구간을 확인하세요."
+  },
+  "@yovoice.project.music": {
+    "defaultMessage": "음악 생성"
+  },
+  "@yovoice.project.new.music": {
+    "defaultMessage": "새 노래"
+  },
+  "@yovoice.music.style": {
+    "defaultMessage": "스타일"
+  },
+  "@yovoice.music.example": {
+    "defaultMessage": "예시 사용해 보기"
+  },
+  "@yovoice.music.stylePlaceholder": {
+    "defaultMessage": "사운드를 설명하세요. 예: city pop, warm synths, chill, female vocals"
+  },
+  "@yovoice.music.presets": {
+    "defaultMessage": "스타일 프리셋"
+  },
+  "@yovoice.music.moreStyles": {
+    "defaultMessage": "스타일 더 보기"
+  },
+  "@yovoice.music.collapseStyles": {
+    "defaultMessage": "스타일 접기"
+  },
+  "@yovoice.music.tuneElements": {
+    "defaultMessage": "요소 세부 조정"
+  },
+  "@yovoice.music.collapseElements": {
+    "defaultMessage": "요소 접기"
+  },
+  "@yovoice.music.addTag": {
+    "defaultMessage": "스타일 태그 추가"
+  },
+  "@yovoice.music.addTagPlaceholder": {
+    "defaultMessage": "태그를 입력하고 Enter를 누르세요..."
+  },
+  "@yovoice.music.tags": {
+    "defaultMessage": "스타일 태그"
+  },
+  "@yovoice.music.tagGroup.genre": {
+    "defaultMessage": "장르"
+  },
+  "@yovoice.music.tagGroup.mood": {
+    "defaultMessage": "분위기"
+  },
+  "@yovoice.music.tagGroup.instrument": {
+    "defaultMessage": "악기"
+  },
+  "@yovoice.music.tagGroup.vocal": {
+    "defaultMessage": "보컬"
+  },
+  "@yovoice.music.lyrics": {
+    "defaultMessage": "가사"
+  },
+  "@yovoice.music.insertSection": {
+    "defaultMessage": "섹션 삽입"
+  },
+  "@yovoice.music.expandLyrics": {
+    "defaultMessage": "가사 크게 편집"
+  },
+  "@yovoice.music.instrumental": {
+    "defaultMessage": "연주곡"
+  },
+  "@yovoice.music.lyricsPlaceholder": {
+    "defaultMessage": "가사를 쓰고 [verse], [chorus] 등으로 섹션을 표시하세요. 비워 두면 모델이 허밍으로 부릅니다."
+  },
+  "@yovoice.music.generate": {
+    "defaultMessage": "노래 생성"
+  },
+  "@yovoice.music.duration": {
+    "defaultMessage": "길이"
+  },
+  "@yovoice.music.auto": {
+    "defaultMessage": "자동"
+  },
+  "@yovoice.music.language": {
+    "defaultMessage": "보컬 언어"
+  },
+  "@yovoice.music.languageName.zh": {
+    "defaultMessage": "중국어(표준어)"
+  },
+  "@yovoice.music.languageName.en": {
+    "defaultMessage": "영어"
+  },
+  "@yovoice.music.languageName.yue": {
+    "defaultMessage": "광둥어"
+  },
+  "@yovoice.music.languageName.ja": {
+    "defaultMessage": "일본어"
+  },
+  "@yovoice.music.languageName.ko": {
+    "defaultMessage": "한국어"
+  },
+  "@yovoice.music.languageName.es": {
+    "defaultMessage": "스페인어"
+  },
+  "@yovoice.music.languageName.fr": {
+    "defaultMessage": "프랑스어"
+  },
+  "@yovoice.music.languageName.de": {
+    "defaultMessage": "독일어"
+  },
+  "@yovoice.music.languageName.pt": {
+    "defaultMessage": "포르투갈어"
+  },
+  "@yovoice.music.languageName.ru": {
+    "defaultMessage": "러시아어"
+  },
+  "@yovoice.music.languageName.it": {
+    "defaultMessage": "이탈리아어"
+  },
+  "@yovoice.music.bpm": {
+    "defaultMessage": "템포 (BPM)"
+  },
+  "@yovoice.music.keyscale": {
+    "defaultMessage": "조"
+  },
+  "@yovoice.music.timesignature": {
+    "defaultMessage": "박자"
+  },
+  "@yovoice.music.steps": {
+    "defaultMessage": "추론 단계 수"
+  },
+  "@yovoice.error.engineUpgradeRequired": {
+    "defaultMessage": "이 모델에는 추론 엔진 {version} 이상이 필요합니다. 설정에서 엔진을 업데이트하세요."
+  },
+  "@yovoice.music.engineRequired": {
+    "defaultMessage": "음악 생성에는 추론 엔진 {version} 이상이 필요합니다."
+  },
+  "@yovoice.music.updateEngine": {
+    "defaultMessage": "엔진 업데이트"
+  },
+  "@yovoice.error.scoreInvalid": {
+    "defaultMessage": "악보가 잘못되었습니다. 템포, 박자, 트랙, 음표 위치를 확인하세요 (최대 512마디, 트랙 32개, 음표 20,000개, 10분)."
+  },
+  "@yovoice.error.scoreTooLong": {
+    "defaultMessage": "악보가 너무 깁니다. 최대 {minutes}분, {bars}마디까지 가능합니다. 일부 마디를 삭제하거나 템포를 높인 후 다시 시도하세요."
+  },
+  "@yovoice.error.midiInvalid": {
+    "defaultMessage": "이 MIDI 파일을 읽을 수 없습니다. 음표가 있는 표준 타입 0 또는 1 MIDI 파일을 사용하세요."
+  },
+  "@yovoice.activity.rendering": {
+    "defaultMessage": "트랙 렌더링 중 ({done}/{total})"
+  },
+  "@yovoice.project.score": {
+    "defaultMessage": "악보 생성"
+  },
+  "@yovoice.project.new.score": {
+    "defaultMessage": "새 악보"
+  },
+  "@yovoice.score.arrangement": {
+    "defaultMessage": "편곡"
+  },
+  "@yovoice.score.barCount": {
+    "defaultMessage": "{count}마디"
+  },
+  "@yovoice.score.bars": {
+    "defaultMessage": "{start}–{end}마디"
+  },
+  "@yovoice.score.downloadSoundFont": {
+    "defaultMessage": "다운로드"
+  },
+  "@yovoice.score.drumKit": {
+    "defaultMessage": "드럼 키트"
+  },
+  "@yovoice.score.duration": {
+    "defaultMessage": "길이 {time}"
+  },
+  "@yovoice.score.empty": {
+    "defaultMessage": "각 파트를 마디와 박 단위의 음표로 작성한 다음, 스템이 포함된 믹스 트랙으로 렌더링하세요. MIDI나 에이전트가 작성한 악보를 가져오거나 예시로 시작할 수 있습니다."
+  },
+  "@yovoice.score.example": {
+    "defaultMessage": "예시 사용"
+  },
+  "@yovoice.score.export": {
+    "defaultMessage": "내보내기"
+  },
+  "@yovoice.score.exportMidi": {
+    "defaultMessage": "MIDI 파일 (.mid)"
+  },
+  "@yovoice.score.exportJson": {
+    "defaultMessage": "악보 JSON (.json)"
+  },
+  "@yovoice.score.file": {
+    "defaultMessage": "MIDI 또는 악보 파일"
+  },
+  "@yovoice.score.import": {
+    "defaultMessage": "MIDI 또는 악보 가져오기"
+  },
+  "@yovoice.score.key": {
+    "defaultMessage": "조"
+  },
+  "@yovoice.score.keyPlaceholder": {
+    "defaultMessage": "예: D minor"
+  },
+  "@yovoice.score.levelOf": {
+    "defaultMessage": "{name}의 목표 레벨"
+  },
+  "@yovoice.score.meter": {
+    "defaultMessage": "박자"
+  },
+  "@yovoice.score.playTrack": {
+    "defaultMessage": "{name} 재생"
+  },
+  "@yovoice.score.render": {
+    "defaultMessage": "음악 렌더링"
+  },
+  "@yovoice.score.rhythm": {
+    "defaultMessage": "템포와 박자"
+  },
+  "@yovoice.score.rollLabel": {
+    "defaultMessage": "트랙 {tracks}개, 음표 {notes}개 개요"
+  },
+  "@yovoice.score.sections": {
+    "defaultMessage": "섹션"
+  },
+  "@yovoice.score.soundFont": {
+    "defaultMessage": "사운드 폰트"
+  },
+  "@yovoice.score.soundFontRequired": {
+    "defaultMessage": "렌더링하려면 사운드 폰트({size})가 필요합니다."
+  },
+  "@yovoice.score.tempo": {
+    "defaultMessage": "템포 (BPM)"
+  },
+  "@yovoice.score.trackName": {
+    "defaultMessage": "트랙 {n}"
+  },
+  "@yovoice.score.tracks": {
+    "defaultMessage": "트랙"
+  },
+  "@yovoice.score.role.melody": {
+    "defaultMessage": "멜로디"
+  },
+  "@yovoice.score.role.piano": {
+    "defaultMessage": "피아노"
+  },
+  "@yovoice.score.role.strings": {
+    "defaultMessage": "현악기"
+  },
+  "@yovoice.score.role.bass": {
+    "defaultMessage": "베이스"
+  },
+  "@yovoice.score.role.drums": {
+    "defaultMessage": "드럼"
+  },
+  "@yovoice.score.role.pad": {
+    "defaultMessage": "패드"
+  },
+  "@yovoice.score.role.arp": {
+    "defaultMessage": "아르페지오"
+  },
+  "@yovoice.score.role.other": {
+    "defaultMessage": "기타"
+  },
+  "@yovoice.settings.modelDesc.music": {
+    "defaultMessage": "스타일 설명과 가사로 노래와 연주곡을 생성합니다."
+  },
+  "@yovoice.settings.modelDesc.soundfont": {
+    "defaultMessage": "128가지 악기와 드럼 킷, 균형 잡힌 음색"
+  },
+  "@yovoice.settings.tabAI": {
+    "defaultMessage": "AI 서비스"
+  },
+  "@yovoice.ai.customProvider": {
+    "defaultMessage": "사용자 지정 서비스"
+  },
+  "@yovoice.ai.name": {
+    "defaultMessage": "이름"
+  },
+  "@yovoice.ai.baseURL": {
+    "defaultMessage": "엔드포인트"
+  },
+  "@yovoice.ai.format": {
+    "defaultMessage": "프로토콜"
+  },
+  "@yovoice.ai.formatName.chat_completions": {
+    "defaultMessage": "OpenAI Chat Completions"
+  },
+  "@yovoice.ai.formatName.responses": {
+    "defaultMessage": "OpenAI Responses"
+  },
+  "@yovoice.ai.formatName.anthropic_messages": {
+    "defaultMessage": "Anthropic Messages"
+  },
+  "@yovoice.ai.modelsPath": {
+    "defaultMessage": "모델 목록 경로"
+  },
+  "@yovoice.ai.key": {
+    "defaultMessage": "API 키"
+  },
+  "@yovoice.ai.keyOptional": {
+    "defaultMessage": "로컬 서비스에는 보통 필요하지 않습니다"
+  },
+  "@yovoice.ai.model": {
+    "defaultMessage": "모델"
+  },
+  "@yovoice.ai.modelPlaceholder": {
+    "defaultMessage": "모델 이름을 입력하거나 목록 가져오기"
+  },
+  "@yovoice.ai.test": {
+    "defaultMessage": "테스트"
+  },
+  "@yovoice.ai.testOk": {
+    "defaultMessage": "연결되었습니다. 모델이 응답했습니다."
+  },
+  "@yovoice.ai.testFailed": {
+    "defaultMessage": "테스트 실패: {reason}"
+  },
+  "@yovoice.ai.inUse": {
+    "defaultMessage": "사용 중"
+  },
+  "@yovoice.ai.deleteTitle": {
+    "defaultMessage": "이 AI 서비스를 삭제할까요?"
+  },
+  "@yovoice.ai.deleteBody": {
+    "defaultMessage": "{name}과(와) 저장된 키가 이 컴퓨터에서 삭제됩니다."
+  },
+  "@yovoice.ai.configure": {
+    "defaultMessage": "AI 설정"
+  },
+  "@yovoice.error.aiProviderInvalid": {
+    "defaultMessage": "AI 서비스 설정이 잘못되었습니다. 주소, 이름, 모델을 확인하세요."
+  },
+  "@yovoice.error.aiNotConfigured": {
+    "defaultMessage": "설정된 AI 서비스가 없습니다. 설정 › AI에서 서비스를 추가하고 모델을 선택하세요."
+  },
+  "@yovoice.error.aiAuth": {
+    "defaultMessage": "AI 서비스가 키를 거부했습니다 (HTTP {status}). API 키를 확인하세요."
+  },
+  "@yovoice.error.aiRateLimit": {
+    "defaultMessage": "AI 서비스가 사용 중이거나 할당량을 모두 사용했습니다. 무료 모델은 사용자가 많을 때 요청 제한이 걸리는 경우가 많습니다. 1분 정도 기다린 후 다시 시도하거나 작성 패널에서 다른 모델을 선택하세요."
+  },
+  "@yovoice.error.aiNetwork": {
+    "defaultMessage": "AI 서비스에 연결할 수 없습니다: {detail}"
+  },
+  "@yovoice.error.aiResponse": {
+    "defaultMessage": "AI 서비스가 오류를 반환했습니다 (HTTP {status}): {detail}"
+  },
+  "@yovoice.error.aiModelsPath": {
+    "defaultMessage": "이 서비스에는 모델 목록이 없습니다. 모델 이름을 직접 입력하세요."
+  },
+  "@yovoice.error.aiResultInvalid": {
+    "defaultMessage": "AI 결과를 사용할 수 없습니다: {detail}. 다시 시도하거나 표현을 바꿔 보세요."
+  },
+  "@yovoice.settings.tabSoundfonts": {
+    "defaultMessage": "악보 사운드 폰트"
+  },
+  "@yovoice.settings.downloads": {
+    "defaultMessage": "다운로드"
+  },
+  "@yovoice.settings.downloaded": {
+    "defaultMessage": "다운로드됨"
+  },
+  "@yovoice.settings.available": {
+    "defaultMessage": "사용 가능"
+  },
+  "@yovoice.settings.proxyHint": {
+    "defaultMessage": "모델 및 런타임 다운로드와 AI 서비스에 사용됩니다."
+  },
+  "@yovoice.settings.preferences": {
+    "defaultMessage": "환경설정"
+  },
+  "@yovoice.ai.added": {
+    "defaultMessage": "추가됨"
+  },
+  "@yovoice.ai.replaceKey": {
+    "defaultMessage": "키 교체"
+  },
+  "@yovoice.ai.clearKey": {
+    "defaultMessage": "키 지우기"
+  },
+  "@yovoice.ai.keyNotSet": {
+    "defaultMessage": "설정된 키 없음"
+  },
+  "@yovoice.ai.getKeyFrom": {
+    "defaultMessage": "{name}에서 API 키 받기"
+  },
+  "@yovoice.ai.syncModels": {
+    "defaultMessage": "모델 목록 동기화"
+  },
+  "@yovoice.ai.searchModels": {
+    "defaultMessage": "모델 검색"
+  },
+  "@yovoice.ai.noModels": {
+    "defaultMessage": "아직 모델 목록이 없습니다. 모델 이름을 입력하거나 목록을 동기화하세요."
+  },
+  "@yovoice.ai.currentModel": {
+    "defaultMessage": "현재 모델"
+  },
+  "@yovoice.ai.saveProvider": {
+    "defaultMessage": "서비스 추가"
+  },
+  "@yovoice.ai.saveChanges": {
+    "defaultMessage": "변경 사항 저장"
+  },
+  "@yovoice.ai.removeProvider": {
+    "defaultMessage": "서비스 제거"
+  },
+  "@yovoice.ai.unsaved": {
+    "defaultMessage": "저장하지 않은 변경 사항"
+  },
+  "@yovoice.library.performanceUnit": {
+    "defaultMessage": "연기"
+  },
+  "@yovoice.library.duration": {
+    "defaultMessage": "길이"
+  },
+  "@yovoice.ai.discard": {
+    "defaultMessage": "취소"
+  },
+  "@yovoice.ai.openProject": {
+    "defaultMessage": "프로젝트 열기"
+  },
+  "@yovoice.error.aiTimeout": {
+    "defaultMessage": "AI 서비스가 {seconds}초 안에 완료하지 못했습니다. 설정 › AI 서비스에서 AI 요청 시간 제한을 늘리거나 더 빠른 모델을 선택하세요."
+  },
+  "@yovoice.music.lyricsMode": {
+    "defaultMessage": "가사 모드"
+  },
+  "@yovoice.music.vocal": {
+    "defaultMessage": "가사 포함"
+  },
+  "@yovoice.score.instrumentOf": {
+    "defaultMessage": "{name} 악기"
+  },
+  "@yovoice.score.roleOf": {
+    "defaultMessage": "{name} 역할"
+  },
+  "@yovoice.settings.diagnosticsGroup": {
+    "defaultMessage": "진단"
+  },
+  "@yovoice.settings.diagnosticsHint": {
+    "defaultMessage": "문제를 보고할 때 첨부하세요."
+  },
+  "@yovoice.settings.searchModels": {
+    "defaultMessage": "이름, 정밀도 또는 용도 검색"
+  },
+  "@yovoice.settings.noModelMatch": {
+    "defaultMessage": "일치하는 모델이 없습니다."
+  },
+  "@yovoice.app.collapseInspector": {
+    "defaultMessage": "사이드 패널 접기"
+  },
+  "@yovoice.app.expandInspector": {
+    "defaultMessage": "사이드 패널 펼치기"
+  },
+  "@yovoice.app.resizeInspector": {
+    "defaultMessage": "오른쪽 패널 너비 조정"
+  },
+  "@yovoice.ai.group.api": {
+    "defaultMessage": "종량제 API"
+  },
+  "@yovoice.ai.group.coding": {
+    "defaultMessage": "코딩 플랜"
+  },
+  "@yovoice.ai.group.local": {
+    "defaultMessage": "로컬 및 사용자 지정"
+  },
+  "@yovoice.error.musicLyricsRequired": {
+    "defaultMessage": "YuE2로 보컬 곡을 만들려면 가사가 필요합니다. 가사 없이 하려면 연주곡으로 바꾸세요."
+  },
+  "@yovoice.settings.modelDesc.yue2": {
+    "defaultMessage": "가사와 스타일로 곡 전체 생성, 먼저 편집 가능한 멜로디 악보 작성 · 비상업적 용도 전용"
+  },
+  "@yovoice.music.reuseTake": {
+    "defaultMessage": "이 버전의 스타일과 가사 재사용"
+  },
+  "@yovoice.score.importShort": {
+    "defaultMessage": "가져오기"
+  },
+  "@yovoice.settings.modelDesc.soundfontGeneralUser": {
+    "defaultMessage": "작고 깔끔하며 피아노와 드럼이 섬세함 · 상업적 사용 가능"
+  },
+  "@yovoice.settings.modelDesc.soundfontSgm": {
+    "defaultMessage": "더 사실적인 샘플, 용량이 크고 렌더링이 느림 · 라이선스 미표기"
+  },
+  "@yovoice.update.group": {
+    "defaultMessage": "버전 및 업데이트"
+  },
+  "@yovoice.update.starTitle": {
+    "defaultMessage": "yovoice가 마음에 드시나요?"
+  },
+  "@yovoice.update.starHint": {
+    "defaultMessage": "GitHub에서 Star를 하나 눌러 주세요. 하루 종일 신이 나고, 더 많은 사람이 찾게 돼요."
+  },
+  "@yovoice.update.star": {
+    "defaultMessage": "Star 누르기"
+  },
+  "@yovoice.update.title": {
+    "defaultMessage": "소프트웨어 업데이트"
+  },
+  "@yovoice.update.currentVersion": {
+    "defaultMessage": "yovoice {version}"
+  },
+  "@yovoice.update.versionChange": {
+    "defaultMessage": "현재 {current} → 새 버전 {version}"
+  },
+  "@yovoice.update.published": {
+    "defaultMessage": "{date} 출시"
+  },
+  "@yovoice.update.autoHint": {
+    "defaultMessage": "실행 시와 4시간마다 확인하며, 새 버전은 백그라운드에서 다운로드됩니다."
+  },
+  "@yovoice.update.latestHint": {
+    "defaultMessage": "최신 상태 · 마지막 확인 {time}"
+  },
+  "@yovoice.update.checking": {
+    "defaultMessage": "업데이트 확인 중…"
+  },
+  "@yovoice.update.check": {
+    "defaultMessage": "업데이트 확인"
+  },
+  "@yovoice.update.foundTitle": {
+    "defaultMessage": "새 버전 {version} 사용 가능"
+  },
+  "@yovoice.update.downloading": {
+    "defaultMessage": "{version} 다운로드 중"
+  },
+  "@yovoice.update.downloadStarting": {
+    "defaultMessage": "연결 중…"
+  },
+  "@yovoice.update.verifying": {
+    "defaultMessage": "업데이트 확인 중…"
+  },
+  "@yovoice.update.progress": {
+    "defaultMessage": "다운로드 진행률"
+  },
+  "@yovoice.update.background": {
+    "defaultMessage": "백그라운드에서 계속"
+  },
+  "@yovoice.update.readyTitle": {
+    "defaultMessage": "{version} 준비 완료"
+  },
+  "@yovoice.update.readyBody": {
+    "defaultMessage": "업데이트를 다운로드하고 확인했습니다. 다시 시작하면 설치되며, 작업 내용은 먼저 저장됩니다."
+  },
+  "@yovoice.update.restart": {
+    "defaultMessage": "다시 시작하여 업데이트"
+  },
+  "@yovoice.update.later": {
+    "defaultMessage": "나중에"
+  },
+  "@yovoice.update.installingTitle": {
+    "defaultMessage": "저장 후 다시 시작하는 중…"
+  },
+  "@yovoice.update.installingBody": {
+    "defaultMessage": "설치 전에 작업 내용을 저장하고 로컬 서비스를 중지하는 중입니다. 완료되면 yovoice가 다시 열립니다."
+  },
+  "@yovoice.update.failedTitle": {
+    "defaultMessage": "업데이트를 완료하지 못했습니다"
+  },
+  "@yovoice.update.failedBody": {
+    "defaultMessage": "지금은 업데이트를 사용할 수 없습니다. 나중에 다시 시도하세요."
+  },
+  "@yovoice.update.retry": {
+    "defaultMessage": "다시 시도"
+  },
+  "@yovoice.update.openDownloads": {
+    "defaultMessage": "다운로드 페이지 열기"
+  },
+  "@yovoice.update.latestTitle": {
+    "defaultMessage": "최신 버전입니다"
+  },
+  "@yovoice.update.disabled": {
+    "defaultMessage": "개발 빌드는 업데이트를 확인하지 않습니다. 정식 릴리스 빌드를 설치하세요."
+  },
+  "@yovoice.update.close": {
+    "defaultMessage": "닫기"
+  },
+  "@yovoice.update.whatsNew": {
+    "defaultMessage": "새로운 기능"
+  },
+  "@yovoice.update.thisVersion": {
+    "defaultMessage": "이 버전의 새로운 기능"
+  },
+  "@yovoice.update.fullNotes": {
+    "defaultMessage": "GitHub에서 보기"
+  },
+  "@yovoice.update.viewNotes": {
+    "defaultMessage": "새로운 기능"
+  },
+  "@yovoice.update.noticeFound": {
+    "defaultMessage": "새 버전 {version}을(를) 찾았습니다. 백그라운드에서 다운로드 중입니다"
+  },
+  "@yovoice.update.noticeReady": {
+    "defaultMessage": "버전 {version}이(가) 준비되었습니다. 다시 시작하여 업데이트하세요"
+  },
+  "@yovoice.update.noticeUpdated": {
+    "defaultMessage": "{version}(으)로 업데이트됨"
+  },
+  "@yovoice.update.sidebarDownloading": {
+    "defaultMessage": "{version} 다운로드 중"
+  },
+  "@yovoice.update.sidebarReady": {
+    "defaultMessage": "버전 {version}"
+  },
+  "@yovoice.ai.orca.connect": {
+    "defaultMessage": "OrcaRouter 무료로 연결"
+  },
+  "@yovoice.ai.orca.waiting": {
+    "defaultMessage": "브라우저에서 OrcaRouter가 열렸습니다. 로그인하고 승인하면 yovoice가 자동으로 연결됩니다."
+  },
+  "@yovoice.ai.orca.hint": {
+    "defaultMessage": "키를 복사할 필요가 없습니다. 브라우저에서 OrcaRouter에 로그인하고 승인하면 무료 모델과 함께 추가됩니다."
+  },
+  "@yovoice.error.aiFreeRate": {
+    "defaultMessage": "무료 모델의 사용 한도를 모두 소진했습니다. 약 {seconds}초 후에 초기화되니 그때 다시 시도하세요."
+  },
+  "@yovoice.error.aiFreeBusy": {
+    "defaultMessage": "지금은 무료 모델이 혼잡합니다. 잠시 후 다시 시도하거나 작성 패널에서 다른 모델을 선택하세요."
+  },
+  "@yovoice.error.aiFreePromptCap": {
+    "defaultMessage": "이 요청은 무료 모델이 한 번에 처리할 수 있는 길이를 초과하므로 다시 시도해도 해결되지 않습니다. 설명을 줄이거나, 크레딧을 받거나(orcarouter.ai/offers) OrcaRouter에서 충전한 후 유료 모델로 전환하세요."
+  },
+  "@yovoice.error.aiFreeAccess": {
+    "defaultMessage": "OrcaRouter는 일정 기간 사용된 GitHub 계정과 연결된 계정에만 무료 모델을 제공합니다. OrcaRouter 프로필 설정에서 GitHub를 연결하거나 먼저 충전하세요."
+  },
+  "@yovoice.settings.localApi": {
+    "defaultMessage": "로컬 API"
+  },
+  "@yovoice.settings.localApiIntro": {
+    "defaultMessage": "이 컴퓨터의 다른 앱이 HTTP나 MCP로 yovoice를 호출합니다. 로컬 전용."
+  },
+  "@yovoice.settings.localApiEnabled": {
+    "defaultMessage": "로컬 API 사용"
+  },
+  "@yovoice.settings.localApiOff": {
+    "defaultMessage": "꺼짐. 사용 중인 포트가 없습니다."
+  },
+  "@yovoice.settings.localApiRunning": {
+    "defaultMessage": "{url}에서 실행 중"
+  },
+  "@yovoice.settings.localApiRunningShort": {
+    "defaultMessage": "실행 중"
+  },
+  "@yovoice.settings.localApiFailed": {
+    "defaultMessage": "시작되지 않음"
+  },
+  "@yovoice.settings.localApiPort": {
+    "defaultMessage": "포트"
+  },
+  "@yovoice.settings.localApiPortHint": {
+    "defaultMessage": "1024–65535. 기본값 8080."
+  },
+  "@yovoice.settings.localApiToken": {
+    "defaultMessage": "액세스 토큰"
+  },
+  "@yovoice.settings.localApiTokenHint": {
+    "defaultMessage": "Authorization: Bearer로 보냅니다. 재설정하면 이전 토큰은 무효가 됩니다."
+  },
+  "@yovoice.settings.localApiCopy": {
+    "defaultMessage": "복사"
+  },
+  "@yovoice.settings.localApiCopied": {
+    "defaultMessage": "복사됨"
+  },
+  "@yovoice.settings.localApiReset": {
+    "defaultMessage": "재설정"
+  },
+  "@yovoice.settings.localApiExample": {
+    "defaultMessage": "예시"
+  },
+  "@yovoice.settings.localApiExampleHint": {
+    "defaultMessage": "HTTP {url}/v1 · MCP {url}/mcp"
+  },
+  "@yovoice.error.localApiPort": {
+    "defaultMessage": "1024에서 65535 사이의 포트를 사용하세요."
+  },
+  "@yovoice.error.localApiPortInUse": {
+    "defaultMessage": "포트 {port}은(는) 다른 프로그램에서 사용 중입니다. 다른 포트를 선택하세요."
+  },
+  "@yovoice.import.file": {
+    "defaultMessage": "파일을 가져와 음성으로 변환"
+  },
+  "@yovoice.import.unsupported": {
+    "defaultMessage": "TXT 또는 Markdown 텍스트 파일이나 SRT, VTT, ASS 자막 파일을 가져오세요."
+  },
+  "@yovoice.import.empty": {
+    "defaultMessage": "파일에 읽을 텍스트가 없습니다."
+  },
+  "@yovoice.import.tooLong": {
+    "defaultMessage": "텍스트가 12,000자를 초과합니다. 여러 파일로 나누어 각각 가져오세요."
+  },
+  "@yovoice.import.tooLarge": {
+    "defaultMessage": "파일이 2MB보다 큽니다. 나눈 후 가져오세요."
+  },
+  "@yovoice.error.storageInsideApp": {
+    "defaultMessage": "업데이트 중 데이터 손실을 막기 위해 데이터 디렉터리는 앱 설치 폴더 안에 둘 수 없습니다."
+  },
+  "@yovoice.error.storageTargetNotEmpty": {
+    "defaultMessage": "대상 디렉터리가 이미 있으며 비어 있지 않습니다. 빈 폴더를 선택하세요."
+  },
+  "@yovoice.error.storageSame": {
+    "defaultMessage": "선택한 디렉터리가 현재 데이터 디렉터리와 같습니다."
+  },
+  "@yovoice.settings.storageGroup": {
+    "defaultMessage": "저장 공간"
+  },
+  "@yovoice.settings.storageDirectory": {
+    "defaultMessage": "데이터 디렉터리"
+  },
+  "@yovoice.settings.storageRelocateHint": {
+    "defaultMessage": "위치를 바꾸면 데이터를 새 폴더로 복사하고 다시 시작합니다."
+  },
+  "@yovoice.settings.storageRelocatePending": {
+    "defaultMessage": "데이터가 새 위치로 복사되었습니다. 적용하려면 yovoice를 완전히 종료한 후 다시 여세요. 그 전까지는 새 변경 사항을 저장할 수 없으며, 이전 디렉터리는 다시 시작한 후 자동으로 삭제됩니다."
+  },
+  "@yovoice.settings.storageBreakdown": {
+    "defaultMessage": "사용량: 총 {total} (모델 {models} · 출력 {outputs} · 음성 {voices} · 캐시 {downloads})"
+  },
+  "@yovoice.settings.cleanupResiduals": {
+    "defaultMessage": "잔여 파일 정리"
+  },
+  "@yovoice.settings.cleanupResidualsHint": {
+    "defaultMessage": "24시간이 지난 고아 파일과 남은 버전을 정리합니다."
+  },
+  "@yovoice.settings.cleanupSuccess": {
+    "defaultMessage": "파일 {count}개를 정리하여 {size}를 확보했습니다."
+  },
+  "@yovoice.settings.cleanupEmpty": {
+    "defaultMessage": "24시간이 지난 잔여 파일이 없습니다."
+  },
+  "@yovoice.activity.relocate": {
+    "defaultMessage": "데이터 저장 디렉터리 이전 중"
+  },
+  "@yovoice.settings.relocatingTitle": {
+    "defaultMessage": "데이터 저장 디렉터리 이전 중"
+  },
+  "@yovoice.settings.relocatingHint": {
+    "defaultMessage": "데이터를 새 위치로 복사하는 중입니다. 앱을 닫거나 저장 장치를 분리하지 마세요..."
+  },
+  "@yovoice.error.storageInsideData": {
+    "defaultMessage": "새 디렉터리는 현재 데이터 디렉터리 안에 있거나 이를 포함할 수 없습니다."
+  },
+  "@yovoice.error.dataRootMissing": {
+    "defaultMessage": "데이터 폴더가 없거나 사용할 수 없습니다: {path}. 외장 드라이브에 있다면 다시 연결하세요. 폴더가 삭제되었다면 yovoice를 종료한 후 다시 열어 진행 방법을 선택하세요."
+  },
+  "@yovoice.error.diskFull": {
+    "defaultMessage": "디스크가 가득 차서 변경 사항을 저장할 수 없습니다. 디스크 공간을 확보하거나 설정 › 일반 › 저장 공간에서 잔여 파일을 정리하거나 데이터 폴더를 더 큰 드라이브로 옮긴 후 다시 시도하세요."
+  },
+  "@yovoice.error.storageRestartRequired": {
+    "defaultMessage": "데이터 디렉터리가 이동되었습니다. 계속하기 전에 yovoice를 완전히 종료한 후 다시 여세요."
+  },
+  "@yovoice.app.pageError.title": {
+    "defaultMessage": "이 페이지에 문제가 발생했습니다"
+  },
+  "@yovoice.app.pageError.body": {
+    "defaultMessage": "다른 페이지는 정상적으로 작동하며 오류가 기록되었습니다. 다시 시도하거나 창을 새로 고치세요. 저장된 프로젝트에는 영향이 없습니다."
+  },
+  "@yovoice.app.pageError.retry": {
+    "defaultMessage": "다시 시도"
+  },
+  "@yovoice.app.pageError.reload": {
+    "defaultMessage": "새로 고침"
+  },
+  "@yovoice.library.batchDelete": {
+    "defaultMessage": "일괄 삭제"
+  },
+  "@yovoice.library.selectAll": {
+    "defaultMessage": "모두 선택"
+  },
+  "@yovoice.library.pickVoice": {
+    "defaultMessage": "“{name}” 선택"
+  },
+  "@yovoice.library.finishPicking": {
+    "defaultMessage": "완료"
+  },
+  "@yovoice.library.deletePicked": {
+    "defaultMessage": "선택 항목 삭제 ({n})"
+  },
+  "@yovoice.library.deletePickedTitle": {
+    "defaultMessage": "선택한 참조 오디오 클립 {n}개를 삭제할까요?"
+  },
+  "@yovoice.library.deletePickedBody": {
+    "defaultMessage": "선택한 참조 오디오와 해당 파일이 영구적으로 삭제됩니다."
+  },
+  "@yovoice.library.batchDeleteReferenced": {
+    "defaultMessage": "“{names}”은(는) 아직 캐릭터나 프로젝트에서 사용 중이어서 삭제되지 않았습니다. 먼저 해당 참조를 교체하거나 제거하세요."
+  },
+  "@yovoice.app.exportVersion": {
+    "defaultMessage": "오디오 내보내기"
+  },
+  "@yovoice.history.generations": {
+    "defaultMessage": "생성 기록"
+  },
+  "@yovoice.library.searchGenerations": {
+    "defaultMessage": "생성 기록 검색"
+  },
+  "@yovoice.library.emptyGenerationsTitle": {
+    "defaultMessage": "아직 생성한 항목이 없습니다"
+  },
+  "@yovoice.music.nowPlaying": {
+    "defaultMessage": "지금 재생 중"
+  },
+  "@yovoice.music.nowPlayingTitle": {
+    "defaultMessage": "지금 재생 중 · {title}"
+  },
+  "@yovoice.music.openNowPlaying": {
+    "defaultMessage": "지금 재생 중에서 {name} 열기"
+  },
+  "@yovoice.music.closeNowPlaying": {
+    "defaultMessage": "지금 재생 중 닫기"
+  },
+  "@yovoice.music.fullscreen": {
+    "defaultMessage": "전체 화면"
+  },
+  "@yovoice.music.exitFullscreen": {
+    "defaultMessage": "전체 화면 종료"
+  },
+  "@yovoice.music.seekLyric": {
+    "defaultMessage": "이 줄부터 재생"
+  },
+  "@yovoice.music.rewind": {
+    "defaultMessage": "{n}초 뒤로"
+  },
+  "@yovoice.music.forward": {
+    "defaultMessage": "{n}초 앞으로"
+  },
+  "@yovoice.music.syncLyrics": {
+    "defaultMessage": "가사 싱크"
+  },
+  "@yovoice.music.resyncLyrics": {
+    "defaultMessage": "다시 싱크"
+  },
+  "@yovoice.music.syncReset": {
+    "defaultMessage": "싱크 지우기"
+  },
+  "@yovoice.music.exportLrc": {
+    "defaultMessage": "가사 내보내기(LRC)"
+  },
+  "@yovoice.music.lyricStyle": {
+    "defaultMessage": "가사 스타일"
+  },
+  "@yovoice.music.lyricStyleScroll": {
+    "defaultMessage": "스크롤"
+  },
+  "@yovoice.music.lyricStyleStage": {
+    "defaultMessage": "스포트라이트"
+  },
+  "@yovoice.music.exportWordLrc": {
+    "defaultMessage": "글자 단위 가사 내보내기"
+  },
+  "@yovoice.music.lyricTools": {
+    "defaultMessage": "가사 도구"
+  },
+  "@yovoice.music.editWords": {
+    "defaultMessage": "가사 타이밍 조정"
+  },
+  "@yovoice.music.editThisLine": {
+    "defaultMessage": "재생 중 클릭: 이 줄을 여기서 시작"
+  },
+  "@yovoice.music.wordEditor": {
+    "defaultMessage": "가사 타이밍 조정"
+  },
+  "@yovoice.music.wordEditorHint": {
+    "defaultMessage": "재생 중 가사 줄을 클릭하면 재생 위치에 고정됩니다. ←/→ 줄 미세 조정, ↑/↓ 줄 이동, 블록이나 양 끝을 끌어 단어별 조정"
+  },
+  "@yovoice.music.wordTap": {
+    "defaultMessage": "탭으로 기록"
+  },
+  "@yovoice.music.wordTapStop": {
+    "defaultMessage": "기록 중지"
+  },
+  "@yovoice.music.wordTapHint": {
+    "defaultMessage": "각 단어가 시작될 때 ↓ 또는 Enter를 누르면 다음 단어로 넘어갑니다. Esc로 중지"
+  },
+  "@yovoice.music.wordLine": {
+    "defaultMessage": "{n}/{total}번째 줄"
+  },
+  "@yovoice.music.prevLine": {
+    "defaultMessage": "이전 줄"
+  },
+  "@yovoice.music.nextLine": {
+    "defaultMessage": "다음 줄"
+  },
+  "@yovoice.music.playLine": {
+    "defaultMessage": "이 줄 재생"
+  },
+  "@yovoice.music.wordUndo": {
+    "defaultMessage": "실행 취소"
+  },
+  "@yovoice.music.wordCancel": {
+    "defaultMessage": "취소"
+  },
+  "@yovoice.music.wordSave": {
+    "defaultMessage": "저장"
+  },
+  "@yovoice.music.wordStart": {
+    "defaultMessage": "“{word}” 시작 조정"
+  },
+  "@yovoice.music.wordEnd": {
+    "defaultMessage": "“{word}” 끝 조정"
+  },
+  "@yovoice.music.anchorLine": {
+    "defaultMessage": "재생 위치에 고정"
+  },
+  "@yovoice.music.anchorLineHint": {
+    "defaultMessage": "이 줄을 현재 재생 위치에서 시작(Enter)"
+  },
+  "@yovoice.music.shiftEarlier": {
+    "defaultMessage": "{n}초 앞당기기"
+  },
+  "@yovoice.music.shiftLater": {
+    "defaultMessage": "{n}초 늦추기"
+  },
+  "@yovoice.music.shiftMode": {
+    "defaultMessage": "조정 방식"
+  },
+  "@yovoice.music.shiftRipple": {
+    "defaultMessage": "뒤 줄도 함께 이동"
+  },
+  "@yovoice.music.shiftSingle": {
+    "defaultMessage": "이 줄만"
+  },
+  "@yovoice.music.alignLyrics": {
+    "defaultMessage": "자동 정렬"
+  },
+  "@yovoice.music.stopAlign": {
+    "defaultMessage": "정렬 중지"
+  },
+  "@yovoice.music.syncHint": {
+    "defaultMessage": "각 줄이 시작될 때 ↓를 누르거나 다음 줄을 클릭하세요. Backspace를 누르면 마지막 줄이 취소됩니다"
+  },
+  "@yovoice.music.syncNext": {
+    "defaultMessage": "다음 줄"
+  },
+  "@yovoice.music.syncUndo": {
+    "defaultMessage": "실행 취소"
+  },
+  "@yovoice.music.syncCancel": {
+    "defaultMessage": "싱크 취소"
+  },
+  "@yovoice.music.syncProgress": {
+    "defaultMessage": "{done} / {total}줄"
+  },
+  "@yovoice.music.preset.city-pop": {
+    "defaultMessage": "City Pop"
+  },
+  "@yovoice.music.preset.lofi": {
+    "defaultMessage": "Lo-Fi"
+  },
+  "@yovoice.music.preset.folk": {
+    "defaultMessage": "포크"
+  },
+  "@yovoice.music.preset.electronic": {
+    "defaultMessage": "일렉트로닉"
+  },
+  "@yovoice.music.preset.chinese": {
+    "defaultMessage": "중국풍"
+  },
+  "@yovoice.music.preset.romantic": {
+    "defaultMessage": "로맨틱"
+  },
+  "@yovoice.music.preset.hiphop": {
+    "defaultMessage": "힙합"
+  },
+  "@yovoice.music.preset.rock": {
+    "defaultMessage": "록"
+  },
+  "@yovoice.music.tagHint.pop": {
+    "defaultMessage": "팝 음악"
+  },
+  "@yovoice.music.tagHint.city-pop": {
+    "defaultMessage": "80년대 일본 도시 팝"
+  },
+  "@yovoice.music.tagHint.lo-fi": {
+    "defaultMessage": "편안한 로파이 비트"
+  },
+  "@yovoice.music.tagHint.folk": {
+    "defaultMessage": "어쿠스틱 포크 스토리텔링"
+  },
+  "@yovoice.music.tagHint.rock": {
+    "defaultMessage": "에너지 넘치는 록 사운드"
+  },
+  "@yovoice.music.tagHint.electronic": {
+    "defaultMessage": "모던 일렉트로닉 비트"
+  },
+  "@yovoice.music.tagHint.r-b": {
+    "defaultMessage": "부드러운 리듬 앤 블루스"
+  },
+  "@yovoice.music.tagHint.jazz": {
+    "defaultMessage": "클래식 재즈 코드"
+  },
+  "@yovoice.music.tagHint.hip-hop": {
+    "defaultMessage": "묵직한 비트와 플로우"
+  },
+  "@yovoice.music.tagHint.chinese-traditional": {
+    "defaultMessage": "중국 전통 선율"
+  },
+  "@yovoice.music.tagHint.upbeat": {
+    "defaultMessage": "밝고 활기찬 분위기"
+  },
+  "@yovoice.music.tagHint.chill": {
+    "defaultMessage": "차분하고 편안한 느낌"
+  },
+  "@yovoice.music.tagHint.dreamy": {
+    "defaultMessage": "몽환적인 분위기"
+  },
+  "@yovoice.music.tagHint.melancholic": {
+    "defaultMessage": "씁쓸하고 달콤한 향수"
+  },
+  "@yovoice.music.tagHint.epic": {
+    "defaultMessage": "영화 같은 웅장한 스케일"
+  },
+  "@yovoice.music.tagHint.romantic": {
+    "defaultMessage": "달콤하고 다정한 톤"
+  },
+  "@yovoice.music.tagHint.warm-synths": {
+    "defaultMessage": "따뜻한 아날로그 신시사이저"
+  },
+  "@yovoice.music.tagHint.acoustic-guitar": {
+    "defaultMessage": "어쿠스틱 기타 스트로크"
+  },
+  "@yovoice.music.tagHint.piano": {
+    "defaultMessage": "표현력 있는 어쿠스틱 피아노"
+  },
+  "@yovoice.music.tagHint.strings": {
+    "defaultMessage": "오케스트라 현악 섹션"
+  },
+  "@yovoice.music.tagHint.808-bass": {
+    "defaultMessage": "묵직한 서브 베이스 톤"
+  },
+  "@yovoice.music.tagHint.guzheng": {
+    "defaultMessage": "전통 고쟁 연주"
+  },
+  "@yovoice.music.tagHint.female-vocals": {
+    "defaultMessage": "맑은 여성 보컬 스타일"
+  },
+  "@yovoice.music.tagHint.male-vocals": {
+    "defaultMessage": "깊은 남성 보컬 스타일"
+  },
+  "@yovoice.music.tagHint.choir": {
+    "defaultMessage": "다성부 합창 하모니"
+  },
+  "@yovoice.music.tagHint.rap": {
+    "defaultMessage": "빠르고 리드미컬한 랩"
+  },
+  "@yovoice.book.import": {
+    "defaultMessage": "소설 가져오기"
+  },
+  "@yovoice.book.file": {
+    "defaultMessage": "소설 파일"
+  },
+  "@yovoice.book.title": {
+    "defaultMessage": "소설 가져오기"
+  },
+  "@yovoice.book.name": {
+    "defaultMessage": "제목"
+  },
+  "@yovoice.book.chapters": {
+    "defaultMessage": "전체 장 · {count}"
+  },
+  "@yovoice.book.selected": {
+    "defaultMessage": "{count}개 장 선택 · {chars}자"
+  },
+  "@yovoice.book.part": {
+    "defaultMessage": "{n}부"
+  },
+  "@yovoice.book.next": {
+    "defaultMessage": "다음: 배역 나누기"
+  },
+  "@yovoice.book.back": {
+    "defaultMessage": "이전"
+  },
+  "@yovoice.book.cast": {
+    "defaultMessage": "배역과 목소리"
+  },
+  "@yovoice.book.summary": {
+    "defaultMessage": "{chapters}개 장 · 배역 {roles}명 · {lines}줄"
+  },
+  "@yovoice.book.castHelp": {
+    "defaultMessage": "따옴표와 “누가 말했다” 같은 표현으로 서술과 대사를 나누고 화자를 찾았습니다. 만든 뒤 작품에서 줄마다 고칠 수 있습니다."
+  },
+  "@yovoice.book.aiCast": {
+    "defaultMessage": "AI로 배역 나누기"
+  },
+  "@yovoice.book.aiRunning": {
+    "defaultMessage": "{model}이(가) 배역을 나누는 중 {done} / {total} · {time}"
+  },
+  "@yovoice.book.aiPartial": {
+    "defaultMessage": "AI 출력 {count}개 구간을 사용할 수 없어 자동 인식 결과를 유지했습니다."
+  },
+  "@yovoice.book.listen": {
+    "defaultMessage": "{name} 미리 듣기"
+  },
+  "@yovoice.book.voiceFor": {
+    "defaultMessage": "{name}의 목소리"
+  },
+  "@yovoice.book.lines": {
+    "defaultMessage": "{count}줄"
+  },
+  "@yovoice.book.unknown": {
+    "defaultMessage": "화자를 알 수 없는 대사"
+  },
+  "@yovoice.book.gender.male": {
+    "defaultMessage": "남성"
+  },
+  "@yovoice.book.gender.female": {
+    "defaultMessage": "여성"
+  },
+  "@yovoice.book.create": {
+    "defaultMessage": "작품 {count}개 만들기"
+  },
+  "@yovoice.book.tooLarge": {
+    "defaultMessage": "파일이 너무 큽니다. 텍스트 원고는 16MB, EPUB은 32MB까지 가능합니다."
+  },
+  "@yovoice.book.invalid": {
+    "defaultMessage": "이 EPUB 파일을 읽을 수 없습니다. DRM 보호나 손상이 없는지 확인하세요."
+  },
+  "@yovoice.book.unsupported": {
+    "defaultMessage": "TXT, Markdown 또는 EPUB 형식의 소설을 가져오세요."
+  },
+  "@yovoice.book.savedPartial": {
+    "defaultMessage": "{count}개 장은 이미 저장되었습니다. 다시 시도해도 중복 생성되지 않습니다."
+  },
+  "@yovoice.ai.task.running.cast": {
+    "defaultMessage": "AI가 배역을 나누는 중"
+  },
+  "@yovoice.ai.task.done.cast": {
+    "defaultMessage": "AI가 배역을 나눴습니다"
+  },
+  "@yovoice.ai.task.failed.cast": {
+    "defaultMessage": "AI 배역 나누기 실패"
+  },
+  "@yovoice.ai.task.running.image": {
+    "defaultMessage": "AI가 이미지를 생성하는 중"
+  },
+  "@yovoice.ai.task.done.image": {
+    "defaultMessage": "AI가 이미지를 생성했습니다"
+  },
+  "@yovoice.ai.task.failed.image": {
+    "defaultMessage": "AI 이미지 생성 실패"
+  },
+  "@yovoice.activity.planMelody": {
+    "defaultMessage": "멜로디 악보 작성 중"
+  },
+  "@yovoice.activity.transcribe": {
+    "defaultMessage": "곡에서 멜로디 추출 중"
+  },
+  "@yovoice.activity.separateVocals": {
+    "defaultMessage": "보컬 분리 중"
+  },
+  "@yovoice.activity.alignLyrics": {
+    "defaultMessage": "가사 정렬 중({done}/{total})"
+  },
+  "@yovoice.activity.recognize": {
+    "defaultMessage": "참조 텍스트 인식 중"
+  },
+  "@yovoice.error.alignModelRequired": {
+    "defaultMessage": "먼저 설정의 음악 모델에서 가사 정렬 모델을 다운로드하세요"
+  },
+  "@yovoice.error.alignLyrics": {
+    "defaultMessage": "이 버전에는 정렬할 가사가 없습니다"
+  },
+  "@yovoice.error.alignEmpty": {
+    "defaultMessage": "보컬에서 가사를 맞추지 못했습니다. 직접 보정해 보세요"
+  },
+  "@yovoice.error.recognizeModelRequired": {
+    "defaultMessage": "먼저 설정 › 모델 › 음성 인식 모델에서 음성 인식 모델을 다운로드하세요"
+  },
+  "@yovoice.error.recognizeEmpty": {
+    "defaultMessage": "인식된 텍스트가 없습니다. 목소리가 더 또렷한 샘플을 사용해 보세요"
+  },
+  "@yovoice.error.melodyInvalid": {
+    "defaultMessage": "멜로디 악보에 문제가 있습니다: {issue}"
+  },
+  "@yovoice.error.melodyEmpty": {
+    "defaultMessage": "모델이 멜로디 악보를 만들지 못했습니다. 다시 시도하거나 가사를 조정하세요."
+  },
+  "@yovoice.error.coverModelRequired": {
+    "defaultMessage": "곡에서 멜로디를 추출하려면 SheetSage2 모델이 필요합니다. 설정 › 모델 › 음악 모델에서 다운로드하세요."
+  },
+  "@yovoice.error.melodySoundFontRequired": {
+    "defaultMessage": "멜로디 악보를 미리 들으려면 사운드폰트가 필요합니다. \"설정 › 모델 › 악보 사운드 폰트\"에서 다운로드하세요."
+  },
+  "@yovoice.settings.modelDesc.sheetsage2": {
+    "defaultMessage": "곡의 멜로디와 코드를 악보로 채보해 YuE2 커버에 사용합니다."
+  },
+  "@yovoice.settings.modelDesc.lyricAlign": {
+    "defaultMessage": "가사를 노래에 단어 단위로 맞춰 가라오케 가사와 LRC에 사용 · 11개 언어"
+  },
+  "@yovoice.settings.modelDesc.recognize": {
+    "defaultMessage": "음성 인식: 받아쓰기, 자막, 참조 텍스트 · 30개 언어"
+  },
+  "@yovoice.settings.modelDesc.parakeet": {
+    "defaultMessage": "음성 인식: 받아쓰기, 자막 · 유럽 25개 언어, 단어별 타이밍 내장, 빠름"
+  },
+  "@yovoice.settings.modelDesc.confucius": {
+    "defaultMessage": "음성 인식: 받아쓰기와 자막 · NetEase Youdao가 Qwen3 ASR 1.7B를 미세 조정, 30개 언어, 시간은 포함된 정렬 모델이 제공 · NetEase Youdao 모델 사용 라이선스"
+  },
+  "@yovoice.settings.recognizeModel": {
+    "defaultMessage": "음성 인식"
+  },
+  "@yovoice.settings.recognizeModelHint": {
+    "defaultMessage": "받아쓰기와 참조 텍스트 인식에 사용합니다. Parakeet은 유럽 언어만 지원하므로 한국어, 중국어, 일본어 등은 Qwen3 ASR을 사용하세요."
+  },
+  "@yovoice.music.generateFromMelody": {
+    "defaultMessage": "멜로디 악보로 생성"
+  },
+  "@yovoice.melody.title": {
+    "defaultMessage": "멜로디 악보"
+  },
+  "@yovoice.melody.plan": {
+    "defaultMessage": "멜로디 악보 쓰기"
+  },
+  "@yovoice.melody.planNeeds": {
+    "defaultMessage": "먼저 스타일과 가사를 입력하세요"
+  },
+  "@yovoice.melody.replan": {
+    "defaultMessage": "가사로 다시 쓰기"
+  },
+  "@yovoice.melody.cover": {
+    "defaultMessage": "곡에서 추출"
+  },
+  "@yovoice.melody.coverHint": {
+    "defaultMessage": "추출할 때 멜로디는 남기고 원곡 코드는 빼서 내 스타일로 다시 편곡합니다. 10분 이내 곡을 지원합니다."
+  },
+  "@yovoice.melody.expandSource": {
+    "defaultMessage": "멜로디 악보 크게 편집"
+  },
+  "@yovoice.melody.fromAudio": {
+    "defaultMessage": "오디오에서 추출"
+  },
+  "@yovoice.melody.coverFile": {
+    "defaultMessage": "멜로디를 추출할 곡"
+  },
+  "@yovoice.melody.abcFile": {
+    "defaultMessage": "ABC 악보 파일"
+  },
+  "@yovoice.melody.import": {
+    "defaultMessage": ".abc 가져오기"
+  },
+  "@yovoice.melody.export": {
+    "defaultMessage": ".abc 내보내기"
+  },
+  "@yovoice.melody.undo": {
+    "defaultMessage": "실행 취소: {action}"
+  },
+  "@yovoice.melody.clear": {
+    "defaultMessage": "악보 지우기"
+  },
+  "@yovoice.melody.stripChords": {
+    "defaultMessage": "멜로디만 남기기"
+  },
+  "@yovoice.melody.more": {
+    "defaultMessage": "악보 작업"
+  },
+  "@yovoice.melody.tempo": {
+    "defaultMessage": "템포"
+  },
+  "@yovoice.melody.listen": {
+    "defaultMessage": "미리 듣기"
+  },
+  "@yovoice.melody.listening": {
+    "defaultMessage": "미리 듣기 만드는 중…"
+  },
+  "@yovoice.melody.pause": {
+    "defaultMessage": "미리 듣기 일시 정지"
+  },
+  "@yovoice.melody.view": {
+    "defaultMessage": "악보 보기"
+  },
+  "@yovoice.melody.viewTracks": {
+    "defaultMessage": "트랙"
+  },
+  "@yovoice.melody.viewStaff": {
+    "defaultMessage": "오선보"
+  },
+  "@yovoice.melody.viewSource": {
+    "defaultMessage": "ABC"
+  },
+  "@yovoice.melody.source": {
+    "defaultMessage": "ABC 악보"
+  },
+  "@yovoice.melody.tracksLabel": {
+    "defaultMessage": "멜로디 악보 트랙, {bars}마디"
+  },
+  "@yovoice.melody.withChords": {
+    "defaultMessage": "코드 포함"
+  },
+  "@yovoice.melody.melodyOnly": {
+    "defaultMessage": "멜로디만"
+  },
+  "@yovoice.melody.readyPlan": {
+    "defaultMessage": "YuE2가 새 멜로디 악보를 썼습니다"
+  },
+  "@yovoice.melody.readyCover": {
+    "defaultMessage": "곡에서 멜로디를 추출했습니다"
+  },
+  "@yovoice.melody.readyReplace": {
+    "defaultMessage": "바꾸면 현재 악보는 사라집니다."
+  },
+  "@yovoice.melody.replace": {
+    "defaultMessage": "바꾸기"
+  },
+  "@yovoice.melody.notice.truncated": {
+    "defaultMessage": "악보가 YuE2가 부를 수 있는 길이를 넘어 한도에서 잘랐습니다. 끝부분을 살리려면 가사를 줄이거나 구간을 덜어 내세요."
+  },
+  "@yovoice.melody.notice.cover": {
+    "defaultMessage": "멜로디를 추출했습니다. 원곡 코드를 뺐으므로 YuE2가 내 스타일로 다시 편곡합니다."
+  },
+  "@yovoice.melody.invalid": {
+    "defaultMessage": "YuE2가 아직 이 악보를 부를 수 없습니다"
+  },
+  "@yovoice.melody.inspectFailed": {
+    "defaultMessage": "악보를 확인할 수 없습니다"
+  },
+  "@yovoice.melody.staffFailed": {
+    "defaultMessage": "오선보를 그릴 수 없습니다. 트랙 또는 소스 보기로 전환하세요."
+  },
+  "@yovoice.melody.track.vocal": {
+    "defaultMessage": "보컬"
+  },
+  "@yovoice.melody.track.ins": {
+    "defaultMessage": "반주"
+  },
+  "@yovoice.melody.track.chords": {
+    "defaultMessage": "코드"
+  },
+  "@yovoice.melody.track.bass": {
+    "defaultMessage": "베이스"
+  },
+  "@yovoice.melody.voice.Vocal": {
+    "defaultMessage": "보컬"
+  },
+  "@yovoice.melody.voice.Ins": {
+    "defaultMessage": "반주"
+  },
+  "@yovoice.melody.where.bar": {
+    "defaultMessage": "{bar}마디"
+  },
+  "@yovoice.melody.where.barVoice": {
+    "defaultMessage": "{bar}마디({voice})"
+  },
+  "@yovoice.melody.where.line": {
+    "defaultMessage": "{line}행"
+  },
+  "@yovoice.melody.issueAt": {
+    "defaultMessage": "{where}: {reason}"
+  },
+  "@yovoice.melody.issue.length": {
+    "defaultMessage": "악보가 너무 깁니다."
+  },
+  "@yovoice.melody.issue.header": {
+    "defaultMessage": "헤더에는 X, T, M, L, Q, V 두 줄, K를 순서대로 적어야 합니다."
+  },
+  "@yovoice.melody.issue.meter": {
+    "defaultMessage": "지원하지 않는 박자입니다."
+  },
+  "@yovoice.melody.issue.tempo": {
+    "defaultMessage": "템포는 Q:1/4=BPM 형식으로, 30–300 사이로 적습니다."
+  },
+  "@yovoice.melody.issue.key": {
+    "defaultMessage": "지원하지 않는 조성입니다."
+  },
+  "@yovoice.melody.issue.group": {
+    "defaultMessage": "각 그룹은 V: Vocal 다음 V: Ins 순서로 쓰고, 두 줄 모두 같은 1–4마디여야 합니다."
+  },
+  "@yovoice.melody.issue.barline": {
+    "defaultMessage": "각 마디는 일반 | 로 끝나야 하며, 도돌이표와 겹세로줄은 지원하지 않습니다."
+  },
+  "@yovoice.melody.issue.token": {
+    "defaultMessage": "셋잇단음표, 꾸밈음, 이음줄 등 YuE2 문법에 없는 표기를 사용했습니다."
+  },
+  "@yovoice.melody.issue.chord": {
+    "defaultMessage": "지원하지 않는 코드입니다. 코드는 보컬 줄에 쓰고 m, 7, maj7, sus4 같은 일반 표기를 사용하세요."
+  },
+  "@yovoice.melody.issue.overflow": {
+    "defaultMessage": "음표가 마디 끝을 넘습니다."
+  },
+  "@yovoice.melody.issue.duration": {
+    "defaultMessage": "음표 길이가 마디를 채우지 않거나 YuE2가 지원하지 않는 길이입니다."
+  },
+  "@yovoice.melody.issue.tie": {
+    "defaultMessage": "붙임줄은 같은 높이의 두 음만 이을 수 있습니다."
+  },
+  "@yovoice.melody.issue.rest": {
+    "defaultMessage": "쉼표에는 임시표, 옥타브 기호, 붙임줄을 붙일 수 없습니다."
+  },
+  "@yovoice.melody.issue.pitch": {
+    "defaultMessage": "음역을 벗어난 음표가 있습니다."
+  },
+  "@yovoice.melody.issue.grid": {
+    "defaultMessage": "보컬 줄과 반주 줄의 박자나 단위 음표가 다릅니다."
+  },
+  "@yovoice.melody.issue.empty": {
+    "defaultMessage": "악보에 처리할 음표가 없습니다."
+  },
+  "@yovoice.melody.issue.shift": {
+    "defaultMessage": "이동 폭이 너무 큽니다."
+  },
+  "@yovoice.melody.issue.range": {
+    "defaultMessage": "이동하면 음표가 음역을 벗어납니다."
+  },
+  "@yovoice.melody.issue.sections": {
+    "defaultMessage": "그 마디는 구간의 시작이 아닙니다. 구간은 악보의 % chorus 같은 주석으로 정해집니다."
+  },
+  "@yovoice.settings.tabLogs": {
+    "defaultMessage": "로그"
+  },
+  "@yovoice.settings.viewLogs": {
+    "defaultMessage": "로그 보기"
+  },
+  "@yovoice.logs.time": {
+    "defaultMessage": "시간"
+  },
+  "@yovoice.logs.levelColumn": {
+    "defaultMessage": "수준"
+  },
+  "@yovoice.logs.level.info": {
+    "defaultMessage": "정보"
+  },
+  "@yovoice.logs.level.warn": {
+    "defaultMessage": "경고"
+  },
+  "@yovoice.logs.level.error": {
+    "defaultMessage": "오류"
+  },
+  "@yovoice.logs.event": {
+    "defaultMessage": "이벤트"
+  },
+  "@yovoice.logs.summary": {
+    "defaultMessage": "요약"
+  },
+  "@yovoice.logs.detail": {
+    "defaultMessage": "세부 정보"
+  },
+  "@yovoice.logs.module": {
+    "defaultMessage": "모듈"
+  },
+  "@yovoice.logs.allLevels": {
+    "defaultMessage": "모든 수준"
+  },
+  "@yovoice.logs.warnAndAbove": {
+    "defaultMessage": "경고 이상"
+  },
+  "@yovoice.logs.errorsOnly": {
+    "defaultMessage": "오류만"
+  },
+  "@yovoice.logs.allModules": {
+    "defaultMessage": "모든 모듈"
+  },
+  "@yovoice.logs.range": {
+    "defaultMessage": "기간"
+  },
+  "@yovoice.logs.allTime": {
+    "defaultMessage": "전체 기간"
+  },
+  "@yovoice.logs.lastHour": {
+    "defaultMessage": "최근 1시간"
+  },
+  "@yovoice.logs.lastDay": {
+    "defaultMessage": "최근 24시간"
+  },
+  "@yovoice.logs.lastWeek": {
+    "defaultMessage": "최근 7일"
+  },
+  "@yovoice.logs.search": {
+    "defaultMessage": "검색"
+  },
+  "@yovoice.logs.searchPlaceholder": {
+    "defaultMessage": "이벤트, 작품 ID 또는 오류"
+  },
+  "@yovoice.logs.refresh": {
+    "defaultMessage": "새로 고침"
+  },
+  "@yovoice.logs.export": {
+    "defaultMessage": "진단 패키지 내보내기"
+  },
+  "@yovoice.logs.empty": {
+    "defaultMessage": "조건에 맞는 로그가 없습니다."
+  },
+  "@yovoice.logs.pages": {
+    "defaultMessage": "로그 페이지"
+  },
+  "@yovoice.feedback.title": {
+    "defaultMessage": "문제 신고"
+  },
+  "@yovoice.feedback.report": {
+    "defaultMessage": "문제 신고"
+  },
+  "@yovoice.feedback.export": {
+    "defaultMessage": "진단 패키지 내보내기"
+  },
+  "@yovoice.feedback.exportAgain": {
+    "defaultMessage": "다시 내보내기"
+  },
+  "@yovoice.feedback.openIssue": {
+    "defaultMessage": "GitHub issue 열기"
+  },
+  "@yovoice.feedback.save": {
+    "defaultMessage": "저장…"
+  },
+  "@yovoice.feedback.open": {
+    "defaultMessage": "열기"
+  },
+  "@yovoice.feedback.attach": {
+    "defaultMessage": "상황 설명 후 진단 패키지 첨부"
+  },
+  "@yovoice.feedback.serviceCrashed": {
+    "defaultMessage": "yovoice가 지난번에 정상적으로 종료되지 않았습니다."
+  },
+  "@yovoice.feedback.engineCrashed": {
+    "defaultMessage": "추론 엔진이 예기치 않게 종료되었습니다."
+  },
+  "@yovoice.feedback.stepExport": {
+    "defaultMessage": "로그, 추론 엔진 오류, 충돌 보고서입니다. 찾기 쉬운 곳에 저장하세요."
+  },
+  "@yovoice.feedback.stepIssue": {
+    "defaultMessage": "버전, 시스템, 엔진, 최근 오류 코드가 미리 채워져 있습니다."
+  },
+  "@yovoice.feedback.stepAttach": {
+    "defaultMessage": "무엇을 하고 있었는지 적고 진단 패키지를 설명란에 끌어다 놓으세요."
+  },
+  "@yovoice.feedback.privacy": {
+    "defaultMessage": "홈 폴더는 ~로 바뀌며 본문, 가사, 키는 포함되지 않습니다. 올리기 전에 내용을 확인할 수 있습니다."
+  },
+  "@yovoice.logs.copy": {
+    "defaultMessage": "복사"
+  },
+  "@yovoice.ai.group.subscription": {
+    "defaultMessage": "구독"
+  },
+  "@yovoice.ai.codex.title": {
+    "defaultMessage": "Codex CLI"
+  },
+  "@yovoice.ai.codex.missing": {
+    "defaultMessage": "Codex CLI를 찾을 수 없음"
+  },
+  "@yovoice.ai.codex.chatgpt": {
+    "defaultMessage": "Codex {version} · ChatGPT로 로그인됨"
+  },
+  "@yovoice.ai.codex.apiKey": {
+    "defaultMessage": "Codex {version} · API 키로 로그인됨(사용량 과금)"
+  },
+  "@yovoice.ai.codex.loggedOut": {
+    "defaultMessage": "Codex {version} · 로그인 안 됨"
+  },
+  "@yovoice.ai.codex.checking": {
+    "defaultMessage": "확인 중…"
+  },
+  "@yovoice.ai.codex.check": {
+    "defaultMessage": "확인"
+  },
+  "@yovoice.ai.codex.login": {
+    "defaultMessage": "ChatGPT로 로그인"
+  },
+  "@yovoice.ai.codex.install": {
+    "defaultMessage": "Codex 설치 방법"
+  },
+  "@yovoice.ai.codex.hint": {
+    "defaultMessage": "이 컴퓨터의 Codex CLI를 통해 ChatGPT 요금제를 사용합니다. yovoice는 로그인 정보를 읽거나 저장하지 않으며, 각 요청은 빈 임시 폴더에서 읽기 전용 샌드박스로 실행되고 요금제 사용량에 포함됩니다."
+  },
+  "@yovoice.error.codexMissing": {
+    "defaultMessage": "Codex CLI를 찾을 수 없습니다. Codex를 설치(npm i -g @openai/codex 또는 brew install codex)한 뒤 ‘확인’을 선택하세요."
+  },
+  "@yovoice.error.codexLoggedOut": {
+    "defaultMessage": "Codex에 로그인되어 있지 않습니다. ‘ChatGPT로 로그인’을 선택하고 브라우저에서 완료한 뒤 다시 시도하세요."
+  },
+  "@yovoice.error.codexFailed": {
+    "defaultMessage": "Codex 실행 실패: {detail}"
+  },
+  "@yovoice.error.codexLimit": {
+    "defaultMessage": "ChatGPT 요금제의 Codex 사용 한도에 도달했거나 요청이 너무 잦습니다. 잠시 후 다시 시도하세요."
+  },
+  "@yovoice.error.codexNoImage": {
+    "defaultMessage": "Codex가 이미지를 생성하지 않았습니다: {detail}"
+  },
+  "@yovoice.ai.assistantMissing": {
+    "defaultMessage": "이 빌드에는 AI 어시스턴트 런타임이 포함되어 있지 않습니다"
+  },
+  "@yovoice.error.assistantMissing": {
+    "defaultMessage": "이 빌드에는 AI 어시스턴트 런타임이 없어 AI 작곡과 작사를 사용할 수 없습니다."
+  },
+  "@yovoice.error.assistantProvider": {
+    "defaultMessage": "현재 AI 서비스(ChatGPT 구독)는 어시스턴트에서 사용할 수 없습니다. 설정에서 API 방식 서비스로 바꾸세요."
+  },
+  "@yovoice.assistant.title": {
+    "defaultMessage": "Ocho"
+  },
+  "@yovoice.assistant.newChat": {
+    "defaultMessage": "새 대화"
+  },
+  "@yovoice.assistant.expand": {
+    "defaultMessage": "세로로 늘리기"
+  },
+  "@yovoice.assistant.collapse": {
+    "defaultMessage": "높이 복원"
+  },
+  "@yovoice.assistant.close": {
+    "defaultMessage": "최소화"
+  },
+  "@yovoice.assistant.placeholder": {
+    "defaultMessage": "Ocho에게 하고 싶은 걸…"
+  },
+  "@yovoice.assistant.empty": {
+    "defaultMessage": "당신의 창작 파트너, 언제든 시작할 수 있어요"
+  },
+  "@yovoice.assistant.queued": {
+    "defaultMessage": "대기 {count}개"
+  },
+  "@yovoice.assistant.cancelled": {
+    "defaultMessage": "중지됨"
+  },
+  "@yovoice.assistant.setup": {
+    "defaultMessage": "사용할 수 있는 AI 서비스가 없습니다. 설정에서 추가하고 모델을 선택하세요."
+  },
+  "@yovoice.assistant.openWork": {
+    "defaultMessage": "작품 열기"
+  },
+  "@yovoice.assistant.play": {
+    "defaultMessage": "재생"
+  },
+  "@yovoice.assistant.pause": {
+    "defaultMessage": "일시정지"
+  },
+  "@yovoice.assistant.chip.piano": {
+    "defaultMessage": "피아노곡 쓰기"
+  },
+  "@yovoice.assistant.chip.pianoPrompt": {
+    "defaultMessage": "편곡 작품을 만들고 4마디 피아노 선율을 써 줘"
+  },
+  "@yovoice.assistant.chip.minor": {
+    "defaultMessage": "단조로 바꾸기"
+  },
+  "@yovoice.assistant.chip.minorPrompt": {
+    "defaultMessage": "현재 작품의 악보를 단조로 바꿔 줘"
+  },
+  "@yovoice.assistant.chip.song": {
+    "defaultMessage": "노래 쓰기"
+  },
+  "@yovoice.assistant.chip.songPrompt": {
+    "defaultMessage": "음악 작품을 만들고 노래 한 곡을 완성해 줘"
+  },
+  "@yovoice.assistant.chip.style": {
+    "defaultMessage": "스타일 바꾸기"
+  },
+  "@yovoice.assistant.chip.stylePrompt": {
+    "defaultMessage": "현재 작품을 다른 스타일로 바꿔 줘"
+  },
+  "@yovoice.assistant.chip.voice": {
+    "defaultMessage": "목소리 골라 줘"
+  },
+  "@yovoice.assistant.chip.voicePrompt": {
+    "defaultMessage": "내 참조 음성을 보고 이 작품에 맞는 것을 추천해 줘"
+  },
+  "@yovoice.assistant.chip.polish": {
+    "defaultMessage": "더 친근하게"
+  },
+  "@yovoice.assistant.chip.polishPrompt": {
+    "defaultMessage": "현재 작품의 대본을 더 친근하고 자연스럽게 고쳐 줘"
+  },
+  "@yovoice.assistant.chip.assign": {
+    "defaultMessage": "역할별 목소리 배정"
+  },
+  "@yovoice.assistant.chip.assignPrompt": {
+    "defaultMessage": "내 참조 음성을 보고 이 이야기의 등장인물마다 어울리는 목소리를 배정해 줘"
+  },
+  "@yovoice.assistant.chip.dub": {
+    "defaultMessage": "더빙 생성"
+  },
+  "@yovoice.assistant.chip.dubPrompt": {
+    "defaultMessage": "현재 이야기 작품의 음성 생성을 시작해 줘"
+  },
+  "@yovoice.assistant.history": {
+    "defaultMessage": "대화 기록"
+  },
+  "@yovoice.assistant.historyEmpty": {
+    "defaultMessage": "아직 대화 기록이 없습니다."
+  },
+  "@yovoice.assistant.deleteChat": {
+    "defaultMessage": "대화 삭제: {title}"
+  },
+  "@yovoice.assistant.deleteConfirm": {
+    "defaultMessage": "삭제"
+  },
+  "@yovoice.assistant.justNow": {
+    "defaultMessage": "방금"
+  },
+  "@yovoice.assistant.minutesAgo": {
+    "defaultMessage": "{count}분 전"
+  },
+  "@yovoice.assistant.hoursAgo": {
+    "defaultMessage": "{count}시간 전"
+  },
+  "@yovoice.assistant.working": {
+    "defaultMessage": "처리 중…"
+  },
+  "@yovoice.assistant.toolFailed": {
+    "defaultMessage": "작업을 완료하지 못했습니다"
+  },
+  "@yovoice.assistant.copy": {
+    "defaultMessage": "복사"
+  },
+  "@yovoice.assistant.copied": {
+    "defaultMessage": "복사됨"
+  },
+  "@yovoice.intro.tagline": {
+    "defaultMessage": "글에 목소리를, 영감을 노래로."
+  },
+  "@yovoice.intro.start": {
+    "defaultMessage": "둘러보기 시작"
+  },
+  "@yovoice.guide.count": {
+    "defaultMessage": "{current} / {total}"
+  },
+  "@yovoice.guide.skip": {
+    "defaultMessage": "건너뛰기"
+  },
+  "@yovoice.guide.back": {
+    "defaultMessage": "이전"
+  },
+  "@yovoice.guide.next": {
+    "defaultMessage": "다음"
+  },
+  "@yovoice.guide.done": {
+    "defaultMessage": "시작하기"
+  },
+  "@yovoice.guide.assistantTitle": {
+    "defaultMessage": "언제든 어시스턴트에게"
+  },
+  "@yovoice.guide.new": {
+    "defaultMessage": "여기서 음성 생성, 스토리 내레이션, 음악 생성, 악보 생성 프로젝트를 만들 수 있습니다. 텍스트, 자막, .yovoice 프로젝트도 가져올 수 있습니다."
+  },
+  "@yovoice.guide.text": {
+    "defaultMessage": "텍스트를 쓰고 모델과 목소리를 고르면 음성이 생성됩니다. 생성할 때마다 버전으로 저장되어 비교하며 고를 수 있습니다."
+  },
+  "@yovoice.guide.story": {
+    "defaultMessage": "자막이나 소설 한 권을 가져와 여러 캐릭터로 한 줄씩 더빙하고, 타임라인에서 편집하고 배경 음악을 넣어 내보냅니다."
+  },
+  "@yovoice.guide.music": {
+    "defaultMessage": "스타일과 가사로 노래를 생성합니다. ‘악보 생성’ 탭에서는 MIDI를 가져오거나 AI에게 악보를 맡겨 사운드폰트로 반주를 렌더링합니다."
+  },
+  "@yovoice.guide.voices": {
+    "defaultMessage": "참조 오디오와 자주 쓰는 목소리 설정을 저장해 여러 프로젝트에서 같은 목소리를 유지합니다."
+  },
+  "@yovoice.guide.settings": {
+    "defaultMessage": "모델 다운로드와 관리, AI 서비스 설정, 리소스 정리, 인터페이스 언어 변경, 데이터 폴더 이동을 합니다. 처음이라면 여기서 모델을 하나 내려받으세요."
+  },
+  "@yovoice.guide.assistant": {
+    "defaultMessage": "{keys} 키를 누르거나 제목 표시줄의 어시스턴트 버튼을 눌러 원하는 작업을 말해 보세요. 예: “스토리 내레이션을 만들고 캐릭터마다 목소리를 정해 줘”. 먼저 설정에서 AI 서비스를 추가해야 합니다."
+  },
+  "@yovoice.settings.intro": {
+    "defaultMessage": "시작 애니메이션"
+  },
+  "@yovoice.settings.introReplay": {
+    "defaultMessage": "다시 재생"
+  },
+  "@yovoice.settings.guide": {
+    "defaultMessage": "기능 안내"
+  },
+  "@yovoice.settings.guideReplay": {
+    "defaultMessage": "다시 보기"
+  },
+  "@yovoice.nav.assets": {
+    "defaultMessage": "자산"
+  },
+  "@yovoice.assets.total": {
+    "defaultMessage": "{count}개 · {size}"
+  },
+  "@yovoice.assets.kind.generation": {
+    "defaultMessage": "생성된 오디오"
+  },
+  "@yovoice.assets.kind.segment": {
+    "defaultMessage": "내레이션 클립"
+  },
+  "@yovoice.assets.kind.voice": {
+    "defaultMessage": "참조 오디오"
+  },
+  "@yovoice.assets.kind.material": {
+    "defaultMessage": "타임라인 소재"
+  },
+  "@yovoice.assets.kind.image": {
+    "defaultMessage": "이미지"
+  },
+  "@yovoice.assets.col.name": {
+    "defaultMessage": "이름"
+  },
+  "@yovoice.assets.col.kind": {
+    "defaultMessage": "유형"
+  },
+  "@yovoice.assets.col.project": {
+    "defaultMessage": "작품"
+  },
+  "@yovoice.assets.col.duration": {
+    "defaultMessage": "길이"
+  },
+  "@yovoice.assets.col.size": {
+    "defaultMessage": "크기"
+  },
+  "@yovoice.assets.col.created": {
+    "defaultMessage": "생성 시간"
+  },
+  "@yovoice.assets.col.status": {
+    "defaultMessage": "상태"
+  },
+  "@yovoice.assets.allKinds": {
+    "defaultMessage": "모든 유형"
+  },
+  "@yovoice.assets.allProjects": {
+    "defaultMessage": "모든 작품"
+  },
+  "@yovoice.assets.usage": {
+    "defaultMessage": "사용 여부"
+  },
+  "@yovoice.assets.usage.all": {
+    "defaultMessage": "전체"
+  },
+  "@yovoice.assets.status.unused": {
+    "defaultMessage": "사용 안 함"
+  },
+  "@yovoice.assets.status.used": {
+    "defaultMessage": "사용 중"
+  },
+  "@yovoice.assets.status.usedBy": {
+    "defaultMessage": "사용 중: {names}"
+  },
+  "@yovoice.assets.status.missing": {
+    "defaultMessage": "파일 없음"
+  },
+  "@yovoice.assets.search": {
+    "defaultMessage": "검색"
+  },
+  "@yovoice.assets.searchPlaceholder": {
+    "defaultMessage": "이름, 작품 또는 캐릭터"
+  },
+  "@yovoice.assets.hint": {
+    "defaultMessage": "사용 중인 자산과 타임라인 소재는 여기서 삭제할 수 없습니다. 먼저 캐릭터나 작품에서 교체하고, 타임라인 소재는 해당 작품의 타임라인에서 제거하세요."
+  },
+  "@yovoice.assets.deleteSelected": {
+    "defaultMessage": "선택 항목 삭제"
+  },
+  "@yovoice.assets.clearSelection": {
+    "defaultMessage": "선택 해제"
+  },
+  "@yovoice.assets.deleteTitle": {
+    "defaultMessage": "자산 {count}개를 삭제할까요?"
+  },
+  "@yovoice.assets.deleteBody": {
+    "defaultMessage": "선택한 파일을 영구 삭제하고 약 {size}를 확보합니다. 되돌릴 수 없습니다."
+  },
+  "@yovoice.assets.deleteConfirm": {
+    "defaultMessage": "삭제"
+  },
+  "@yovoice.assets.deleted": {
+    "defaultMessage": "{count}개를 삭제하고 {size}를 확보했습니다."
+  },
+  "@yovoice.assets.skipped": {
+    "defaultMessage": "{count}개는 삭제되지 않았습니다."
+  },
+  "@yovoice.assets.showSkipped": {
+    "defaultMessage": "이유 보기"
+  },
+  "@yovoice.assets.skippedTitle": {
+    "defaultMessage": "일부 자산을 삭제하지 못했습니다"
+  },
+  "@yovoice.assets.noMatch": {
+    "defaultMessage": "조건에 맞는 자산이 없습니다."
+  },
+  "@yovoice.assets.empty": {
+    "defaultMessage": "아직 자산이 없습니다. 생성한 오디오, 가져온 참조 오디오와 소재가 여기에 표시됩니다."
+  },
+  "@yovoice.assets.pages": {
+    "defaultMessage": "자산 페이지"
+  },
+  "@yovoice.assets.play": {
+    "defaultMessage": "{name} 미리 듣기"
+  },
+  "@yovoice.assets.preview": {
+    "defaultMessage": "{name} 미리 보기"
+  },
+  "@yovoice.assets.sourceMissing": {
+    "defaultMessage": "원본 프로젝트가 삭제됨"
+  },
+  "@yovoice.assets.more": {
+    "defaultMessage": "{name} 추가 작업"
+  },
+  "@yovoice.assets.openProject": {
+    "defaultMessage": "작품 “{name}” 열기"
+  },
+  "@yovoice.assets.reveal": {
+    "defaultMessage": "폴더에서 보기"
+  },
+  "@yovoice.assets.delete": {
+    "defaultMessage": "삭제"
+  },
+  "@yovoice.assistant.launch": {
+    "defaultMessage": "Ocho"
+  },
+  "@yovoice.assistant.thought": {
+    "defaultMessage": "생각 과정"
+  },
+  "@yovoice.assistant.steps": {
+    "defaultMessage": "{count}단계 실행"
+  },
+  "@yovoice.assistant.toolDone": {
+    "defaultMessage": "완료"
+  },
+  "@yovoice.assistant.move": {
+    "defaultMessage": "드래그하여 이동, 두 번 클릭하면 세로로 늘리기"
+  },
+  "@yovoice.assistant.emptyHint": {
+    "defaultMessage": "대사나 가사 쓰기, 멜로디 수정, 음악 입히기, 바로 생성까지. 한마디면 열려 있는 작품에서 작업합니다."
+  },
+  "@yovoice.assistant.back": {
+    "defaultMessage": "대화로 돌아가기"
+  },
+  "@yovoice.assistant.messageCount": {
+    "defaultMessage": "{count}개"
+  },
+  "@yovoice.assistant.hideLauncher": {
+    "defaultMessage": "실행 버튼 숨기기"
+  },
+  "@yovoice.assistant.hideLauncherHint": {
+    "defaultMessage": "오른쪽 위 또는 {keys}로 열 수 있어요"
+  },
+  "@yovoice.assistant.toggleHint": {
+    "defaultMessage": "Ocho 열기/닫기 ({keys})"
+  },
+  "@yovoice.assistant.phase.thinking": {
+    "defaultMessage": "생각하는 중"
+  },
+  "@yovoice.assistant.phase.writing": {
+    "defaultMessage": "답변하는 중"
+  },
+  "@yovoice.assistant.phase.searching": {
+    "defaultMessage": "찾는 중"
+  },
+  "@yovoice.assistant.phase.editing": {
+    "defaultMessage": "작품 수정 중"
+  },
+  "@yovoice.assistant.phase.generating": {
+    "defaultMessage": "오디오 생성 중"
+  },
+  "@yovoice.assistant.phase.opening": {
+    "defaultMessage": "전환하는 중"
+  },
+  "@yovoice.assistant.phase.working": {
+    "defaultMessage": "처리하는 중"
+  },
+  "@yovoice.assistant.proposal.confirm": {
+    "defaultMessage": "확인"
+  },
+  "@yovoice.assistant.proposal.confirmDelete": {
+    "defaultMessage": "삭제"
+  },
+  "@yovoice.assistant.proposal.dismiss": {
+    "defaultMessage": "괜찮아요"
+  },
+  "@yovoice.assistant.proposal.confirmed": {
+    "defaultMessage": "실행됨"
+  },
+  "@yovoice.assistant.proposal.dismissed": {
+    "defaultMessage": "건너뜀"
+  },
+  "@yovoice.assistant.proposal.failed": {
+    "defaultMessage": "실패"
+  },
+  "@yovoice.assistant.nudge.failed": {
+    "defaultMessage": "생성에 실패했어요. 원인을 찾아볼까요?"
+  },
+  "@yovoice.assistant.nudge.diagnose": {
+    "defaultMessage": "원인 보기"
+  },
+  "@yovoice.assistant.nudge.failedPrompt": {
+    "defaultMessage": "방금 생성이 실패했어. 원인을 찾아보고 해결 방법을 알려줘."
+  },
+  "@yovoice.assistant.nudge.improve": {
+    "defaultMessage": "다듬어 줘"
+  },
+  "@yovoice.assistant.nudge.done.text": {
+    "defaultMessage": "음성이 완성됐어요. 목소리나 말투를 바꿔 볼까요?"
+  },
+  "@yovoice.assistant.nudge.done.story": {
+    "defaultMessage": "이 장의 더빙이 끝났어요. 다시 녹음할 대사를 확인해 볼까요?"
+  },
+  "@yovoice.assistant.nudge.share": {
+    "defaultMessage": "노래가 완성됐어요! yovoice 커뮤니티에 공유해서 더 많은 사람에게 들려줄까요?"
+  },
+  "@yovoice.assistant.nudge.done.score": {
+    "defaultMessage": "편곡 렌더링이 끝났어요. 층을 더 쌓아 볼까요?"
+  },
+  "@yovoice.assistant.nudge.donePrompt.text": {
+    "defaultMessage": "음성이 완성됐어. 말투, 쉼, 목소리를 어떻게 다듬으면 좋을지 알려줘."
+  },
+  "@yovoice.assistant.nudge.donePrompt.story": {
+    "defaultMessage": "이 장 더빙이 끝났어. 목소리가 없는 화자, 너무 긴 대사, 잘못 읽을 만한 단어가 있는지 확인해 줘."
+  },
+  "@yovoice.assistant.nudge.donePrompt.score": {
+    "defaultMessage": "편곡이 끝났어. 더할 만한 파트나 변화를 제안해 줘."
+  },
+  "@yovoice.assistant.nudge.downloadFailed": {
+    "defaultMessage": "다운로드에 실패했어요. 원인을 찾아볼까요?"
+  },
+  "@yovoice.assistant.nudge.downloadFailedPrompt": {
+    "defaultMessage": "방금 다운로드가 실패했어. 원인을 찾아보고 해결 방법을 알려줘."
+  },
+  "@yovoice.assistant.nudge.modelReady": {
+    "defaultMessage": "{name} 설치가 끝났어요."
+  },
+  "@yovoice.assistant.nudge.tryIt": {
+    "defaultMessage": "써 보기"
+  },
+  "@yovoice.assistant.nudge.modelReadyPrompt": {
+    "defaultMessage": "{name} 설치가 끝났어. 이걸로 짧은 샘플을 만들어 줘."
+  },
+  "@yovoice.assistant.nudge.close": {
+    "defaultMessage": "닫기"
+  },
+  "@yovoice.settings.assistantIntro": {
+    "defaultMessage": "Ocho는 편집 중인 작업을 보고, 삭제·다운로드·설정 변경 전에 확인합니다."
+  },
+  "@yovoice.settings.assistantBehavior": {
+    "defaultMessage": "동작"
+  },
+  "@yovoice.settings.assistantNudges": {
+    "defaultMessage": "먼저 제안하기"
+  },
+  "@yovoice.settings.assistantNudgesHint": {
+    "defaultMessage": "생성이 끝나거나 실패했을 때, 모델 다운로드가 끝났을 때 Ocho가 오른쪽 아래에서 제안합니다."
+  },
+  "@yovoice.settings.assistantMemory": {
+    "defaultMessage": "기억한 취향"
+  },
+  "@yovoice.settings.assistantMemoryHint": {
+    "defaultMessage": "채팅에서 습관을 알려 주면 Ocho가 기억합니다."
+  },
+  "@yovoice.settings.assistantMemoryClear": {
+    "defaultMessage": "모두 지우기"
+  },
+  "@yovoice.settings.assistantMemoryClearConfirm": {
+    "defaultMessage": "모두 지우기 확인"
+  },
+  "@yovoice.settings.assistantMemoryDelete": {
+    "defaultMessage": "취향 삭제: {text}"
+  },
+  "@yovoice.settings.assistantMemoryEmpty": {
+    "defaultMessage": "아직 기억한 취향이 없어요"
+  },
+  "@yovoice.settings.assistantMemoryEmptyHint": {
+    "defaultMessage": "예: Ocho에게 \"내레이션은 기본으로 부드러운 여성 목소리로\"라고 말해 보세요."
+  },
+  "@yovoice.assistant.selectionHint": {
+    "defaultMessage": "선택한 내용은 다음 메시지와 함께 Ocho에게 전달됩니다"
+  },
+  "@yovoice.music.structurePlaceholder": {
+    "defaultMessage": "선택: [Intro], [Verse], [Chorus], [Outro] 같은 구간 표시"
+  },
+  "@yovoice.music.mode": {
+    "defaultMessage": "생성 방식"
+  },
+  "@yovoice.music.modeScore": {
+    "defaultMessage": "악보 기반"
+  },
+  "@yovoice.music.modeFree": {
+    "defaultMessage": "자유 생성"
+  },
+  "@yovoice.melody.toInstrumental": {
+    "defaultMessage": "멜로디를 악기로 옮기기"
+  },
+  "@yovoice.melody.octaveUp": {
+    "defaultMessage": "보컬 한 옥타브 올리기"
+  },
+  "@yovoice.melody.octaveDown": {
+    "defaultMessage": "보컬 한 옥타브 내리기"
+  },
+  "@yovoice.melody.octaveUpHint": {
+    "defaultMessage": "남성 음역의 멜로디를 여성 음역으로 옮깁니다. 스타일에 \"female vocal\"만 써서는 목소리가 바뀌지 않습니다."
+  },
+  "@yovoice.melody.octaveDownHint": {
+    "defaultMessage": "여성 음역의 멜로디를 남성 음역으로 옮깁니다. 스타일에 \"male vocal\"만 써서는 목소리가 바뀌지 않습니다."
+  },
+  "@yovoice.melody.key": {
+    "defaultMessage": "조"
+  },
+  "@yovoice.melody.syncChords": {
+    "defaultMessage": "반복 구간의 코드 맞추기"
+  },
+  "@yovoice.melody.syncChordsHint": {
+    "defaultMessage": "두 번째 후렴 등 반복되는 구간의 코드를 처음 나온 구간의 코드로 맞춥니다. 멜로디는 그대로입니다."
+  },
+  "@yovoice.melody.register.low": {
+    "defaultMessage": "보컬 라인이 낮습니다(중간 음 {note}). YuE2가 직접 쓴 악보는 보컬을 C4~A#5 사이에 두며, 벗어나면 노래가 불안정할 수 있습니다."
+  },
+  "@yovoice.melody.register.high": {
+    "defaultMessage": "보컬 라인이 높습니다(중간 음 {note}). YuE2가 직접 쓴 악보는 보컬을 C4~A#5 사이에 두며, 벗어나면 노래가 불안정할 수 있습니다."
+  },
+  "@yovoice.options.abc_temperature": {
+    "defaultMessage": "악보 온도"
+  },
+  "@yovoice.options.abc_top_p": {
+    "defaultMessage": "악보 Top P"
+  },
+  "@yovoice.options.abc_top_k": {
+    "defaultMessage": "악보 Top K"
+  },
+  "@yovoice.options.abc_repetition_penalty": {
+    "defaultMessage": "악보 반복 페널티"
+  },
+  "@yovoice.options.semantic_temperature": {
+    "defaultMessage": "오디오 온도"
+  },
+  "@yovoice.options.semantic_top_p": {
+    "defaultMessage": "오디오 Top P"
+  },
+  "@yovoice.options.semantic_top_k": {
+    "defaultMessage": "오디오 Top K"
+  },
+  "@yovoice.options.semantic_repetition_penalty": {
+    "defaultMessage": "오디오 반복 페널티"
+  },
+  "@yovoice.music.compareVersions": {
+    "defaultMessage": "버전을 바꿔 비교 감상"
+  },
+  "@yovoice.music.switchBack": {
+    "defaultMessage": "버전 {n}(으)로"
+  },
+  "@yovoice.music.switchBackHint": {
+    "defaultMessage": "재생 위치를 유지한 채 전환"
+  },
+  "@yovoice.settings.tabMusicModels": {
+    "defaultMessage": "음악 모델"
+  },
+  "@yovoice.settings.precisionOf": {
+    "defaultMessage": "{name} 정밀도"
+  },
+  "@yovoice.settings.precisionsInstalled": {
+    "defaultMessage": "다운로드됨: {list}"
+  },
+  "@yovoice.create.precision": {
+    "defaultMessage": "정밀도"
+  },
+  "@yovoice.settings.features": {
+    "defaultMessage": "기능 표시"
+  },
+  "@yovoice.settings.featuresHint": {
+    "defaultMessage": "끄면 진입점이 숨겨지며, 작업과 모델은 유지됩니다."
+  },
+  "@yovoice.settings.featureStoryHint": {
+    "defaultMessage": "텍스트나 자막을 가져와 캐릭터별로 한 줄씩 더빙합니다."
+  },
+  "@yovoice.settings.featureMusicHint": {
+    "defaultMessage": "노래, 연주곡, 편곡."
+  },
+  "@yovoice.settings.featureTranscribeHint": {
+    "defaultMessage": "오디오나 동영상을 텍스트와 자막으로 바꿉니다."
+  },
+  "@yovoice.settings.transcribe": {
+    "defaultMessage": "받아쓰기"
+  },
+  "@yovoice.settings.transcribeHint": {
+    "defaultMessage": "파일 한도와 자막 줄바꿈 방식입니다. 줄바꿈 설정은 새 받아쓰기와 아직 편집하지 않은 받아쓰기에 적용됩니다."
+  },
+  "@yovoice.settings.transcribeMaxFile": {
+    "defaultMessage": "파일 한도(MB)"
+  },
+  "@yovoice.settings.transcribeMaxMinutes": {
+    "defaultMessage": "길이 한도(분)"
+  },
+  "@yovoice.settings.transcribeMaxMinutesHint": {
+    "defaultMessage": "최대 180분. 길수록 받아쓰기 중 메모리를 더 많이 씁니다."
+  },
+  "@yovoice.settings.transcribeLineChars": {
+    "defaultMessage": "줄당 최대 글자 수"
+  },
+  "@yovoice.settings.transcribeLineCharsHint": {
+    "defaultMessage": "한자·가나·한글은 1자, 그 밖의 문자는 0.5자로 셉니다."
+  },
+  "@yovoice.settings.transcribeLineSeconds": {
+    "defaultMessage": "줄당 최대 초"
+  },
+  "@yovoice.settings.transcribeLinePause": {
+    "defaultMessage": "멈춤 후 줄바꿈(초)"
+  },
+  "@yovoice.settings.transcribeLinePauseHint": {
+    "defaultMessage": "말이 이만큼 멈추면 새 줄을 시작합니다."
+  },
+  "@yovoice.settings.transcribeReset": {
+    "defaultMessage": "기본값 복원"
+  },
+  "@yovoice.settings.featureAssistantHint": {
+    "defaultMessage": "플로팅 어시스턴트와 제안."
+  },
+  "@yovoice.check.summary": {
+    "defaultMessage": "오디오에 문제가 있을 수 있습니다: {issues}. 들어 보고 필요하면 다시 생성하세요."
+  },
+  "@yovoice.check.separator": {
+    "defaultMessage": "; "
+  },
+  "@yovoice.check.clipping": {
+    "defaultMessage": "클리핑 {count}곳, 처음 {at}"
+  },
+  "@yovoice.check.clicks": {
+    "defaultMessage": "클릭음 {count}곳, 처음 {at}"
+  },
+  "@yovoice.check.cutoff": {
+    "defaultMessage": "끝부분이 잘렸습니다"
+  },
+  "@yovoice.check.silence": {
+    "defaultMessage": "{at}–{end} 긴 무음"
+  },
+  "@yovoice.check.silent": {
+    "defaultMessage": "거의 소리가 없습니다"
+  },
+  "@yovoice.check.quiet": {
+    "defaultMessage": "음량이 작습니다({loudness} LUFS). 내보낼 때 목표 라우드니스를 선택하세요"
+  },
+  "@yovoice.timeline.loudness": {
+    "defaultMessage": "라우드니스"
+  },
+  "@yovoice.timeline.loudnessOff": {
+    "defaultMessage": "조정 안 함"
+  },
+  "@yovoice.timeline.loudnessAudiobook": {
+    "defaultMessage": "오디오북(-18 LUFS)"
+  },
+  "@yovoice.timeline.loudnessPodcast": {
+    "defaultMessage": "팟캐스트(-16 LUFS)"
+  },
+  "@yovoice.timeline.loudnessVideo": {
+    "defaultMessage": "동영상 플랫폼(-14 LUFS)"
+  },
+  "@yovoice.timeline.loudnessHint": {
+    "defaultMessage": "다이내믹을 압축하지 않고 전체 음량만 조정하며 피크는 -1 dBTP 이하로 유지합니다."
+  },
+  "@yovoice.voice.autoPick": {
+    "defaultMessage": "자동 선택"
+  },
+  "@yovoice.voice.autoPickHint": {
+    "defaultMessage": "클리핑과 긴 멈춤이 없는 가장 깨끗한 5~15초를 고릅니다"
+  },
+  "@yovoice.voice.excerpt": {
+    "defaultMessage": "녹음이 {total}이라 가장 깨끗한 {start}–{end} 구간을 참조로 사용했습니다. '자르기'로 조정할 수 있습니다."
+  },
+  "@yovoice.error.musicSourceRequired": {
+    "defaultMessage": "편곡하거나 부분 재생성할 이 작품의 생성된 테이크를 선택하거나 텍스트 생성으로 돌아가세요."
+  },
+  "@yovoice.settings.modelDesc.stableAudio.music": {
+    "defaultMessage": "영어 설명으로 연주곡 생성, 리믹스·부분 재생성 지원 · 최대 2분 · Stability AI 커뮤니티 라이선스"
+  },
+  "@yovoice.settings.modelDesc.stableAudio.sfx": {
+    "defaultMessage": "영어 설명으로 효과음 생성, 리믹스·부분 재생성 지원 · 최대 2분 · Stability AI 커뮤니티 라이선스"
+  },
+  "@yovoice.settings.modelDesc.stableAudio.medium": {
+    "defaultMessage": "더 높은 품질의 연주곡, 리믹스·부분 재생성 지원 · 최대 약 6분 · Stability AI 커뮤니티 라이선스"
+  },
+  "@yovoice.music.editOff": {
+    "defaultMessage": "텍스트로"
+  },
+  "@yovoice.music.editInit": {
+    "defaultMessage": "편곡"
+  },
+  "@yovoice.music.editInpaint": {
+    "defaultMessage": "부분 재생성"
+  },
+  "@yovoice.music.source": {
+    "defaultMessage": "시작 테이크"
+  },
+  "@yovoice.music.sourceEmpty": {
+    "defaultMessage": "먼저 테이크를 생성해야 이를 바탕으로 편곡하거나 재생성할 수 있습니다."
+  },
+  "@yovoice.music.editStrength": {
+    "defaultMessage": "변화 정도"
+  },
+  "@yovoice.music.editStrengthHint": {
+    "defaultMessage": "0–1: 작을수록 원래 테이크에 가깝습니다."
+  },
+  "@yovoice.music.inpaintStart": {
+    "defaultMessage": "재생성 시작(초)"
+  },
+  "@yovoice.music.inpaintEnd": {
+    "defaultMessage": "재생성 끝(초)"
+  },
+  "@yovoice.music.englishPrompt": {
+    "defaultMessage": "Stable Audio는 영어 설명만 이해하며 가사를 부르지 않습니다."
+  },
+  "@yovoice.music.soundPlaceholder": {
+    "defaultMessage": "원하는 효과음을 영어로 설명하세요. 예: footsteps on gravel, close perspective"
+  },
+  "@yovoice.settings.updateNotice": {
+    "defaultMessage": "모델 업데이트 {count}개"
+  },
+  "@yovoice.settings.modelUpdateAvailable": {
+    "defaultMessage": "새 버전"
+  },
+  "@yovoice.settings.updateModel": {
+    "defaultMessage": "업데이트"
+  },
+  "@yovoice.project.sfx": {
+    "defaultMessage": "효과음 생성"
+  },
+  "@yovoice.project.new.sfx": {
+    "defaultMessage": "새 효과음"
+  },
+  "@yovoice.music.soundDescription": {
+    "defaultMessage": "효과음 설명"
+  },
+  "@yovoice.assistant.chip.sfx": {
+    "defaultMessage": "효과음 만들기"
+  },
+  "@yovoice.assistant.chip.sfxPrompt": {
+    "defaultMessage": "효과음 프로젝트를 만들고 짧은 효과음을 생성해 줘"
+  },
+  "@yovoice.assistant.nudge.done.sfx": {
+    "defaultMessage": "효과음이 완성되었습니다. 설명을 다듬어 개선할까요?"
+  },
+  "@yovoice.assistant.nudge.donePrompt.sfx": {
+    "defaultMessage": "현재 효과음의 영어 설명을 다듬고 개선된 버전을 생성해 줘"
+  },
+  "@yovoice.music.generateAudio": {
+    "defaultMessage": "오디오 생성"
+  },
+  "@yovoice.language.nl": {
+    "defaultMessage": "네덜란드어"
+  },
+  "@yovoice.language.pl": {
+    "defaultMessage": "폴리시어"
+  },
+  "@yovoice.language.tr": {
+    "defaultMessage": "튀르키예어"
+  },
+  "@yovoice.language.cs": {
+    "defaultMessage": "체코어"
+  },
+  "@yovoice.language.hu": {
+    "defaultMessage": "헝가리어"
+  },
+  "@yovoice.language.zh-cn": {
+    "defaultMessage": "중국어 간체"
+  },
+  "@yovoice.settings.modelDesc.voxtral": {
+    "defaultMessage": "9개 언어 · 내장 음성 20개 · 24 kHz"
+  },
+  "@yovoice.settings.modelDesc.plapre": {
+    "defaultMessage": "Danish · 내장 음성 및 복제 · 24 kHz"
+  },
+  "@yovoice.settings.modelDesc.xtts": {
+    "defaultMessage": "17개 언어 · 음성 복제 · 24 kHz"
+  },
+  "@yovoice.settings.modelDesc.gradium": {
+    "defaultMessage": "영어 · 기본 음성 · 24 kHz"
+  },
+  "@yovoice.settings.modelDesc.drama": {
+    "defaultMessage": "화자 및 이벤트 태그 · 기본 음성 및 복제 · 44.1 kHz"
+  },
+  "@yovoice.settings.modelDesc.audio8": {
+    "defaultMessage": "11개 언어 · 기본 음색과 음색 복제 · 44.1 kHz"
+  },
+  "@yovoice.settings.modelDesc.cosyvoice": {
+    "defaultMessage": "다국어 및 방언 · 음성 복제와 연기 지시 · 24 kHz"
+  },
+  "@yovoice.cosy.instruction": {
+    "defaultMessage": "연기 지시 (선택)"
+  },
+  "@yovoice.cosy.instructionHelp": {
+    "defaultMessage": "방언, 감정, 말하는 속도 등 읽는 방식을 한 문장으로 적어 주세요. 입력하면 지시대로 읽고 참조 원문은 사용하지 않습니다."
+  },
+  "@yovoice.cosy.instructionPlaceholder": {
+    "defaultMessage": "예: 따뜻하고 또박또박 말해 주세요."
+  },
+  "@yovoice.cosy.transcriptUnused": {
+    "defaultMessage": "연기 지시가 입력되어 있어 이번에는 원문을 사용하지 않습니다."
+  },
+  "@yovoice.options.silence_duration_sec": {
+    "defaultMessage": "청크 사이 무음(초)"
+  },
+  "@yovoice.options.text_chunk_tokens": {
+    "defaultMessage": "구간별 텍스트 토큰 상한"
+  },
+  "@yovoice.voxtral.generalVoices": {
+    "defaultMessage": "일반 음성"
+  },
+  "@yovoice.reference.builtInVoice": {
+    "defaultMessage": "내장 음성"
+  },
+  "@yovoice.reference.defaultVoice": {
+    "defaultMessage": "기본 음성"
+  },
+  "@yovoice.drama.referenceTextHelp": {
+    "defaultMessage": "복제하려면 참조 오디오의 정확한 전사를 입력해야 합니다."
+  },
+  "@yovoice.error.xttsReferenceDuration": {
+    "defaultMessage": "XTTS v2에는 6–30초의 참조 오디오가 필요합니다."
+  },
+  "@yovoice.activity.transcribeSpeech": {
+    "defaultMessage": "받아쓰는 중 ({done}/{total})"
+  },
+  "@yovoice.activity.alignText": {
+    "defaultMessage": "자막 타이밍 맞추는 중 ({done}/{total})"
+  },
+  "@yovoice.error.transcribeEmpty": {
+    "defaultMessage": "인식된 텍스트가 없습니다. 오디오에 또렷한 음성이 있는지 확인하세요"
+  },
+  "@yovoice.error.transcribeTooLarge": {
+    "defaultMessage": "오디오 또는 동영상 파일은 {size} 미만이어야 합니다. 설정 › 일반 › 받아쓰기에서 한도를 바꿀 수 있습니다."
+  },
+  "@yovoice.error.transcribeDuration": {
+    "defaultMessage": "오디오 또는 동영상 길이는 {minutes}분 이내여야 합니다. 설정 › 일반 › 받아쓰기에서 한도를 바꿀 수 있습니다."
+  },
+  "@yovoice.error.transcriptMissing": {
+    "defaultMessage": "이 받아쓰기가 삭제되었거나 자막 파일이 없습니다"
+  },
+  "@yovoice.error.alignText": {
+    "defaultMessage": "이 버전에는 맞출 본문이 없습니다"
+  },
+  "@yovoice.error.alignTextEmpty": {
+    "defaultMessage": "본문을 오디오에 맞추지 못했습니다. 다시 시도하거나 다른 버전을 사용하세요"
+  },
+  "@yovoice.caption.menu": {
+    "defaultMessage": "자막 내보내기"
+  },
+  "@yovoice.caption.title": {
+    "defaultMessage": "자막 내보내기"
+  },
+  "@yovoice.caption.export": {
+    "defaultMessage": "내보내기"
+  },
+  "@yovoice.caption.aligning": {
+    "defaultMessage": "타이밍 맞추는 중…"
+  },
+  "@yovoice.caption.ready": {
+    "defaultMessage": "타이밍이 준비되었습니다. 문장 단위로 나누어 내보냅니다."
+  },
+  "@yovoice.caption.alignHint": {
+    "defaultMessage": "처음 내보낼 때 음성 인식 모델로 본문을 오디오에 맞추고, 결과를 이 버전에 저장합니다."
+  },
+  "@yovoice.caption.busy": {
+    "defaultMessage": "다른 작업이 진행 중입니다. 끝난 뒤 자막을 내보내세요."
+  },
+  "@yovoice.caption.empty": {
+    "defaultMessage": "내보낼 자막이 없습니다"
+  },
+  "@yovoice.nav.transcribe": {
+    "defaultMessage": "받아쓰기"
+  },
+  "@yovoice.transcribe.title": {
+    "defaultMessage": "음성 받아쓰기"
+  },
+  "@yovoice.transcribe.upload": {
+    "defaultMessage": "오디오 업로드"
+  },
+  "@yovoice.transcribe.busy": {
+    "defaultMessage": "다른 작업이 진행 중입니다. 끝난 뒤 받아쓰세요"
+  },
+  "@yovoice.transcribe.openModels": {
+    "defaultMessage": "모델 다운로드"
+  },
+  "@yovoice.transcribe.defaultName": {
+    "defaultMessage": "받아쓰기"
+  },
+  "@yovoice.transcribe.saved": {
+    "defaultMessage": "내보냈습니다"
+  },
+  "@yovoice.transcribe.copied": {
+    "defaultMessage": "전체 텍스트를 복사했습니다"
+  },
+  "@yovoice.transcribe.summary": {
+    "defaultMessage": "길이 {duration} · 자막 {count}줄"
+  },
+  "@yovoice.transcribe.exportSrt": {
+    "defaultMessage": "SRT 내보내기"
+  },
+  "@yovoice.transcribe.exportVtt": {
+    "defaultMessage": "WebVTT 내보내기"
+  },
+  "@yovoice.transcribe.copy": {
+    "defaultMessage": "전체 텍스트 복사"
+  },
+  "@yovoice.transcribe.noCaptions": {
+    "defaultMessage": "자막 타이밍을 얻지 못했습니다"
+  },
+  "@yovoice.transcribe.emptyTitle": {
+    "defaultMessage": "녹음, 인터뷰, 영상 속 말을 텍스트로"
+  },
+  "@yovoice.transcribe.record": {
+    "defaultMessage": "녹음"
+  },
+  "@yovoice.transcribe.stopRecord": {
+    "defaultMessage": "중지하고 받아쓰기"
+  },
+  "@yovoice.transcribe.discardRecord": {
+    "defaultMessage": "녹음 취소"
+  },
+  "@yovoice.transcribe.recordingName": {
+    "defaultMessage": "녹음 {time}"
+  },
+  "@yovoice.transcribe.back": {
+    "defaultMessage": "받아쓰기 목록으로"
+  },
+  "@yovoice.transcribe.name": {
+    "defaultMessage": "받아쓰기 이름"
+  },
+  "@yovoice.transcribe.saving": {
+    "defaultMessage": "저장 중…"
+  },
+  "@yovoice.transcribe.autosaved": {
+    "defaultMessage": "자동 저장됨"
+  },
+  "@yovoice.transcribe.undo": {
+    "defaultMessage": "실행 취소"
+  },
+  "@yovoice.transcribe.redo": {
+    "defaultMessage": "다시 실행"
+  },
+  "@yovoice.transcribe.autoPlay": {
+    "defaultMessage": "연속 재생"
+  },
+  "@yovoice.transcribe.video": {
+    "defaultMessage": "동영상 미리보기"
+  },
+  "@yovoice.transcribe.resizeVideo": {
+    "defaultMessage": "동영상 크기 조정"
+  },
+  "@yovoice.transcribe.videoUnsupported": {
+    "defaultMessage": "이 동영상은 여기서 재생할 수 없어 소리만 재생합니다"
+  },
+  "@yovoice.transcribe.delete": {
+    "defaultMessage": "받아쓰기 삭제"
+  },
+  "@yovoice.transcribe.deleteTitle": {
+    "defaultMessage": "“{name}”을(를) 삭제할까요?"
+  },
+  "@yovoice.transcribe.deleteBody": {
+    "defaultMessage": "자막과 저장된 원본 오디오가 함께 삭제되며 되돌릴 수 없습니다."
+  },
+  "@yovoice.transcribe.find": {
+    "defaultMessage": "찾기"
+  },
+  "@yovoice.transcribe.replaceWith": {
+    "defaultMessage": "바꿀 내용"
+  },
+  "@yovoice.transcribe.replaceAll": {
+    "defaultMessage": "모두 바꾸기"
+  },
+  "@yovoice.transcribe.matches": {
+    "defaultMessage": "{count}개 줄 일치"
+  },
+  "@yovoice.transcribe.replaced": {
+    "defaultMessage": "{count}곳을 바꿨습니다"
+  },
+  "@yovoice.transcribe.noMatch": {
+    "defaultMessage": "일치하는 텍스트가 없습니다"
+  },
+  "@yovoice.transcribe.split": {
+    "defaultMessage": "커서 위치에서 나누기"
+  },
+  "@yovoice.transcribe.splitHint": {
+    "defaultMessage": "나눌 위치에 커서를 두고 나누기를 누르세요"
+  },
+  "@yovoice.transcribe.mergeNext": {
+    "defaultMessage": "다음 줄과 합치기"
+  },
+  "@yovoice.transcribe.deleteLine": {
+    "defaultMessage": "이 줄 삭제"
+  },
+  "@yovoice.transcribe.lineText": {
+    "defaultMessage": "자막 {n}번째 줄"
+  },
+  "@yovoice.transcribe.loading": {
+    "defaultMessage": "자막을 불러오는 중…"
+  },
+  "@yovoice.transcribe.emptyBody": {
+    "defaultMessage": "오디오나 동영상을 업로드하거나 바로 녹음하면 음성 인식 모델이 텍스트와 단어별 타이밍을 만들어 냅니다. 받아쓰기는 저장되며 자막을 편집한 뒤 SRT / WebVTT로 내보낼 수 있습니다. 최대 1시간, 20MB."
+  },
+  "@yovoice.settings.importLocalModel": {
+    "defaultMessage": "로컬 모델 가져오기"
+  },
+  "@yovoice.settings.localModelHint": {
+    "defaultMessage": "로컬 GGUF 파일(사운드폰트는 SF2)을 그 자리에서 사용"
+  },
+  "@yovoice.error.localModelInvalid": {
+    "defaultMessage": "선택한 모델 계열에 맞는 audio.cpp GGUF 또는 지원되는 SF2를 선택하세요. PyTorch/MLX 가중치는 먼저 변환해야 합니다."
+  },
+  "@yovoice.error.localModelIncomplete": {
+    "defaultMessage": "모델 패키지가 불완전하거나 일치하지 않습니다. 기본 GGUF를 선택하고 관련 파일의 폴더 구조를 유지하세요."
+  },
+  "@yovoice.activity.separateStems": {
+    "defaultMessage": "스템 분리 중"
+  },
+  "@yovoice.activity.transcribeMidi": {
+    "defaultMessage": "MIDI로 변환 중"
+  },
+  "@yovoice.error.stemModelRequired": {
+    "defaultMessage": "스템 분리에는 HTDemucs 6스템 모델이 필요합니다. 설정의 모델에서 다운로드하세요."
+  },
+  "@yovoice.error.stemSource": {
+    "defaultMessage": "이 버전은 스템이나 클립이라 다시 분리할 수 없습니다."
+  },
+  "@yovoice.error.midiModelRequired": {
+    "defaultMessage": "MIDI 변환에는 MuScriptor 모델이 필요합니다. 설정의 모델에서 다운로드하세요."
+  },
+  "@yovoice.error.midiEmpty": {
+    "defaultMessage": "이 오디오에서 음표를 찾지 못했습니다."
+  },
+  "@yovoice.error.adapterMissing": {
+    "defaultMessage": "이 프로젝트가 쓰던 LoRA가 삭제되었습니다. 다른 LoRA를 선택하거나 가져오세요."
+  },
+  "@yovoice.error.adapterInvalid": {
+    "defaultMessage": "올바른 safetensors 파일이 아닙니다. YuE2 LoRA 파일을 선택하세요."
+  },
+  "@yovoice.error.adapterUnsupported": {
+    "defaultMessage": "이 LoRA는 YuE2에 없는 층을 바꿉니다({detail}). ComfyUI YuE 노드용 LoRA는 여기서 쓸 수 없습니다. YuE2 작곡 또는 음색 단계용으로 학습된 LoRA를 선택하세요."
+  },
+  "@yovoice.error.adapterMixed": {
+    "defaultMessage": "이 파일에는 작곡과 음색 두 단계의 가중치가 모두 들어 있습니다. 한 단계용 LoRA를 사용하세요."
+  },
+  "@yovoice.error.adapterWrongPart": {
+    "defaultMessage": "이 LoRA는 다른 단계용입니다. 다른 목록에서 선택하세요."
+  },
+  "@yovoice.settings.modelDesc.stems": {
+    "defaultMessage": "곡을 드럼, 베이스, 보컬, 기타, 피아노, 기타 악기 6트랙으로 분리 · 44.1 kHz 스테레오"
+  },
+  "@yovoice.settings.modelDesc.vocalSplit": {
+    "defaultMessage": "보컬 분리 · 트랙 분리 시 먼저 사용해 보컬이 더 깨끗해짐"
+  },
+  "@yovoice.settings.modelDesc.muscriptor": {
+    "defaultMessage": "곡을 다중 악기 MIDI로 변환 · 비상업적 용도 전용"
+  },
+  "@yovoice.stems.separate": {
+    "defaultMessage": "스템 분리"
+  },
+  "@yovoice.stems.toMidi": {
+    "defaultMessage": "MIDI로 변환"
+  },
+  "@yovoice.stems.open": {
+    "defaultMessage": "스템 열기"
+  },
+  "@yovoice.stems.resplit": {
+    "defaultMessage": "다시 분리"
+  },
+  "@yovoice.stems.delete": {
+    "defaultMessage": "분리 트랙 삭제"
+  },
+  "@yovoice.stems.deleteTitle": {
+    "defaultMessage": "분리된 트랙을 삭제할까요?"
+  },
+  "@yovoice.stems.deleteDescription": {
+    "defaultMessage": "원곡은 그대로 남으며 나중에 다시 분리할 수 있습니다."
+  },
+  "@yovoice.stems.studioTitle": {
+    "defaultMessage": "스템 · {title}"
+  },
+  "@yovoice.stems.studioStems": {
+    "defaultMessage": "원곡과 분리된 스템 {count}개"
+  },
+  "@yovoice.stems.studioMidi": {
+    "defaultMessage": "악기 트랙 {count}개 · 사운드폰트로 렌더링"
+  },
+  "@yovoice.stems.original": {
+    "defaultMessage": "원곡"
+  },
+  "@yovoice.stems.volume": {
+    "defaultMessage": "{name} 볼륨"
+  },
+  "@yovoice.stems.mute": {
+    "defaultMessage": "{name} 음소거"
+  },
+  "@yovoice.stems.solo": {
+    "defaultMessage": "{name} 솔로"
+  },
+  "@yovoice.stems.needSoundFont": {
+    "defaultMessage": "MIDI 트랙을 들으려면 편곡용 사운드폰트를 먼저 다운로드하세요."
+  },
+  "@yovoice.stems.rendering": {
+    "defaultMessage": "사운드폰트로 각 트랙을 렌더링하는 중…"
+  },
+  "@yovoice.score.previewTracks": {
+    "defaultMessage": "트랙 미리 듣기"
+  },
+  "@yovoice.stems.name.drums": {
+    "defaultMessage": "드럼"
+  },
+  "@yovoice.stems.name.bass": {
+    "defaultMessage": "베이스"
+  },
+  "@yovoice.stems.name.other": {
+    "defaultMessage": "기타 악기"
+  },
+  "@yovoice.stems.name.vocals": {
+    "defaultMessage": "보컬"
+  },
+  "@yovoice.stems.name.guitar": {
+    "defaultMessage": "기타"
+  },
+  "@yovoice.stems.name.piano": {
+    "defaultMessage": "피아노"
+  },
+  "@yovoice.options.ar_lora": {
+    "defaultMessage": "작곡 LoRA"
+  },
+  "@yovoice.options.ar_lora_scale": {
+    "defaultMessage": "작곡 LoRA 강도"
+  },
+  "@yovoice.options.nar_lora": {
+    "defaultMessage": "음색 LoRA"
+  },
+  "@yovoice.options.nar_lora_scale": {
+    "defaultMessage": "음색 LoRA 강도"
+  },
+  "@yovoice.lora.ar": {
+    "defaultMessage": "작곡 LoRA"
+  },
+  "@yovoice.lora.nar": {
+    "defaultMessage": "음색 LoRA"
+  },
+  "@yovoice.lora.none": {
+    "defaultMessage": "사용 안 함"
+  },
+  "@yovoice.lora.scale": {
+    "defaultMessage": "강도"
+  },
+  "@yovoice.lora.import": {
+    "defaultMessage": "LoRA 가져오기…"
+  },
+  "@yovoice.lora.delete": {
+    "defaultMessage": "이 LoRA 삭제"
+  },
+  "@yovoice.lora.importHint": {
+    "defaultMessage": "가져올 때 LoRA가 어느 단계용인지 확인해 작곡 또는 음색 목록에 넣습니다. ComfyUI LoRA처럼 두 단계가 한 파일에 있으면 나눠서 두 목록에 넣습니다."
+  },
+  "@yovoice.lora.packs": {
+    "defaultMessage": "스타일 팩"
+  },
+  "@yovoice.lora.trigger": {
+    "defaultMessage": "트리거 단어: {word}. 적용하면 스타일 맨 앞에 추가합니다."
+  },
+  "@yovoice.lora.pack.instrumental": {
+    "defaultMessage": "보컬 없는 연주곡. 가사는 구간 태그만 적거나 '연주곡'을 켜세요."
+  },
+  "@yovoice.lora.pack.instrumentalKto": {
+    "defaultMessage": "연주곡에 노래가 섞이지 않게 합니다. 작성자의 블라인드 테스트에서 목소리가 들어간 비율이 56%에서 0%로 줄었습니다. 멜로디 악보가 있을 때 작성자의 테스트 조건에 가장 가깝고, 강도 2가 작성자의 설정입니다."
+  },
+  "@yovoice.lora.pack.realAudio": {
+    "defaultMessage": "음색 단계의 소리를 실제 녹음에 가깝게 만듭니다. 어떤 스타일에도 쓸 수 있습니다."
+  },
+  "@yovoice.lora.pack.ethio": {
+    "defaultMessage": "작곡 단계용 에티오피아 음악 스타일."
+  },
+  "@yovoice.lora.pack.maleVoice": {
+    "defaultMessage": "작곡 단계를 성인 남성 리드 보컬 쪽으로 기울입니다. 목소리는 여전히 악보 음역을 따르므로, 여성 음역 멜로디라면 보컬도 한 옥타브 내리세요."
+  },
+  "@yovoice.lora.pack.femaleVoice": {
+    "defaultMessage": "작곡 단계를 성인 여성 리드 보컬 쪽으로 기울입니다. 목소리는 여전히 악보 음역을 따르므로, 남성 음역 멜로디라면 보컬도 한 옥타브 올리세요."
+  },
+  "@yovoice.lora.pack.grvl": {
+    "defaultMessage": "거칠고 힘 있는 여성 록·소울 보컬. 작곡과 음색을 함께 바꿉니다. 가사는 영어로 쓰고 멜로디 악보로 생성하세요."
+  },
+  "@yovoice.lora.download": {
+    "defaultMessage": "다운로드"
+  },
+  "@yovoice.lora.downloading": {
+    "defaultMessage": "스타일 팩 다운로드 중"
+  },
+  "@yovoice.lora.apply": {
+    "defaultMessage": "사용"
+  },
+  "@yovoice.lora.applied": {
+    "defaultMessage": "사용 중"
+  },
+  "@yovoice.lora.license": {
+    "defaultMessage": "스타일 팩은 커뮤니티가 만들었으며 각각 라이선스가 표시됩니다. CC BY-NC는 비상업적 용도로만 쓸 수 있습니다."
+  },
+  "@yovoice.options.candidates": {
+    "defaultMessage": "후보 수"
+  },
+  "@yovoice.stems.exportAll": {
+    "defaultMessage": "모든 스템 내보내기…"
+  },
+  "@yovoice.error.stemsMissing": {
+    "defaultMessage": "이 버전에는 아직 스템이 없습니다. 먼저 스템을 분리하세요."
+  },
+  "@yovoice.resing.action": {
+    "defaultMessage": "바꾼 마디만 다시 부르기"
+  },
+  "@yovoice.resing.label": {
+    "defaultMessage": "{from}–{to} 마디 다시 부름"
+  },
+  "@yovoice.activity.resing": {
+    "defaultMessage": "바꾼 마디를 다시 부르는 중"
+  },
+  "@yovoice.error.resingSource": {
+    "defaultMessage": "부분 재녹음은 멜로디 악보로 만든 YuE2 버전만 가능하며, 프로젝트에도 멜로디 악보가 있어야 합니다."
+  },
+  "@yovoice.error.resingWhole": {
+    "defaultMessage": "템포, 조, 마디 수 또는 섹션 수가 바뀌어 곡 전체를 다시 생성해야 합니다."
+  },
+  "@yovoice.error.resingNoChange": {
+    "defaultMessage": "악보와 가사가 이 버전과 같아 다시 부를 부분이 없습니다."
+  },
+  "@yovoice.error.resingAlign": {
+    "defaultMessage": "새 테이크가 원본과 너무 달라 자연스럽게 이을 수 없습니다. 곡 전체를 다시 생성하거나 다른 시드로 시도하세요."
+  },
+  "@yovoice.replay.action": {
+    "defaultMessage": "음색만 다시 렌더링"
+  },
+  "@yovoice.replay.label": {
+    "defaultMessage": "다시 렌더링"
+  },
+  "@yovoice.activity.replay": {
+    "defaultMessage": "같은 작곡으로 다시 렌더링하는 중"
+  },
+  "@yovoice.error.replaySource": {
+    "defaultMessage": "이 버전의 앱으로 생성한 YuE2 버전만 다시 렌더링할 수 있습니다. 먼저 한 번 더 생성하세요."
+  },
+  "@yovoice.melody.hum": {
+    "defaultMessage": "허밍으로 입력"
+  },
+  "@yovoice.melody.humStop": {
+    "defaultMessage": "녹음 중지"
+  },
+  "@yovoice.melody.humHint": {
+    "defaultMessage": "멜로디를 허밍이나 노래로 녹음하면(최대 2분) 멜로디 악보로 바꿔 지정한 스타일로 편곡합니다. SheetSage2가 필요합니다."
+  },
+  "@yovoice.error.humTooShort": {
+    "defaultMessage": "녹음이 너무 짧습니다. 3초 이상 불러 주세요."
+  },
+  "@yovoice.music.styleFromImage": {
+    "defaultMessage": "이미지로 스타일 찾기"
+  },
+  "@yovoice.music.styleFromImageHint": {
+    "defaultMessage": "이미지를 고르면 연결된 AI 서비스가 스타일 태그를 제안합니다. 이미지를 지원하는 서비스여야 합니다."
+  },
+  "@yovoice.error.imageInvalid": {
+    "defaultMessage": "8MB 이하의 JPEG, PNG, WebP 이미지를 선택하세요."
+  },
+  "@yovoice.voice.previewExcerpt": {
+    "defaultMessage": "선택 구간 미리 듣기"
+  },
+  "@yovoice.voice.cancelExcerpt": {
+    "defaultMessage": "선택 취소"
+  },
+  "@yovoice.voice.excerptLength": {
+    "defaultMessage": "전체 {total}초 중 {selected}초 선택. 1~60초를 남겨 주세요."
+  },
+  "@yovoice.options.text_normalization": {
+    "defaultMessage": "숫자 및 기호 정규화"
+  },
+  "@yovoice.error.modelOptionUnsupported": {
+    "defaultMessage": "선택한 추론 엔진은 {name}을 지원하지 않습니다. 호환 엔진을 사용하거나 이 설정을 제거하세요."
+  },
+  "@yovoice.runtime.title": {
+    "defaultMessage": "실행 매개변수"
+  },
+  "@yovoice.runtime.help": {
+    "defaultMessage": "모든 모델에 적용되며 다음 작업 때 다시 불러옵니다."
+  },
+  "@yovoice.runtime.streaming": {
+    "defaultMessage": "생성 중 미리 듣기"
+  },
+  "@yovoice.runtime.session": {
+    "defaultMessage": "모델 세션 옵션"
+  },
+  "@yovoice.runtime.sessionHelp": {
+    "defaultMessage": "엔진이 지원하는 항목만 표시됩니다. 잘 모르면 기본값을 유지하세요."
+  },
+  "@yovoice.runtime.sessionModel": {
+    "defaultMessage": "모델"
+  },
+  "@yovoice.runtime.clearUnsupported": {
+    "defaultMessage": "이 옵션 지우기"
+  },
+  "@yovoice.runtime.retryHelp": {
+    "defaultMessage": "VoxCPM2 스트리밍에서는 실패 시 재시도가 꺼집니다."
+  },
+  "@yovoice.runtime.threads": {
+    "defaultMessage": "추론 스레드 수(0은 자동)"
+  },
+  "@yovoice.runtime.device": {
+    "defaultMessage": "GPU 장치 번호(0부터)"
+  },
+  "@yovoice.runtime.idle": {
+    "defaultMessage": "유휴 시 언로드(초, 0은 끔)"
+  },
+  "@yovoice.runtime.reset": {
+    "defaultMessage": "엔진 기본값 복원"
+  },
+  "@yovoice.runtime.unload": {
+    "defaultMessage": "모델 언로드 및 캐시 지우기"
+  },
+  "@yovoice.runtime.unloaded": {
+    "defaultMessage": "모델을 언로드하고 캐시를 비웠습니다."
+  },
+  "@yovoice.runtime.livePlaying": {
+    "defaultMessage": "생성된 오디오를 미리 듣는 중입니다. 전체 결과도 저장됩니다."
+  },
+  "@yovoice.runtime.stopPreview": {
+    "defaultMessage": "미리 듣기 중지"
+  },
+  "@yovoice.runtime.audioUnavailable": {
+    "defaultMessage": "미리 들을 수 없습니다. 생성이 끝나면 전체 오디오를 재생하세요."
+  },
+  "@yovoice.runtime.audioDisconnected": {
+    "defaultMessage": "미리 듣기 연결이 끊어졌습니다. 생성이 끝나면 전체 오디오를 재생하세요."
+  },
+  "@yovoice.runtime.audioBufferFull": {
+    "defaultMessage": "미리 듣기 버퍼가 가득 찼습니다. 생성이 끝나면 전체 오디오를 재생하세요."
+  },
+  "@yovoice.error.streamingRetry": {
+    "defaultMessage": "VoxCPM2는 스트리밍 중 재시도할 수 없습니다. 재시도 또는 스트리밍을 끄세요."
+  },
+  "@yovoice.options.stream_chunk_policy": {
+    "defaultMessage": "청크 간격"
+  },
+  "@yovoice.options.stream_frames_per_event": {
+    "defaultMessage": "청크당 프레임 수"
+  },
+  "@yovoice.options.stream_left_context": {
+    "defaultMessage": "이전 컨텍스트 프레임"
+  },
+  "@yovoice.options.stream_lookahead_margin": {
+    "defaultMessage": "미리 읽을 프레임"
+  },
+  "@yovoice.options.value.grow": {
+    "defaultMessage": "점진 증가"
+  },
+  "@yovoice.options.value.fixed": {
+    "defaultMessage": "고정"
+  },
+  "@yovoice.settings.modelVersion": {
+    "defaultMessage": "모델 버전"
+  },
+  "@yovoice.settings.modelVersionLatest": {
+    "defaultMessage": "최신 버전"
+  },
+  "@yovoice.settings.modelVersionBefore": {
+    "defaultMessage": "{date} 업데이트 이전"
+  },
+  "@yovoice.transcribe.more": {
+    "defaultMessage": "{name} 더보기"
+  },
+  "@yovoice.transcribe.rename": {
+    "defaultMessage": "이름 바꾸기"
+  },
+  "@yovoice.transcribe.renameTitle": {
+    "defaultMessage": "전사 이름 바꾸기"
+  },
+  "@yovoice.transcribe.exportMenu": {
+    "defaultMessage": "자막 내보내기"
+  },
+  "@yovoice.transcribe.findToggle": {
+    "defaultMessage": "찾기 및 바꾸기"
+  },
+  "@yovoice.transcribe.editHint": {
+    "defaultMessage": "Enter로 커서 위치에서 나누고, 줄 처음에서 Backspace로 윗줄과, 줄 끝에서 Delete로 아랫줄과 합칩니다"
+  },
+  "@yovoice.transcribe.needsModel": {
+    "defaultMessage": "전사에는 음성 인식 모델이 필요합니다. 다운로드하면 오디오를 올리거나 녹음할 수 있습니다."
+  },
+  "@yovoice.transcribe.search": {
+    "defaultMessage": "전사 검색"
+  },
+  "@yovoice.transcribe.recording": {
+    "defaultMessage": "녹음 중"
+  },
+  "@yovoice.music.arrangement": {
+    "defaultMessage": "곡 전개"
+  },
+  "@yovoice.music.arrangementHint": {
+    "defaultMessage": "YuE2는 문장 설명도 읽습니다. 언어와 템포를 고르고 시작·전개·끝맺음을 골라 곡마다 흐름을 다르게 하세요."
+  },
+  "@yovoice.music.tagGroup.language": {
+    "defaultMessage": "가창 언어"
+  },
+  "@yovoice.music.tagGroup.tempo": {
+    "defaultMessage": "템포"
+  },
+  "@yovoice.music.tagGroup.opening": {
+    "defaultMessage": "시작"
+  },
+  "@yovoice.music.tagGroup.development": {
+    "defaultMessage": "전개"
+  },
+  "@yovoice.music.tagGroup.ending": {
+    "defaultMessage": "끝맺음"
+  },
+  "@yovoice.music.tagHint.mandarin": {
+    "defaultMessage": "표준 중국어로 노래"
+  },
+  "@yovoice.music.tagHint.cantonese": {
+    "defaultMessage": "광둥어로 노래"
+  },
+  "@yovoice.music.tagHint.english": {
+    "defaultMessage": "영어로 노래"
+  },
+  "@yovoice.music.tagHint.japanese": {
+    "defaultMessage": "일본어로 노래"
+  },
+  "@yovoice.music.tagHint.korean": {
+    "defaultMessage": "한국어로 노래"
+  },
+  "@yovoice.music.tagHint.72-bpm": {
+    "defaultMessage": "느림 · 발라드"
+  },
+  "@yovoice.music.tagHint.96-bpm": {
+    "defaultMessage": "보통 · 팝, R&B"
+  },
+  "@yovoice.music.tagHint.120-bpm": {
+    "defaultMessage": "경쾌 · 댄스, 록"
+  },
+  "@yovoice.music.tagHint.150-bpm": {
+    "defaultMessage": "빠름 · 펑크, 일렉트로닉"
+  },
+  "@yovoice.music.tagHint.vocals-enter-immediately": {
+    "defaultMessage": "바로 노래가 시작됨"
+  },
+  "@yovoice.music.tagHint.long-instrumental-intro": {
+    "defaultMessage": "긴 악기 인트로로 시작"
+  },
+  "@yovoice.music.tagHint.opens-on-the-chorus-hook": {
+    "defaultMessage": "후렴 훅으로 시작"
+  },
+  "@yovoice.music.tagHint.intimate-verses-and-a-bright-singable-chorus": {
+    "defaultMessage": "잔잔한 벌스, 밝은 후렴"
+  },
+  "@yovoice.music.tagHint.stripped-down-bridge": {
+    "defaultMessage": "브리지는 악기를 덜어냄"
+  },
+  "@yovoice.music.tagHint.instrumental-solo-before-the-last-chorus": {
+    "defaultMessage": "마지막 후렴 전 악기 솔로"
+  },
+  "@yovoice.music.tagHint.builds-to-a-big-final-chorus": {
+    "defaultMessage": "마지막 후렴으로 크게 고조"
+  },
+  "@yovoice.music.tagHint.fades-out-on-the-intro-theme": {
+    "defaultMessage": "인트로 테마로 페이드아웃"
+  },
+  "@yovoice.music.tagHint.ends-on-an-a-cappella-line": {
+    "defaultMessage": "마지막 한 줄은 아카펠라"
+  },
+  "@yovoice.settings.cancelDownload": {
+    "defaultMessage": "다운로드 취소"
+  },
+  "@yovoice.error.localModelProtected": {
+    "defaultMessage": "모델 출처를 바꾸기 전에 설치된 모델의 등록을 해제하세요."
+  },
+  "@yovoice.transcribe.chooseTrack": {
+    "defaultMessage": "전사할 오디오 트랙 선택"
+  },
+  "@yovoice.transcribe.audioTrack": {
+    "defaultMessage": "트랙 {number}"
+  },
+  "@yovoice.transcribe.defaultTrack": {
+    "defaultMessage": "기본"
+  },
+  "@yovoice.transcribe.startTrack": {
+    "defaultMessage": "선택한 트랙 전사"
+  },
+  "@yovoice.error.transcribeNoTrack": {
+    "defaultMessage": "이 파일에 오디오 트랙이 없습니다."
+  },
+  "@yovoice.error.transcribeTrackInvalid": {
+    "defaultMessage": "선택한 오디오 트랙이 없습니다."
+  },
+  "@yovoice.error.transcribeTrackExpired": {
+    "defaultMessage": "업로드한 파일을 사용할 수 없습니다. 다시 선택하세요."
+  },
+  "@yovoice.error.transcribeVocalModel": {
+    "defaultMessage": "음성을 먼저 분리하려면 BS-RoFormer 또는 가사 정렬 모델을 설치하세요."
+  },
+  "@yovoice.settings.transcribeNormalize": {
+    "defaultMessage": "음량 정규화"
+  },
+  "@yovoice.settings.transcribeNormalizeHint": {
+    "defaultMessage": "인식용 음량을 조정하고 피크를 제한합니다. 재생 시 선택한 트랙의 원래 음량을 유지합니다."
+  },
+  "@yovoice.settings.transcribeIsolate": {
+    "defaultMessage": "음성 먼저 분리"
+  },
+  "@yovoice.settings.transcribeIsolateHint": {
+    "defaultMessage": "BS-RoFormer로 배경 음악을 줄입니다. BS-RoFormer 또는 가사 정렬 모델이 필요하며 처리 시간이 늘어납니다."
+  },
+  "@yovoice.activity.modelConverting": {
+    "defaultMessage": "Converting model on this device"
+  },
+  "@yovoice.error.localModelVersion": {
+    "defaultMessage": "This file is IndexTTS {actual}. Select IndexTTS {actual} to import it. The current slot is IndexTTS {expected}."
+  },
+  "@yovoice.error.modelConversion": {
+    "defaultMessage": "Local model conversion failed. {detail}"
+  },
+  "@yovoice.settings.localSources": {
+    "defaultMessage": "Local model files"
+  },
+  "@yovoice.settings.scanLocalModels": {
+    "defaultMessage": "Scan for local models"
+  },
+  "@yovoice.settings.localModelChoice": {
+    "defaultMessage": "Model mapping"
+  },
+  "@yovoice.settings.skipModel": {
+    "defaultMessage": "Skip this file"
+  },
+  "@yovoice.settings.importSelection": {
+    "defaultMessage": "Import selected models"
+  },
+  "@yovoice.settings.convertCheckpoint": {
+    "defaultMessage": "Convert IndexTTS checkpoint"
+  },
+  "@yovoice.settings.converterToolsHint": {
+    "defaultMessage": "Use a local Python environment with PyTorch 2.6 or newer and safetensors, and an audio.cpp audiocpp_gguf executable. The GGUF is saved in your model download folder and linked as a local model."
+  },
+  "@yovoice.settings.pythonPath": {
+    "defaultMessage": "Python executable path"
+  },
+  "@yovoice.settings.ggufToolPath": {
+    "defaultMessage": "audiocpp_gguf executable path"
+  },
+  "@yovoice.settings.modelMappingConflict": {
+    "defaultMessage": "Choose only one file per model slot."
+  },
+  "@yovoice.settings.modelScanEmpty": {
+    "defaultMessage": "No new supported models were found. Check the selected folder or choose a model file directly."
+  },
+  "@yovoice.settings.modelScanLimited": {
+    "defaultMessage": "Only the first 5,000 entries or 100 model sources are shown. Select a more specific folder to see others."
+  },
+  "@yovoice.settings.localModelImported": {
+    "defaultMessage": "Local models are ready to use."
+  },
+  "@yovoice.community.share": {
+    "defaultMessage": "커뮤니티에 공유"
+  },
+  "@yovoice.community.loginIntro": {
+    "defaultMessage": "브라우저에서 로그인하면 공유할 수 있습니다."
+  },
+  "@yovoice.community.login": {
+    "defaultMessage": "로그인"
+  },
+  "@yovoice.community.loginCode": {
+    "defaultMessage": "브라우저에서 확인 코드 {code}를 확인하세요."
+  },
+  "@yovoice.community.loginReopen": {
+    "defaultMessage": "브라우저 다시 열기"
+  },
+  "@yovoice.community.loginExpired": {
+    "defaultMessage": "확인 코드가 만료되었습니다. 다시 로그인하세요."
+  },
+  "@yovoice.community.title": {
+    "defaultMessage": "제목"
+  },
+  "@yovoice.community.description": {
+    "defaultMessage": "소개"
+  },
+  "@yovoice.community.tags": {
+    "defaultMessage": "태그"
+  },
+  "@yovoice.community.tagsHint": {
+    "defaultMessage": "쉼표로 구분, 최대 8개"
+  },
+  "@yovoice.community.license": {
+    "defaultMessage": "라이선스"
+  },
+  "@yovoice.community.licenseNoncommercial": {
+    "defaultMessage": "비상업적 용도만"
+  },
+  "@yovoice.community.licenseOpen": {
+    "defaultMessage": "자유롭게 사용 가능(상업적 용도 포함)"
+  },
+  "@yovoice.community.licenseHint": {
+    "defaultMessage": "이 곡을 만든 모델이 상업적 사용을 허용하는지 확인하세요."
+  },
+  "@yovoice.community.contents": {
+    "defaultMessage": "이 버전의 오디오, 가사, 생성 설정이 업로드되며 참조 음색은 포함되지 않습니다. 심사를 통과하면 공개됩니다."
+  },
+  "@yovoice.community.lyricsUnaligned": {
+    "defaultMessage": "가사가 아직 맞춰지지 않아 커뮤니티 페이지에 표시되지 않습니다. 먼저 재생 화면에서 가사를 맞출 수 있어요."
+  },
+  "@yovoice.community.skipLyrics": {
+    "defaultMessage": "가사 없이 공유"
+  },
+  "@yovoice.community.terms": {
+    "defaultMessage": "이 곡을 공유할 권리가 있으며 커뮤니티 약관에 동의합니다"
+  },
+  "@yovoice.community.termsLink": {
+    "defaultMessage": "커뮤니티 약관"
+  },
+  "@yovoice.community.submit": {
+    "defaultMessage": "공유"
+  },
+  "@yovoice.community.stagePacking": {
+    "defaultMessage": "패키지 만드는 중…"
+  },
+  "@yovoice.community.stageUploading": {
+    "defaultMessage": "업로드 중…"
+  },
+  "@yovoice.community.stageSubmitting": {
+    "defaultMessage": "제출 중…"
+  },
+  "@yovoice.community.done": {
+    "defaultMessage": "심사에 제출했습니다. 승인되면 커뮤니티에 표시됩니다."
+  },
+  "@yovoice.community.cancelled": {
+    "defaultMessage": "공유를 취소했습니다."
+  },
+  "@yovoice.community.settings": {
+    "defaultMessage": "커뮤니티"
+  },
+  "@yovoice.community.account": {
+    "defaultMessage": "커뮤니티 계정"
+  },
+  "@yovoice.community.logout": {
+    "defaultMessage": "로그아웃"
+  },
+  "@yovoice.community.mine": {
+    "defaultMessage": "내 공유"
+  },
+  "@yovoice.community.mineEmpty": {
+    "defaultMessage": "아직 공유한 작품이 없습니다."
+  },
+  "@yovoice.community.emptyTitle": {
+    "defaultMessage": "내 노래를 커뮤니티 선반에 올려 보세요"
+  },
+  "@yovoice.community.emptyBody": {
+    "defaultMessage": "로그인하면 노래를 공유하고 심사 결과를 여기에서 볼 수 있습니다."
+  },
+  "@yovoice.community.browse": {
+    "defaultMessage": "커뮤니티 둘러보기"
+  },
+  "@yovoice.community.statusDraft": {
+    "defaultMessage": "미완료"
+  },
+  "@yovoice.community.statusPending": {
+    "defaultMessage": "심사 중"
+  },
+  "@yovoice.community.statusPublished": {
+    "defaultMessage": "공개됨"
+  },
+  "@yovoice.community.statusRejected": {
+    "defaultMessage": "승인되지 않음"
+  },
+  "@yovoice.community.statusRemoved": {
+    "defaultMessage": "내려짐"
+  },
+  "@yovoice.community.stats": {
+    "defaultMessage": "좋아요 {likes}개 · 사용 {uses}회"
+  },
+  "@yovoice.community.deleteTitle": {
+    "defaultMessage": "커뮤니티에서 삭제"
+  },
+  "@yovoice.community.deleteConfirm": {
+    "defaultMessage": "'{name}'을(를) 커뮤니티에서 삭제할까요? 이 작업은 되돌릴 수 없습니다."
+  },
+  "@yovoice.community.loginRequired": {
+    "defaultMessage": "먼저 커뮤니티 계정에 로그인하세요."
+  },
+  "@yovoice.community.network": {
+    "defaultMessage": "커뮤니티 서비스에 연결할 수 없습니다: {detail}"
+  },
+  "@yovoice.community.rejected": {
+    "defaultMessage": "커뮤니티가 이 요청을 받아들이지 않았습니다: {message}"
+  },
+  "@yovoice.community.tooLarge": {
+    "defaultMessage": "이 곡은 커뮤니티 크기 제한({limit} MB)을 초과합니다."
+  },
+  "@yovoice.community.sourceInvalid": {
+    "defaultMessage": "완전한 곡 버전만 공유할 수 있습니다."
+  },
+  "@yovoice.community.reason.emailUnverified": {
+    "defaultMessage": "공유하기 전에 leemysw 계정의 이메일을 인증하세요."
+  },
+  "@yovoice.community.reason.dailyLimit": {
+    "defaultMessage": "오늘 공유 횟수를 모두 사용했습니다. 내일 다시 시도하세요."
+  },
+  "@yovoice.community.reason.pendingLimit": {
+    "defaultMessage": "심사를 기다리는 공유가 너무 많습니다. 심사가 끝난 뒤 다시 제출하세요."
+  },
+  "@yovoice.community.reason.tags": {
+    "defaultMessage": "태그는 최대 8개, 각각 24자 이하입니다."
+  },
+  "@yovoice.community.reason.packInvalid": {
+    "defaultMessage": "패키지가 커뮤니티 검사를 통과하지 못했습니다. 이 버전을 다시 생성한 뒤 시도하세요."
+  },
+  "@yovoice.community.reason.unavailable": {
+    "defaultMessage": "커뮤니티를 일시적으로 사용할 수 없습니다. 나중에 다시 시도하세요."
+  },
+  "@yovoice.community.reason.notFound": {
+    "defaultMessage": "이 작품은 더 이상 커뮤니티에 없습니다."
+  },
+  "@yovoice.community.note.voice": {
+    "defaultMessage": "실제 인물의 목소리를 허락 없이 사용한 것으로 보입니다"
+  },
+  "@yovoice.community.note.copyright": {
+    "defaultMessage": "저작권을 침해할 수 있습니다"
+  },
+  "@yovoice.community.note.mismatch": {
+    "defaultMessage": "미리듣기가 설명과 맞지 않습니다"
+  },
+  "@yovoice.community.note.quality": {
+    "defaultMessage": "음질이 나쁘거나 내용이 완전하지 않습니다"
+  },
+  "@yovoice.settings.appearance": {
+    "defaultMessage": "화면 모양"
+  },
+  "@yovoice.settings.theme": {
+    "defaultMessage": "테마"
+  },
+  "@yovoice.settings.themeHint": {
+    "defaultMessage": "작업 공간 전체 색상을 바로 바꿉니다. 시작 애니메이션은 브랜드 색상을 유지합니다."
+  },
+  "@yovoice.settings.themeSystem": {
+    "defaultMessage": "시스템 설정 따르기"
+  },
+  "@yovoice.settings.themeSystemHint": {
+    "defaultMessage": "라이트는 페이퍼, 다크는 잉크"
+  },
+  "@yovoice.settings.themeLight": {
+    "defaultMessage": "라이트"
+  },
+  "@yovoice.settings.themeDark": {
+    "defaultMessage": "다크"
+  },
+  "@yovoice.settings.theme.paper": {
+    "defaultMessage": "페이퍼"
+  },
+  "@yovoice.settings.theme.ink": {
+    "defaultMessage": "잉크"
+  },
+  "@yovoice.settings.theme.lagoon": {
+    "defaultMessage": "라군"
+  },
+  "@yovoice.settings.theme.sand": {
+    "defaultMessage": "샌드"
+  },
+  "@yovoice.settings.theme.sage": {
+    "defaultMessage": "세이지"
+  },
+  "@yovoice.settings.theme.abyss": {
+    "defaultMessage": "어비스"
+  },
+  "@yovoice.activity.streamingAudio": {
+    "defaultMessage": "오디오 {seconds}초 생성됨 ({chunks}개 청크)"
+  },
+  "@yovoice.activity.modelLoading": {
+    "defaultMessage": "모델 불러오는 중"
+  },
+  "@yovoice.activity.synthesisRunning": {
+    "defaultMessage": "음성 합성 중"
+  },
+  "@yovoice.runtime.modelAbsent": {
+    "defaultMessage": "불러온 모델 없음"
+  },
+  "@yovoice.runtime.modelReady": {
+    "defaultMessage": "모델 불러옴"
+  },
+  "@yovoice.runtime.modelUnloaded": {
+    "defaultMessage": "모델 메모리 해제됨"
+  },
+  "@yovoice.runtime.modelUnloading": {
+    "defaultMessage": "모델 메모리 해제 중"
+  },
+  "@yovoice.runtime.statusUnknown": {
+    "defaultMessage": "모델 상태를 확인할 수 없음"
+  },
+  "@yovoice.runtime.idlePolicy": {
+    "defaultMessage": "{seconds}초 동안 사용하지 않으면 자동 해제"
+  },
+  "@yovoice.runtime.idleDisabled": {
+    "defaultMessage": "유휴 시 자동 해제 꺼짐"
+  },
+  "@yovoice.hotkeys.node.global": {
+    "defaultMessage": "전역"
+  },
+  "@yovoice.hotkeys.node.global.nav": {
+    "defaultMessage": "탐색"
+  },
+  "@yovoice.hotkeys.node.global.panels": {
+    "defaultMessage": "창 및 패널"
+  },
+  "@yovoice.hotkeys.node.global.common": {
+    "defaultMessage": "공통 작업"
+  },
+  "@yovoice.hotkeys.node.global.bottom": {
+    "defaultMessage": "하단 플레이어"
+  },
+  "@yovoice.hotkeys.node.global.bottom.player": {
+    "defaultMessage": "단일 트랙 플레이어"
+  },
+  "@yovoice.hotkeys.node.global.bottom.timeline": {
+    "defaultMessage": "멀티트랙 타임라인"
+  },
+  "@yovoice.hotkeys.node.create": {
+    "defaultMessage": "음성 생성"
+  },
+  "@yovoice.hotkeys.node.create.edit": {
+    "defaultMessage": "편집 및 생성"
+  },
+  "@yovoice.hotkeys.node.create.inspector": {
+    "defaultMessage": "인스펙터"
+  },
+  "@yovoice.hotkeys.node.create.versions": {
+    "defaultMessage": "버전"
+  },
+  "@yovoice.hotkeys.node.transcribe": {
+    "defaultMessage": "받아쓰기"
+  },
+  "@yovoice.hotkeys.node.transcribe.list": {
+    "defaultMessage": "목록"
+  },
+  "@yovoice.hotkeys.node.transcribe.edit": {
+    "defaultMessage": "편집기"
+  },
+  "@yovoice.hotkeys.node.transcribe.edit.play": {
+    "defaultMessage": "재생 및 이동"
+  },
+  "@yovoice.hotkeys.node.transcribe.edit.lines": {
+    "defaultMessage": "자막 편집"
+  },
+  "@yovoice.hotkeys.node.transcribe.edit.output": {
+    "defaultMessage": "내보내기 및 페이지"
+  },
+  "@yovoice.hotkeys.node.story": {
+    "defaultMessage": "스토리 내레이션"
+  },
+  "@yovoice.hotkeys.node.story.cues": {
+    "defaultMessage": "대사"
+  },
+  "@yovoice.hotkeys.node.story.cues.generate": {
+    "defaultMessage": "생성"
+  },
+  "@yovoice.hotkeys.node.story.cues.edit": {
+    "defaultMessage": "이동 및 편집"
+  },
+  "@yovoice.hotkeys.node.story.cues.speakers": {
+    "defaultMessage": "화자"
+  },
+  "@yovoice.hotkeys.node.story.list": {
+    "defaultMessage": "작품"
+  },
+  "@yovoice.hotkeys.node.music": {
+    "defaultMessage": "음악 생성"
+  },
+  "@yovoice.hotkeys.node.music.song": {
+    "defaultMessage": "노래"
+  },
+  "@yovoice.hotkeys.node.music.song.edit": {
+    "defaultMessage": "편집 및 생성"
+  },
+  "@yovoice.hotkeys.node.music.song.nowPlaying": {
+    "defaultMessage": "지금 재생 중"
+  },
+  "@yovoice.hotkeys.node.music.song.words": {
+    "defaultMessage": "단어 타이밍"
+  },
+  "@yovoice.hotkeys.node.music.song.stems": {
+    "defaultMessage": "스템 스튜디오"
+  },
+  "@yovoice.hotkeys.node.music.score": {
+    "defaultMessage": "악보"
+  },
+  "@yovoice.hotkeys.node.music.sfx": {
+    "defaultMessage": "효과음"
+  },
+  "@yovoice.hotkeys.node.voices": {
+    "defaultMessage": "사운드 라이브러리"
+  },
+  "@yovoice.hotkeys.node.voices.voices": {
+    "defaultMessage": "캐릭터"
+  },
+  "@yovoice.hotkeys.node.voices.voices.list": {
+    "defaultMessage": "캐릭터 목록"
+  },
+  "@yovoice.hotkeys.node.voices.voices.editor": {
+    "defaultMessage": "캐릭터 편집기"
+  },
+  "@yovoice.hotkeys.node.voices.refs": {
+    "defaultMessage": "참조 오디오"
+  },
+  "@yovoice.hotkeys.node.voices.refs.list": {
+    "defaultMessage": "참조 목록"
+  },
+  "@yovoice.hotkeys.node.voices.refs.editor": {
+    "defaultMessage": "편집 대화상자"
+  },
+  "@yovoice.hotkeys.node.voices.refs.picker": {
+    "defaultMessage": "음성 선택기"
+  },
+  "@yovoice.hotkeys.node.ocho": {
+    "defaultMessage": "Ocho"
+  },
+  "@yovoice.hotkeys.node.ocho.panel": {
+    "defaultMessage": "어시스턴트 패널"
+  },
+  "@yovoice.hotkeys.cmd.global.new": {
+    "defaultMessage": "새로 만들기"
+  },
+  "@yovoice.hotkeys.cmd.global.page.text": {
+    "defaultMessage": "음성 생성으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.global.page.transcribe": {
+    "defaultMessage": "받아쓰기로 이동"
+  },
+  "@yovoice.hotkeys.cmd.global.page.story": {
+    "defaultMessage": "스토리 내레이션으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.global.page.music": {
+    "defaultMessage": "음악 생성으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.global.page.voices": {
+    "defaultMessage": "사운드 라이브러리로 이동"
+  },
+  "@yovoice.hotkeys.cmd.global.settings": {
+    "defaultMessage": "설정 열기"
+  },
+  "@yovoice.hotkeys.cmd.global.back": {
+    "defaultMessage": "뒤로 가기"
+  },
+  "@yovoice.hotkeys.cmd.global.nextTab": {
+    "defaultMessage": "다음 탭"
+  },
+  "@yovoice.hotkeys.cmd.global.prevTab": {
+    "defaultMessage": "이전 탭"
+  },
+  "@yovoice.hotkeys.cmd.global.assistant": {
+    "defaultMessage": "Ocho 열기 / 닫기"
+  },
+  "@yovoice.hotkeys.cmd.global.sidebar": {
+    "defaultMessage": "사이드바 전환"
+  },
+  "@yovoice.hotkeys.cmd.global.inspector": {
+    "defaultMessage": "인스펙터 전환"
+  },
+  "@yovoice.hotkeys.cmd.global.cheatsheet": {
+    "defaultMessage": "단축키 개요"
+  },
+  "@yovoice.hotkeys.cmd.global.cancel": {
+    "defaultMessage": "취소 / 중지"
+  },
+  "@yovoice.hotkeys.cmd.global.playPause": {
+    "defaultMessage": "재생 / 일시정지 (입력 중에도 작동)"
+  },
+  "@yovoice.hotkeys.cmd.player.play": {
+    "defaultMessage": "재생 / 일시정지"
+  },
+  "@yovoice.hotkeys.cmd.player.back": {
+    "defaultMessage": "5초 뒤로"
+  },
+  "@yovoice.hotkeys.cmd.player.forward": {
+    "defaultMessage": "5초 앞으로"
+  },
+  "@yovoice.hotkeys.cmd.player.start": {
+    "defaultMessage": "처음으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.player.end": {
+    "defaultMessage": "끝으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.player.mute": {
+    "defaultMessage": "음소거"
+  },
+  "@yovoice.hotkeys.cmd.timeline.play": {
+    "defaultMessage": "재생 / 일시정지"
+  },
+  "@yovoice.hotkeys.cmd.timeline.playSelection": {
+    "defaultMessage": "선택 영역 재생"
+  },
+  "@yovoice.hotkeys.cmd.timeline.preview": {
+    "defaultMessage": "앞뒤 1초 여유를 두고 미리 듣기"
+  },
+  "@yovoice.hotkeys.cmd.timeline.regenerate": {
+    "defaultMessage": "선택한 클립 다시 생성"
+  },
+  "@yovoice.hotkeys.cmd.timeline.duplicate": {
+    "defaultMessage": "복제"
+  },
+  "@yovoice.hotkeys.cmd.timeline.split": {
+    "defaultMessage": "분할"
+  },
+  "@yovoice.hotkeys.cmd.timeline.prevEdge": {
+    "defaultMessage": "이전 클립 경계"
+  },
+  "@yovoice.hotkeys.cmd.timeline.nextEdge": {
+    "defaultMessage": "다음 클립 경계"
+  },
+  "@yovoice.hotkeys.cmd.timeline.start": {
+    "defaultMessage": "처음으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.timeline.end": {
+    "defaultMessage": "끝으로 이동"
+  },
+  "@yovoice.hotkeys.cmd.timeline.mute": {
+    "defaultMessage": "현재 트랙 음소거"
+  },
+  "@yovoice.hotkeys.cmd.timeline.solo": {
+    "defaultMessage": "현재 트랙 솔로"
+  },
+  "@yovoice.hotkeys.cmd.timeline.snap": {
+    "defaultMessage": "스냅 전환"
+  },
+  "@yovoice.hotkeys.cmd.timeline.zoomIn": {
+    "defaultMessage": "확대"
+  },
+  "@yovoice.hotkeys.cmd.timeline.zoomOut": {
+    "defaultMessage": "축소"
+  },
+  "@yovoice.hotkeys.cmd.timeline.zoomFit": {
+    "defaultMessage": "화면에 맞추기"
+  },
+  "@yovoice.hotkeys.cmd.timeline.zoomSelection": {
+    "defaultMessage": "선택 영역에 맞추기"
+  },
+  "@yovoice.hotkeys.cmd.timeline.export": {
+    "defaultMessage": "내보내기"
+  },
+  "@yovoice.hotkeys.cmd.timeline.undoRedo": {
+    "defaultMessage": "실행 취소 / 다시 실행"
+  },
+  "@yovoice.hotkeys.cmd.timeline.clipboard": {
+    "defaultMessage": "복사 / 붙여넣기 / 모두 선택"
+  },
+  "@yovoice.hotkeys.cmd.timeline.delete": {
+    "defaultMessage": "삭제 / 리플 삭제"
+  },
+  "@yovoice.hotkeys.cmd.timeline.nudge": {
+    "defaultMessage": "클립 미세 이동"
+  },
+  "@yovoice.hotkeys.cmd.create.generate": {
+    "defaultMessage": "생성"
+  },
+  "@yovoice.hotkeys.cmd.create.pronounce": {
+    "defaultMessage": "발음 조정"
+  },
+  "@yovoice.hotkeys.cmd.create.import": {
+    "defaultMessage": "파일 가져오기"
+  },
+  "@yovoice.hotkeys.cmd.create.character": {
+    "defaultMessage": "캐릭터 선택"
+  },
+  "@yovoice.hotkeys.cmd.create.reference": {
+    "defaultMessage": "참조 오디오 추가 또는 변경"
+  },
+  "@yovoice.hotkeys.cmd.create.history": {
+    "defaultMessage": "버전 기록"
+  },
+  "@yovoice.hotkeys.cmd.create.export": {
+    "defaultMessage": "이 버전 내보내기"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.upload": {
+    "defaultMessage": "오디오 또는 비디오 업로드"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.record": {
+    "defaultMessage": "녹음 / 중지 후 받아쓰기"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.search": {
+    "defaultMessage": "받아쓰기 기록 검색"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.playLine": {
+    "defaultMessage": "현재 줄 재생"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.playPause": {
+    "defaultMessage": "재생 / 일시정지"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.prevLine": {
+    "defaultMessage": "이전 줄"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.nextLine": {
+    "defaultMessage": "다음 줄"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.continuous": {
+    "defaultMessage": "연속 재생 전환"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.find": {
+    "defaultMessage": "찾기 및 바꾸기"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.findNext": {
+    "defaultMessage": "다음 일치 항목"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.findPrev": {
+    "defaultMessage": "이전 일치 항목"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.deleteLine": {
+    "defaultMessage": "현재 줄 삭제"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.undo": {
+    "defaultMessage": "실행 취소"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.redo": {
+    "defaultMessage": "다시 실행"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.splitLine": {
+    "defaultMessage": "커서 위치에서 줄 나누기"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.joinPrev": {
+    "defaultMessage": "이전 줄과 병합"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.joinNext": {
+    "defaultMessage": "다음 줄과 병합"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.emacsDelete": {
+    "defaultMessage": "앞 / 뒤 삭제"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.export": {
+    "defaultMessage": "자막 내보내기"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.prevPage": {
+    "defaultMessage": "이전 페이지"
+  },
+  "@yovoice.hotkeys.cmd.transcribe.nextPage": {
+    "defaultMessage": "다음 페이지"
+  },
+  "@yovoice.hotkeys.cmd.story.generate": {
+    "defaultMessage": "모든 대사 생성"
+  },
+  "@yovoice.hotkeys.cmd.story.regenerate": {
+    "defaultMessage": "현재 대사 다시 생성"
+  },
+  "@yovoice.hotkeys.cmd.story.prevCue": {
+    "defaultMessage": "이전 줄"
+  },
+  "@yovoice.hotkeys.cmd.story.nextCue": {
+    "defaultMessage": "다음 줄"
+  },
+  "@yovoice.hotkeys.cmd.story.insert": {
+    "defaultMessage": "아래에 줄 삽입"
+  },
+  "@yovoice.hotkeys.cmd.story.deleteCue": {
+    "defaultMessage": "현재 줄 삭제"
+  },
+  "@yovoice.hotkeys.cmd.story.prevPage": {
+    "defaultMessage": "이전 페이지"
+  },
+  "@yovoice.hotkeys.cmd.story.nextPage": {
+    "defaultMessage": "다음 페이지"
+  },
+  "@yovoice.hotkeys.cmd.story.splitCue": {
+    "defaultMessage": "커서 위치에서 줄 나누기"
+  },
+  "@yovoice.hotkeys.cmd.story.joinPrev": {
+    "defaultMessage": "이전 줄과 병합"
+  },
+  "@yovoice.hotkeys.cmd.story.joinNext": {
+    "defaultMessage": "다음 줄과 병합"
+  },
+  "@yovoice.hotkeys.cmd.story.speaker": {
+    "defaultMessage": "화자 1–9 지정"
+  },
+  "@yovoice.hotkeys.cmd.story.speakerMenu": {
+    "defaultMessage": "화자 메뉴 열기"
+  },
+  "@yovoice.hotkeys.cmd.story.importBook": {
+    "defaultMessage": "원고 가져오기"
+  },
+  "@yovoice.hotkeys.cmd.music.generate": {
+    "defaultMessage": "생성"
+  },
+  "@yovoice.hotkeys.cmd.music.nowPlaying": {
+    "defaultMessage": "지금 재생 중 열기"
+  },
+  "@yovoice.hotkeys.cmd.music.instrumental": {
+    "defaultMessage": "보컬 / 연주곡"
+  },
+  "@yovoice.hotkeys.cmd.music.section": {
+    "defaultMessage": "구간 태그 삽입"
+  },
+  "@yovoice.hotkeys.cmd.music.expandLyrics": {
+    "defaultMessage": "가사 편집기 확장"
+  },
+  "@yovoice.hotkeys.cmd.music.hum": {
+    "defaultMessage": "멜로디 흥얼거리기"
+  },
+  "@yovoice.hotkeys.cmd.music.stems": {
+    "defaultMessage": "스템 열기"
+  },
+  "@yovoice.hotkeys.cmd.music.history": {
+    "defaultMessage": "버전 기록"
+  },
+  "@yovoice.hotkeys.cmd.music.export": {
+    "defaultMessage": "이 버전 내보내기"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.play": {
+    "defaultMessage": "재생 / 일시정지"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.back": {
+    "defaultMessage": "10초 뒤로"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.forward": {
+    "defaultMessage": "10초 앞으로"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.switch": {
+    "defaultMessage": "이전 버전과 전환"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.align": {
+    "defaultMessage": "자동 정렬"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.sync": {
+    "defaultMessage": "줄별 싱크"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.words": {
+    "defaultMessage": "단어 타이밍 편집"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.fullscreen": {
+    "defaultMessage": "전체 화면"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.lyricStyle": {
+    "defaultMessage": "가사 스타일 변경"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.exportLrc": {
+    "defaultMessage": "LRC 내보내기"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.mark": {
+    "defaultMessage": "싱크 중 다음 줄 표시"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.unmark": {
+    "defaultMessage": "표시 취소"
+  },
+  "@yovoice.hotkeys.cmd.nowPlaying.close": {
+    "defaultMessage": "싱크 종료 / 닫기"
+  },
+  "@yovoice.hotkeys.cmd.words.earlierBig": {
+    "defaultMessage": "줄을 0.5초 앞당기기"
+  },
+  "@yovoice.hotkeys.cmd.words.laterBig": {
+    "defaultMessage": "줄을 0.5초 늦추기"
+  },
+  "@yovoice.hotkeys.cmd.words.playLine": {
+    "defaultMessage": "이 줄 재생"
+  },
+  "@yovoice.hotkeys.cmd.words.tap": {
+    "defaultMessage": "탭 타이밍 시작 / 중지"
+  },
+  "@yovoice.hotkeys.cmd.words.save": {
+    "defaultMessage": "저장"
+  },
+  "@yovoice.hotkeys.cmd.words.lines": {
+    "defaultMessage": "이전 / 다음 줄"
+  },
+  "@yovoice.hotkeys.cmd.words.shift": {
+    "defaultMessage": "줄을 0.1초 이동"
+  },
+  "@yovoice.hotkeys.cmd.words.anchor": {
+    "defaultMessage": "재생 헤드에 맞추기"
+  },
+  "@yovoice.hotkeys.cmd.words.undo": {
+    "defaultMessage": "실행 취소"
+  },
+  "@yovoice.hotkeys.cmd.words.exit": {
+    "defaultMessage": "단어 타이밍 종료"
+  },
+  "@yovoice.hotkeys.cmd.stems.play": {
+    "defaultMessage": "재생 / 일시정지"
+  },
+  "@yovoice.hotkeys.cmd.stems.solo": {
+    "defaultMessage": "트랙 1–6 솔로"
+  },
+  "@yovoice.hotkeys.cmd.stems.mute": {
+    "defaultMessage": "트랙 1–6 음소거"
+  },
+  "@yovoice.hotkeys.cmd.stems.back": {
+    "defaultMessage": "5초 뒤로"
+  },
+  "@yovoice.hotkeys.cmd.stems.forward": {
+    "defaultMessage": "5초 앞으로"
+  },
+  "@yovoice.hotkeys.cmd.stems.export": {
+    "defaultMessage": "모든 스템 내보내기"
+  },
+  "@yovoice.hotkeys.cmd.score.render": {
+    "defaultMessage": "렌더링"
+  },
+  "@yovoice.hotkeys.cmd.score.import": {
+    "defaultMessage": "MIDI 가져오기"
+  },
+  "@yovoice.hotkeys.cmd.score.export": {
+    "defaultMessage": "내보내기"
+  },
+  "@yovoice.hotkeys.cmd.score.stems": {
+    "defaultMessage": "스템 미리 듣기"
+  },
+  "@yovoice.hotkeys.cmd.score.prevTrack": {
+    "defaultMessage": "이전 트랙"
+  },
+  "@yovoice.hotkeys.cmd.score.nextTrack": {
+    "defaultMessage": "다음 트랙"
+  },
+  "@yovoice.hotkeys.cmd.score.mute": {
+    "defaultMessage": "현재 트랙 음소거 / 해제"
+  },
+  "@yovoice.hotkeys.cmd.score.instrument": {
+    "defaultMessage": "악기 변경"
+  },
+  "@yovoice.hotkeys.cmd.score.zoomIn": {
+    "defaultMessage": "확대"
+  },
+  "@yovoice.hotkeys.cmd.score.zoomOut": {
+    "defaultMessage": "축소"
+  },
+  "@yovoice.hotkeys.cmd.score.zoomFit": {
+    "defaultMessage": "화면에 맞추기"
+  },
+  "@yovoice.hotkeys.cmd.sfx.generate": {
+    "defaultMessage": "생성"
+  },
+  "@yovoice.hotkeys.cmd.sfx.history": {
+    "defaultMessage": "버전 기록"
+  },
+  "@yovoice.hotkeys.cmd.sfx.export": {
+    "defaultMessage": "이 버전 내보내기"
+  },
+  "@yovoice.hotkeys.cmd.voices.search": {
+    "defaultMessage": "검색"
+  },
+  "@yovoice.hotkeys.cmd.voices.preview": {
+    "defaultMessage": "선택한 캐릭터 미리 듣기"
+  },
+  "@yovoice.hotkeys.cmd.voices.audition": {
+    "defaultMessage": "미리 듣기 생성"
+  },
+  "@yovoice.hotkeys.cmd.voices.save": {
+    "defaultMessage": "저장"
+  },
+  "@yovoice.hotkeys.cmd.voices.saveApply": {
+    "defaultMessage": "저장 후 적용"
+  },
+  "@yovoice.hotkeys.cmd.voices.close": {
+    "defaultMessage": "닫기"
+  },
+  "@yovoice.hotkeys.cmd.refs.search": {
+    "defaultMessage": "검색"
+  },
+  "@yovoice.hotkeys.cmd.refs.preview": {
+    "defaultMessage": "선택한 클립 미리 듣기"
+  },
+  "@yovoice.hotkeys.cmd.refs.save": {
+    "defaultMessage": "저장"
+  },
+  "@yovoice.hotkeys.cmd.picker.record": {
+    "defaultMessage": "녹음 / 녹음 중지"
+  },
+  "@yovoice.hotkeys.cmd.picker.import": {
+    "defaultMessage": "오디오 가져오기"
+  },
+  "@yovoice.hotkeys.cmd.ocho.minimize": {
+    "defaultMessage": "패널 최소화"
+  },
+  "@yovoice.hotkeys.cmd.ocho.send": {
+    "defaultMessage": "보내기"
+  },
+  "@yovoice.hotkeys.cmd.ocho.newline": {
+    "defaultMessage": "줄바꿈"
+  },
+  "@yovoice.hotkeys.hint.global.new": {
+    "defaultMessage": "현재 페이지에 맞는 작품, 캐릭터 또는 참조 클립을 만들고, Ocho에서는 새 대화를 시작합니다"
+  },
+  "@yovoice.hotkeys.hint.global.back": {
+    "defaultMessage": "받아쓰기 기록에서 목록으로, 기록에서 작품으로 돌아갑니다"
+  },
+  "@yovoice.hotkeys.hint.global.cancel": {
+    "defaultMessage": "생성을 취소하고, 녹음을 중지하거나 Ocho를 멈춥니다"
+  },
+  "@yovoice.hotkeys.hint.timeline.nudge": {
+    "defaultMessage": "Shift를 누르면 더 크게 이동합니다"
+  },
+  "@yovoice.hotkeys.hint.create.pronounce": {
+    "defaultMessage": "먼저 스크립트에서 텍스트를 선택하세요"
+  },
+  "@yovoice.hotkeys.hint.transcribe.playLine": {
+    "defaultMessage": "다시 누르면 중지됩니다"
+  },
+  "@yovoice.hotkeys.hint.transcribe.playPause": {
+    "defaultMessage": "현재 위치부터 재생합니다. 자막을 입력하는 중에는 스페이스가 그대로 입력됩니다"
+  },
+  "@yovoice.hotkeys.hint.transcribe.joinPrev": {
+    "defaultMessage": "커서가 줄 맨 앞에 있을 때"
+  },
+  "@yovoice.hotkeys.hint.transcribe.joinNext": {
+    "defaultMessage": "커서가 줄 맨 끝에 있을 때"
+  },
+  "@yovoice.hotkeys.hint.story.joinPrev": {
+    "defaultMessage": "커서가 줄 맨 앞에 있을 때"
+  },
+  "@yovoice.hotkeys.hint.story.joinNext": {
+    "defaultMessage": "커서가 줄 맨 끝에 있을 때"
+  },
+  "@yovoice.hotkeys.hint.story.speaker": {
+    "defaultMessage": "화자 목록 순서대로"
+  },
+  "@yovoice.hotkeys.hint.music.section": {
+    "defaultMessage": "[Verse], [Chorus] 등을 제안합니다"
+  },
+  "@yovoice.hotkeys.hint.music.stems": {
+    "defaultMessage": "필요하면 먼저 스템을 분리합니다"
+  },
+  "@yovoice.hotkeys.hint.words.shift": {
+    "defaultMessage": "Shift를 누르면 0.02초"
+  },
+  "@yovoice.hotkeys.hint.stems.solo": {
+    "defaultMessage": "다시 누르면 해제됩니다"
+  },
+  "@yovoice.hotkeys.hint.ocho.minimize": {
+    "defaultMessage": "열기와 닫기는 전역 › 창 및 패널에 있습니다"
+  },
+  "@yovoice.hotkeys.title": {
+    "defaultMessage": "단축키"
+  },
+  "@yovoice.hotkeys.intro": {
+    "defaultMessage": "아무 페이지에서나 {keys}을(를) 누르면 해당 페이지에서 사용할 수 있는 단축키를 볼 수 있습니다."
+  },
+  "@yovoice.hotkeys.enable": {
+    "defaultMessage": "단축키 사용"
+  },
+  "@yovoice.hotkeys.enableHint": {
+    "defaultMessage": "아래의 변경 가능한 모든 단축키를 끕니다. 텍스트 입력란의 편집 키(나누기, 병합, 실행 취소)와 시스템 메뉴는 계속 작동합니다."
+  },
+  "@yovoice.hotkeys.import": {
+    "defaultMessage": "가져오기…"
+  },
+  "@yovoice.hotkeys.export": {
+    "defaultMessage": "내보내기…"
+  },
+  "@yovoice.hotkeys.resetAll": {
+    "defaultMessage": "모두 기본값으로 복원"
+  },
+  "@yovoice.hotkeys.resetAllConfirm": {
+    "defaultMessage": "모든 단축키와 영역 스위치가 기본값으로 돌아갑니다."
+  },
+  "@yovoice.hotkeys.search": {
+    "defaultMessage": "명령 또는 키 검색"
+  },
+  "@yovoice.hotkeys.filterAll": {
+    "defaultMessage": "전체"
+  },
+  "@yovoice.hotkeys.filterModified": {
+    "defaultMessage": "변경됨"
+  },
+  "@yovoice.hotkeys.filterUnset": {
+    "defaultMessage": "설정 안 됨"
+  },
+  "@yovoice.hotkeys.disabledNotice": {
+    "defaultMessage": "단축키가 꺼져 있습니다. 아래 설정은 유지되며 다시 켜면 다시 적용됩니다."
+  },
+  "@yovoice.hotkeys.empty": {
+    "defaultMessage": "일치하는 단축키가 없습니다."
+  },
+  "@yovoice.hotkeys.count": {
+    "defaultMessage": "단축키 {count}개"
+  },
+  "@yovoice.hotkeys.modifiedCount": {
+    "defaultMessage": "{count}개 변경됨"
+  },
+  "@yovoice.hotkeys.areaOff": {
+    "defaultMessage": "끔"
+  },
+  "@yovoice.hotkeys.areaSwitch": {
+    "defaultMessage": "{area} 단축키 사용"
+  },
+  "@yovoice.hotkeys.unset": {
+    "defaultMessage": "설정 안 됨"
+  },
+  "@yovoice.hotkeys.fixed": {
+    "defaultMessage": "표준 편집 키를 따르며 변경할 수 없습니다"
+  },
+  "@yovoice.hotkeys.macOnly": {
+    "defaultMessage": "macOS 전용"
+  },
+  "@yovoice.hotkeys.or": {
+    "defaultMessage": "또는"
+  },
+  "@yovoice.hotkeys.edit": {
+    "defaultMessage": "{name} 단축키 변경"
+  },
+  "@yovoice.hotkeys.reset": {
+    "defaultMessage": "기본값 복원"
+  },
+  "@yovoice.hotkeys.recording": {
+    "defaultMessage": "새 키 조합을 누르세요"
+  },
+  "@yovoice.hotkeys.recordingHint": {
+    "defaultMessage": "Esc로 취소 · Backspace로 지우기"
+  },
+  "@yovoice.hotkeys.clear": {
+    "defaultMessage": "지우기"
+  },
+  "@yovoice.hotkeys.reserved": {
+    "defaultMessage": "{keys}은(는) 시스템에서 사용 중입니다. 다른 조합을 시도하세요."
+  },
+  "@yovoice.hotkeys.needsModifier": {
+    "defaultMessage": "전역 단축키는 입력 중에도 작동하도록 {mods}이(가) 필요합니다."
+  },
+  "@yovoice.hotkeys.conflict": {
+    "defaultMessage": "{keys}은(는) 이미 “{name}”에 사용 중입니다."
+  },
+  "@yovoice.hotkeys.conflictFixed": {
+    "defaultMessage": "{keys}은(는) 변경할 수 없는 “{name}”에 이미 사용 중입니다. 다른 조합을 시도하세요."
+  },
+  "@yovoice.hotkeys.replace": {
+    "defaultMessage": "바꾸기"
+  },
+  "@yovoice.hotkeys.cheatsheet": {
+    "defaultMessage": "단축키"
+  },
+  "@yovoice.hotkeys.cheatsheetEmpty": {
+    "defaultMessage": "이 페이지에서 사용할 수 있는 단축키가 없습니다."
+  },
+  "@yovoice.hotkeys.cheatsheetSettings": {
+    "defaultMessage": "단축키 사용자 지정"
+  },
+  "@yovoice.hotkeys.cheatsheetOff": {
+    "defaultMessage": "단축키가 꺼져 있습니다. 설정에서 다시 켤 수 있습니다."
+  },
+  "@yovoice.hotkeys.exportTitle": {
+    "defaultMessage": "단축키 내보내기"
+  },
+  "@yovoice.hotkeys.exportModified": {
+    "defaultMessage": "변경한 단축키만"
+  },
+  "@yovoice.hotkeys.exportModifiedHint": {
+    "defaultMessage": "{count}개 항목이며, 나머지 단축키는 가져오는 쪽의 설정을 유지합니다."
+  },
+  "@yovoice.hotkeys.exportAll": {
+    "defaultMessage": "모든 단축키"
+  },
+  "@yovoice.hotkeys.exportAllHint": {
+    "defaultMessage": "기본값을 포함해 {count}개 항목입니다."
+  },
+  "@yovoice.hotkeys.exportSwitches": {
+    "defaultMessage": "메인 스위치와 영역 스위치 포함"
+  },
+  "@yovoice.hotkeys.exportSave": {
+    "defaultMessage": "파일 저장"
+  },
+  "@yovoice.hotkeys.fileName": {
+    "defaultMessage": "yovoice 단축키"
+  },
+  "@yovoice.hotkeys.importTitle": {
+    "defaultMessage": "단축키 가져오기"
+  },
+  "@yovoice.hotkeys.importFile": {
+    "defaultMessage": "단축키 파일 선택"
+  },
+  "@yovoice.hotkeys.importInvalid": {
+    "defaultMessage": "yovoice에서 내보낸 단축키 파일이 아닙니다."
+  },
+  "@yovoice.hotkeys.importSource": {
+    "defaultMessage": "{platform}에서 · 단축키 {count}개"
+  },
+  "@yovoice.hotkeys.importMerge": {
+    "defaultMessage": "병합"
+  },
+  "@yovoice.hotkeys.importMergeHint": {
+    "defaultMessage": "파일에 있는 단축키만 변경하고 나머지는 유지합니다."
+  },
+  "@yovoice.hotkeys.importReplace": {
+    "defaultMessage": "바꾸기"
+  },
+  "@yovoice.hotkeys.importReplaceHint": {
+    "defaultMessage": "파일에 없는 단축키는 기본값으로 돌아갑니다."
+  },
+  "@yovoice.hotkeys.importChanges": {
+    "defaultMessage": "{count}개 변경"
+  },
+  "@yovoice.hotkeys.importNoChanges": {
+    "defaultMessage": "변경되는 항목이 없습니다."
+  },
+  "@yovoice.hotkeys.importOverridden": {
+    "defaultMessage": "내가 변경한 내용을 덮어씁니다"
+  },
+  "@yovoice.hotkeys.importConflict": {
+    "defaultMessage": "“{name}”과(와) 충돌하여 지워집니다"
+  },
+  "@yovoice.hotkeys.importReset": {
+    "defaultMessage": "기본값으로"
+  },
+  "@yovoice.hotkeys.importSkipped": {
+    "defaultMessage": "{count}개 건너뜀: 이 버전에 없는 명령이거나 해당 키를 사용할 수 없습니다."
+  },
+  "@yovoice.hotkeys.importSwitches": {
+    "defaultMessage": "메인 스위치와 영역 스위치도 파일을 따릅니다."
+  },
+  "@yovoice.hotkeys.importApply": {
+    "defaultMessage": "적용"
+  },
+  "@yovoice.hotkeys.platformMac": {
+    "defaultMessage": "macOS"
+  },
+  "@yovoice.hotkeys.platformOther": {
+    "defaultMessage": "Windows / Linux"
+  },
+  "@yovoice.hotkeys.needsDigit": {
+    "defaultMessage": "이 단축키는 숫자 키를 사용합니다. 보조 키와 아무 숫자를 함께 누르세요."
+  },
+  "@yovoice.hotkeys.resetTo": {
+    "defaultMessage": "기본값 복원 ({keys})"
+  },
+  "@yovoice.hotkeys.filter": {
+    "defaultMessage": "필터"
+  },
+  "@yovoice.assistant.hideLauncherHintPlain": {
+    "defaultMessage": "오른쪽 위에서 열 수 있어요"
+  },
+  "@yovoice.hotkeys.conflictMany": {
+    "defaultMessage": "{keys}은(는) “{name}” 등 {count}개 명령에서 사용 중입니다."
+  },
+  "@yovoice.hotkeys.introNoKey": {
+    "defaultMessage": "지금은 빠른 참조에 단축키가 없습니다. “키보드 단축키”를 클릭하면 현재 페이지에서 쓸 수 있는 단축키를 볼 수 있습니다."
+  },
+  "@yovoice.hotkeys.cmd.story.emacsDelete": {
+    "defaultMessage": "앞 / 뒤 삭제"
+  },
+  "@yovoice.music.alignAction": {
+    "defaultMessage": "가사 맞추기"
+  },
+  "@yovoice.music.alignGetModel": {
+    "defaultMessage": "가사 정렬 모델이 필요합니다. 클릭하면 설정에서 다운로드합니다."
+  },
+  "@yovoice.music.alignHint": {
+    "defaultMessage": "노래에 맞춰 각 줄과 단어의 시간을 표시합니다. 재생 화면에서 단어별로 강조되고 LRC 내보내기와 커뮤니티 공유에 함께 포함됩니다."
+  },
+  "@yovoice.music.alignNeedsModel": {
+    "defaultMessage": "가사 정렬 모델을 아직 내려받지 않았습니다. “가사 도구” 메뉴에서 “자동 정렬”을 선택하면 내려받을 수 있습니다."
+  },
+  "@yovoice.music.alignReplaceTitle": {
+    "defaultMessage": "가사를 다시 정렬할까요?"
+  },
+  "@yovoice.music.alignReplaceDescription": {
+    "defaultMessage": "자동 정렬은 이 버전의 기존 가사 타이밍과 글자별 타이밍을 바꿉니다. 직접 조정한 부분도 포함됩니다."
+  },
+  "@yovoice.guide.assistantPlain": {
+    "defaultMessage": "제목 표시줄의 어시스턴트 버튼을 눌러 원하는 작업을 말해 보세요. 예: “스토리 내레이션을 만들고 캐릭터마다 목소리를 정해 줘”. 먼저 설정에서 AI 서비스를 추가해야 합니다."
+  },
+  "@yovoice.settings.tabDefaultModels": {
+    "defaultMessage": "기본 모델"
+  },
+  "@yovoice.settings.alignSeparator": {
+    "defaultMessage": "가사 정렬용 보컬 분리"
+  },
+  "@yovoice.settings.alignSeparatorHint": {
+    "defaultMessage": "정렬 전에 보컬을 분리합니다. BS-RoFormer는 보컬이 가장 깨끗하지만 느리고, HTDemucs는 훨씬 빠르지만 반주가 큰 곡에서는 정확도가 떨어질 수 있습니다."
+  },
+  "@yovoice.settings.alignSeparatorMore": {
+    "defaultMessage": "정렬 전에 보컬을 분리합니다. 지금은 정렬 패키지의 BS-RoFormer를 쓰며, 보컬이 가장 깨끗하지만 느립니다. '음악 모델'에서 HTDemucs 6-stem을 내려받으면 훨씬 빠른 이 모델로 바꿀 수 있습니다."
+  },
+  "@yovoice.settings.alignSeparatorRoformer": {
+    "defaultMessage": "BS-RoFormer · 더 깨끗한 보컬"
+  },
+  "@yovoice.settings.alignSeparatorHtdemucs": {
+    "defaultMessage": "HTDemucs 6-stem · 더 빠름"
+  },
+  "@yovoice.settings.defaultModelMissing": {
+    "defaultMessage": "아직 내려받은 모델이 없습니다"
+  },
+  "@yovoice.settings.defaultModelGet": {
+    "defaultMessage": "내려받기"
+  },
+  "@yovoice.voice.dropAudio": {
+    "defaultMessage": "오디오를 끌어 놓거나 클릭하여 파일 선택"
+  },
+  "@yovoice.voice.source": {
+    "defaultMessage": "참조 오디오 출처"
+  },
+  "@yovoice.voice.library": {
+    "defaultMessage": "참조 오디오 보관함"
+  },
+  "@yovoice.voice.generated": {
+    "defaultMessage": "생성 기록"
+  },
+  "@yovoice.voice.searchGenerated": {
+    "defaultMessage": "생성된 음성 검색"
+  },
+  "@yovoice.voice.noGenerated": {
+    "defaultMessage": "생성된 음성이 없습니다. 음성을 생성한 후 여기서 참조 오디오로 선택하세요."
+  },
+  "@yovoice.voice.noVoices": {
+    "defaultMessage": "참조 오디오가 없습니다. 오디오를 가져오거나 녹음하면 여기서 선택할 수 있습니다."
+  },
+  "@yovoice.voice.excerptTranscriptHelp": {
+    "defaultMessage": "원문은 선택한 구간과 일치해야 합니다. 구간을 변경하면 다시 입력하거나 나중에 음성 인식을 사용하세요."
+  },
+  "@yovoice.reference.customVoiceHelp": {
+    "defaultMessage": "내장 음색으로 화자를 선택하고 스타일 지시로 말투, 감정, 속도를 조절합니다. 설명으로 새 음색을 만들려면 VoiceDesign 모델을 선택하세요."
+  },
+  "@yovoice.history.enabled": {
+    "defaultMessage": "켜짐"
+  },
+  "@yovoice.history.disabled": {
+    "defaultMessage": "꺼짐"
+  },
+  "@yovoice.history.configuration": {
+    "defaultMessage": "생성 설정"
+  },
+  "@yovoice.history.exportConfiguration": {
+    "defaultMessage": "설정 내보내기"
+  },
+  "@yovoice.history.generatedAt": {
+    "defaultMessage": "생성 시간"
+  },
+  "@yovoice.history.generationText": {
+    "defaultMessage": "생성 텍스트"
+  },
+  "@yovoice.history.savedParameters": {
+    "defaultMessage": "저장된 매개변수"
+  },
+  "@yovoice.history.snapshotHelp": {
+    "defaultMessage": "생성 당시 저장된 설정입니다. 이후 작품이나 캐릭터를 수정해도 바뀌지 않습니다. 기록되지 않은 엔진 기본값, 하드웨어 및 모델 파일 버전은 현재 설정에서 추정하지 않습니다."
+  },
+  "@yovoice.ming.control": {
+    "defaultMessage": "제어 방식"
+  },
+  "@yovoice.ming.controlHelp": {
+    "defaultMessage": "한 번 생성할 때 제어 방식은 하나만 사용합니다."
+  },
+  "@yovoice.ming.control.voice_design": {
+    "defaultMessage": "음성 설명"
+  },
+  "@yovoice.ming.control.ip": {
+    "defaultMessage": "내장 음성"
+  },
+  "@yovoice.ming.control.emotion": {
+    "defaultMessage": "감정"
+  },
+  "@yovoice.ming.control.dialect": {
+    "defaultMessage": "방언"
+  },
+  "@yovoice.ming.control.basic": {
+    "defaultMessage": "속도 / 음높이 / 음량"
+  },
+  "@yovoice.ming.control.freeform": {
+    "defaultMessage": "자유 지시"
+  },
+  "@yovoice.ming.freeform": {
+    "defaultMessage": "자유 지시"
+  },
+  "@yovoice.ming.freeformHelp": {
+    "defaultMessage": "말투, 속도, 표현을 자유롭게 적어 주세요. 음색은 설명하지 않아도 됩니다."
+  },
+  "@yovoice.ming.freeformPlaceholder": {
+    "defaultMessage": "예: 아이를 다정하게 달래듯 부드럽고 차분한 목소리로 잠자리 동화를 들려주세요."
+  },
+  "@yovoice.ming.emotionVoices": {
+    "defaultMessage": "중국어(감정 선택)"
+  },
+  "@yovoice.ming.tagsHelp": {
+    "defaultMessage": "선택하면 본문 끝에 추가되고, 그 위치에서 해당 소리가 납니다."
+  },
+  "@yovoice.ming.emotion.happy": {
+    "defaultMessage": "기쁨"
+  },
+  "@yovoice.ming.emotion.sad": {
+    "defaultMessage": "슬픔"
+  },
+  "@yovoice.ming.emotion.angry": {
+    "defaultMessage": "분노"
+  },
+  "@yovoice.ming.emotion.fearful": {
+    "defaultMessage": "두려움"
+  },
+  "@yovoice.ming.emotion.disgusted": {
+    "defaultMessage": "혐오"
+  },
+  "@yovoice.ming.emotion.surprised": {
+    "defaultMessage": "놀람"
+  },
+  "@yovoice.ming.emotion.neutral": {
+    "defaultMessage": "중립"
+  },
+  "@yovoice.ming.dialect.cantonese": {
+    "defaultMessage": "광둥어"
+  },
+  "@yovoice.ming.dialect.chuanyu": {
+    "defaultMessage": "쓰촨 방언"
+  },
+  "@yovoice.ming.speed.slow": {
+    "defaultMessage": "느림"
+  },
+  "@yovoice.ming.speed.medium": {
+    "defaultMessage": "보통"
+  },
+  "@yovoice.ming.speed.fast": {
+    "defaultMessage": "빠름"
+  },
+  "@yovoice.ming.level.low": {
+    "defaultMessage": "낮음"
+  },
+  "@yovoice.ming.level.medium": {
+    "defaultMessage": "보통"
+  },
+  "@yovoice.ming.level.high": {
+    "defaultMessage": "높음"
+  },
+  "@yovoice.options.template_name": {
+    "defaultMessage": "제어 방식"
+  },
+  "@yovoice.options.emotion": {
+    "defaultMessage": "감정"
+  },
+  "@yovoice.options.dialect": {
+    "defaultMessage": "방언"
+  },
+  "@yovoice.options.speed": {
+    "defaultMessage": "속도"
+  },
+  "@yovoice.options.pitch": {
+    "defaultMessage": "음높이"
+  },
+  "@yovoice.options.volume": {
+    "defaultMessage": "음량"
+  }
+}
