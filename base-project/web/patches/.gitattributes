@@ -1,2 +1,0 @@
-# 补丁上下文的空行包含单个空格，属于 unified diff 语法。
-*.patch whitespace=-blank-at-eol
